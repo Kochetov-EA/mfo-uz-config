@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаЗаписатьИЗакрыть" id="23">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="24"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="СчетаСоответствияДляЗачетаАвансовНаборЗаписей" id="1">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>СчетаСоответствияДляЗачетаАвансовНаборЗаписей</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейКоманднаяПанель" id="3"/>
+			<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>СчетаСоответствияДляЗачетаАвансовНаборЗаписей</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>СчетаСоответствияДляЗачетаАвансовНаборЗаписей</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>СчетаСоответствияДляЗачетаАвансовНаборЗаписей</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnStartEdit">СчетаСоответствияДляЗачетаАвансовНаборЗаписейПриНачалеРедактирования</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейВидЗачитываемогоАванса" id="14">
+					<DataPath>СчетаСоответствияДляЗачетаАвансовНаборЗаписей.ВидЗачитываемогоАванса</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейВидЗачитываемогоАвансаКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейВидЗачитываемогоАвансаРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<InputField name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСчетУчетаЗадолженности" id="17">
+					<DataPath>СчетаСоответствияДляЗачетаАвансовНаборЗаписей.СчетУчетаЗадолженности</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСчетУчетаЗадолженностиКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСчетУчетаЗадолженностиРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСчетУчетаАванса" id="20">
+					<DataPath>СчетаСоответствияДляЗачетаАвансовНаборЗаписей.СчетУчетаАванса</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСчетУчетаАвансаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СчетаСоответствияДляЗачетаАвансовНаборЗаписейСчетУчетаАвансаРасширеннаяПодсказка" id="22"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СчетаСоответствияДляЗачетаАвансовНаборЗаписей" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета соответствия для зачета авансов набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslarni hisobga olish uchun muvofiqlik schyotlari yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.СчетаСоответствияДляЗачетаАвансов</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ВидЗачитываемогоАванса" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид зачитываемого аванса</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobga olinadigan avans turi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыЗачитываемогоАванса</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаписатьИЗакрыть" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьИЗакрыть</Action>
+		</Command>
+	</Commands>
+</Form>

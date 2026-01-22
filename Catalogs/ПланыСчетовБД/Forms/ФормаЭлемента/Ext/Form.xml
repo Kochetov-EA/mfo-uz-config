@@ -1,0 +1,807 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ОбновитьПоДаннымВИБ" id="11">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОбновитьПоДаннымВИБ</CommandName>
+				<ExtendedTooltip name="ОбновитьПоДаннымВИБExtendedTooltip" id="75"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ОбщиеНастройки" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Общие настройки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Umumiy sozlamalar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Общие настройки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Umumiy sozlamalar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ОбщиеНастройкиExtendedTooltip" id="76"/>
+			<ChildItems>
+				<Page name="ГруппаПараметры" id="38">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизиты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Rekvizitlar</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh parametrlar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПараметрыExtendedTooltip" id="77"/>
+					<ChildItems>
+						<LabelDecoration name="ОтсутствуетВКонфигурацииНадпись" id="253">
+							<TextColor>style:SpecialTextColor</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отсутствует в конфигурации</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Konfiguratsiyada yo‘q</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОтсутствуетВКонфигурацииНадписьКонтекстноеМеню" id="254"/>
+							<ExtendedTooltip name="ОтсутствуетВКонфигурацииНадписьРасширеннаяПодсказка" id="255"/>
+						</LabelDecoration>
+						<InputField name="Наименование" id="1">
+							<DataPath>Объект.Description</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НаименованиеExtendedTooltip" id="78"/>
+							<Events>
+								<Event name="OnChange">НаименованиеПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Синоним" id="256">
+							<DataPath>Объект.Синоним</DataPath>
+							<ContextMenu name="СинонимКонтекстноеМеню" id="257"/>
+							<ExtendedTooltip name="СинонимРасширеннаяПодсказка" id="258"/>
+						</InputField>
+						<InputField name="Владелец" id="3">
+							<DataPath>Объект.Owner</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВладелецКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="ВладелецExtendedTooltip" id="79"/>
+						</InputField>
+						<InputField name="ДлинаКода" id="247">
+							<DataPath>Объект.ДлинаКода</DataPath>
+							<ContextMenu name="ДлинаКодаКонтекстноеМеню" id="248"/>
+							<ExtendedTooltip name="ДлинаКодаРасширеннаяПодсказка" id="249"/>
+						</InputField>
+						<InputField name="МаксимальноеКоличествоСубконто" id="5">
+							<DataPath>Объект.МаксимальноеКоличествоСубконто</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="МаксимальноеКоличествоСубконтоКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="МаксимальноеКоличествоСубконтоExtendedTooltip" id="80"/>
+						</InputField>
+						<InputField name="ПризнакиУчета" id="7">
+							<DataPath>Объект.ПризнакиУчета</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ПризнакиУчетаКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ПризнакиУчетаExtendedTooltip" id="81"/>
+							<Events>
+								<Event name="StartChoice">ПризнакиУчетаНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ВидыСубконтоОписание" id="250">
+							<DataPath>Объект.ВидыСубконтоОписание</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Виды субконто</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Subkonto turlari</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ВидыСубконтоОписаниеКонтекстноеМеню" id="251"/>
+							<ExtendedTooltip name="ВидыСубконтоОписаниеРасширеннаяПодсказка" id="252"/>
+							<Events>
+								<Event name="OnChange">ВидыСубконтоОписаниеПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПризнакиУчетаСубконто" id="9">
+							<DataPath>Объект.ПризнакиУчетаСубконто</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ПризнакиУчетаСубконтоКонтекстноеМеню" id="10"/>
+							<ExtendedTooltip name="ПризнакиУчетаСубконтоExtendedTooltip" id="82"/>
+							<Events>
+								<Event name="StartChoice">ПризнакиУчетаСубконтоНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ВидОтчетаОСВ" id="181">
+							<DataPath>Объект.ВидОтчетаОСВ</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид отчета для остатков и оборотов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qoldiqlar va aylanmalar uchun hisobot turi</v8:content>
+								</v8:item>
+							</Title>
+							<ChoiceParameterLinks>
+								<xr:Link>
+									<xr:Name>Отбор.ПланСчетов</xr:Name>
+									<xr:DataPath xsi:type="xs:string">Объект.Ref</xr:DataPath>
+									<xr:ValueChange>Clear</xr:ValueChange>
+								</xr:Link>
+							</ChoiceParameterLinks>
+							<ContextMenu name="ВидОтчетаОСВКонтекстноеМеню" id="182"/>
+							<ExtendedTooltip name="ВидОтчетаОСВРасширеннаяПодсказка" id="183"/>
+						</InputField>
+						<UsualGroup name="ГруппаПрефиксДтКт" id="72">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа префикс дт кт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh prefiks dt kt</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа префикс дт кт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh prefiks dt kt</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПрефиксДтКтExtendedTooltip" id="83"/>
+							<ChildItems>
+								<InputField name="ПрефиксДт" id="68">
+									<DataPath>Объект.ПрефиксДт</DataPath>
+									<ContextMenu name="ПрефиксДтКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="ПрефиксДтExtendedTooltip" id="84"/>
+								</InputField>
+								<InputField name="ПрефиксКт" id="70">
+									<DataPath>Объект.ПрефиксКт</DataPath>
+									<ContextMenu name="ПрефиксКтКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="ПрефиксКтExtendedTooltip" id="85"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ПланСчетов" id="12">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ПланСчетов</DataPath>
+							<RowPictureDataPath>ПланСчетов.DefaultPicture</RowPictureDataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ПланСчетовКонтекстноеМеню" id="13"/>
+							<AutoCommandBar name="ПланСчетовКоманднаяПанель" id="14"/>
+							<ExtendedTooltip name="ПланСчетовExtendedTooltip" id="97"/>
+							<SearchStringAddition name="ПланСчетовСтрокаПоиска" id="136">
+								<AdditionSource>
+									<Item>ПланСчетов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПланСчетовСтрокаПоискаКонтекстноеМеню" id="137"/>
+								<ExtendedTooltip name="ПланСчетовСтрокаПоискаРасширеннаяПодсказка" id="138"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПланСчетовСостояниеПросмотра" id="139">
+								<AdditionSource>
+									<Item>ПланСчетов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПланСчетовСостояниеПросмотраКонтекстноеМеню" id="140"/>
+								<ExtendedTooltip name="ПланСчетовСостояниеПросмотраРасширеннаяПодсказка" id="141"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПланСчетовУправлениеПоиском" id="142">
+								<AdditionSource>
+									<Item>ПланСчетов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПланСчетовУправлениеПоискомКонтекстноеМеню" id="143"/>
+								<ExtendedTooltip name="ПланСчетовУправлениеПоискомРасширеннаяПодсказка" id="144"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeAddRow">ПланСчетовПередНачаломДобавления</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ПланСчетовКод" id="23">
+									<DataPath>ПланСчетов.Код</DataPath>
+									<Width>7</Width>
+									<ContextMenu name="ПланСчетовКодКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ПланСчетовКодExtendedTooltip" id="98"/>
+								</LabelField>
+								<LabelField name="ПланСчетовНаименование" id="15">
+									<DataPath>ПланСчетов.Description</DataPath>
+									<Width>19</Width>
+									<ContextMenu name="ПланСчетовНаименованиеКонтекстноеМеню" id="16"/>
+									<ExtendedTooltip name="ПланСчетовНаименованиеExtendedTooltip" id="99"/>
+								</LabelField>
+								<CheckBoxField name="ПланСчетовГруппирующийСчет" id="109">
+									<DataPath>ПланСчетов.ГруппирующийСчет</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<HeaderPicture>
+										<xr:Ref>CommonPicture.Вычисление</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</HeaderPicture>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПланСчетовГруппирующийСчетКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="ПланСчетовГруппирующийСчетРасширеннаяПодсказка" id="111"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПланСчетовЗабалансовый" id="106">
+									<DataPath>ПланСчетов.Забалансовый</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заб.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Esl.</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПланСчетовЗабалансовыйКонтекстноеМеню" id="107"/>
+									<ExtendedTooltip name="ПланСчетовЗабалансовыйРасширеннаяПодсказка" id="108"/>
+								</CheckBoxField>
+								<CheckBoxField name="ПланСчетовВалютный" id="100">
+									<DataPath>ПланСчетов.Валютный</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вал.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Val.</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПланСчетовВалютныйКонтекстноеМеню" id="101"/>
+									<ExtendedTooltip name="ПланСчетовВалютныйРасширеннаяПодсказка" id="102"/>
+								</CheckBoxField>
+								<LabelField name="ПланСчетовВид" id="103">
+									<DataPath>ПланСчетов.Вид</DataPath>
+									<ContextMenu name="ПланСчетовВидКонтекстноеМеню" id="104"/>
+									<ExtendedTooltip name="ПланСчетовВидРасширеннаяПодсказка" id="105"/>
+								</LabelField>
+								<LabelField name="ПланСчетовВидОтложенногоНалога" id="133">
+									<DataPath>ПланСчетов.ВидОтложенногоНалога</DataPath>
+									<ContextMenu name="ПланСчетовВидОтложенногоНалогаКонтекстноеМеню" id="134"/>
+									<ExtendedTooltip name="ПланСчетовВидОтложенногоНалогаРасширеннаяПодсказка" id="135"/>
+								</LabelField>
+								<LabelField name="ПланСчетовРаздел" id="112">
+									<DataPath>ПланСчетов.РазделПланаСчетов</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Раздел</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Bob</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПланСчетовРазделКонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="ПланСчетовРазделРасширеннаяПодсказка" id="114"/>
+								</LabelField>
+								<LabelField name="ПланСчетовВидКурса" id="115">
+									<DataPath>ПланСчетов.ВидКурса</DataPath>
+									<ContextMenu name="ПланСчетовВидКурсаКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="ПланСчетовВидКурсаРасширеннаяПодсказка" id="117"/>
+								</LabelField>
+								<LabelField name="ПланСчетовПризнакиУчета" id="118">
+									<DataPath>ПланСчетов.ПризнакиУчета</DataPath>
+									<Width>20</Width>
+									<ContextMenu name="ПланСчетовПризнакиУчетаКонтекстноеМеню" id="119"/>
+									<ExtendedTooltip name="ПланСчетовПризнакиУчетаРасширеннаяПодсказка" id="120"/>
+								</LabelField>
+								<LabelField name="ПланСчетовСубконто1" id="121">
+									<DataPath>ПланСчетов.Субконто1</DataPath>
+									<Width>18</Width>
+									<ContextMenu name="ПланСчетовСубконто1КонтекстноеМеню" id="122"/>
+									<ExtendedTooltip name="ПланСчетовСубконто1РасширеннаяПодсказка" id="123"/>
+								</LabelField>
+								<LabelField name="ПланСчетовСубконто2" id="124">
+									<DataPath>ПланСчетов.Субконто2</DataPath>
+									<Width>18</Width>
+									<ContextMenu name="ПланСчетовСубконто2КонтекстноеМеню" id="125"/>
+									<ExtendedTooltip name="ПланСчетовСубконто2РасширеннаяПодсказка" id="126"/>
+								</LabelField>
+								<LabelField name="ПланСчетовСубконто3" id="127">
+									<DataPath>ПланСчетов.Субконто3</DataPath>
+									<Width>18</Width>
+									<ContextMenu name="ПланСчетовСубконто3КонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ПланСчетовСубконто3РасширеннаяПодсказка" id="129"/>
+								</LabelField>
+								<LabelField name="ПланСчетовСчетСсылка" id="130">
+									<DataPath>ПланСчетов.СчетСсылка</DataPath>
+									<ContextMenu name="ПланСчетовСчетСсылкаКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ПланСчетовСчетСсылкаРасширеннаяПодсказка" id="132"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ВидыОтчетовОСВ" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Виды отчетов ОСВ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>ASQ hisobotlari turlari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Виды отчетов ОСВ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>ASQ hisobotlari turlari</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ВидыОтчетовОСВExtendedTooltip" id="92"/>
+				</Page>
+				<Page name="ГруппаВидыДвижений" id="154">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Виды движений</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Harakatlar turlari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа виды движений</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh harakat turlari</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаВидыДвиженийРасширеннаяПодсказка" id="155"/>
+					<ChildItems>
+						<Table name="ВидыДвижений" id="216">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ВидыДвижений</DataPath>
+							<RowPictureDataPath>ВидыДвижений.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="ВидыДвиженийКонтекстноеМеню" id="217"/>
+							<AutoCommandBar name="ВидыДвиженийКоманднаяПанель" id="218"/>
+							<ExtendedTooltip name="ВидыДвиженийРасширеннаяПодсказка" id="219"/>
+							<SearchStringAddition name="ВидыДвиженийСтрокаПоиска" id="220">
+								<AdditionSource>
+									<Item>ВидыДвижений</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВидыДвиженийСтрокаПоискаКонтекстноеМеню" id="223"/>
+								<ExtendedTooltip name="ВидыДвиженийСтрокаПоискаРасширеннаяПодсказка" id="224"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВидыДвиженийСостояниеПросмотра" id="225">
+								<AdditionSource>
+									<Item>ВидыДвижений</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВидыДвиженийСостояниеПросмотраКонтекстноеМеню" id="228"/>
+								<ExtendedTooltip name="ВидыДвиженийСостояниеПросмотраРасширеннаяПодсказка" id="229"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВидыДвиженийУправлениеПоиском" id="230">
+								<AdditionSource>
+									<Item>ВидыДвижений</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВидыДвиженийУправлениеПоискомКонтекстноеМеню" id="233"/>
+								<ExtendedTooltip name="ВидыДвиженийУправлениеПоискомРасширеннаяПодсказка" id="234"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeAddRow">ВидыДвиженийПередНачаломДобавления</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ВидыДвиженийСчетДт" id="238">
+									<DataPath>~ВидыДвижений.СчетДт</DataPath>
+									<ContextMenu name="ВидыДвиженийСчетДтКонтекстноеМеню" id="239"/>
+									<ExtendedTooltip name="ВидыДвиженийСчетДтРасширеннаяПодсказка" id="240"/>
+								</LabelField>
+								<LabelField name="ВидыДвиженийСчетКт" id="241">
+									<DataPath>~ВидыДвижений.СчетКт</DataPath>
+									<ContextMenu name="ВидыДвиженийСчетКтКонтекстноеМеню" id="242"/>
+									<ExtendedTooltip name="ВидыДвиженийСчетКтРасширеннаяПодсказка" id="243"/>
+								</LabelField>
+								<LabelField name="ВидыДвиженийВидДвижения" id="244">
+									<DataPath>~ВидыДвижений.ВидДвижения</DataPath>
+									<ContextMenu name="ВидыДвиженийВидДвиженияКонтекстноеМеню" id="245"/>
+									<ExtendedTooltip name="ВидыДвиженийВидДвиженияРасширеннаяПодсказка" id="246"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаТрансляционныйРезерв" id="184">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Трансляционный резерв</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Translyatsiya rezervi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа трансляционный резерв</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh translyatsiya zaxirasi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаТрансляционныйРезервРасширеннаяПодсказка" id="185"/>
+					<ChildItems>
+						<InputField name="СчетТР" id="186">
+							<DataPath>Объект.СчетТР</DataPath>
+							<ContextMenu name="СчетТРКонтекстноеМеню" id="187"/>
+							<ExtendedTooltip name="СчетТРРасширеннаяПодсказка" id="188"/>
+						</InputField>
+						<Table name="СчетаИтогов" id="189">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.СчетаИтогов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СчетаИтоговКонтекстноеМеню" id="190"/>
+							<AutoCommandBar name="СчетаИтоговКоманднаяПанель" id="191">
+								<ChildItems>
+									<Button name="СчетаИтоговЗаполнитьСчетаИтоговТР" id="214">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ЗаполнитьСчетаИтоговТР</CommandName>
+										<ExtendedTooltip name="СчетаИтоговЗаполнитьСчетаИтоговТРРасширеннаяПодсказка" id="215"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СчетаИтоговРасширеннаяПодсказка" id="192"/>
+							<SearchStringAddition name="СчетаИтоговСтрокаПоиска" id="193">
+								<AdditionSource>
+									<Item>СчетаИтогов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СчетаИтоговСтрокаПоискаКонтекстноеМеню" id="196"/>
+								<ExtendedTooltip name="СчетаИтоговСтрокаПоискаРасширеннаяПодсказка" id="197"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СчетаИтоговСостояниеПросмотра" id="198">
+								<AdditionSource>
+									<Item>СчетаИтогов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СчетаИтоговСостояниеПросмотраКонтекстноеМеню" id="201"/>
+								<ExtendedTooltip name="СчетаИтоговСостояниеПросмотраРасширеннаяПодсказка" id="202"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СчетаИтоговУправлениеПоиском" id="203">
+								<AdditionSource>
+									<Item>СчетаИтогов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СчетаИтоговУправлениеПоискомКонтекстноеМеню" id="206"/>
+								<ExtendedTooltip name="СчетаИтоговУправлениеПоискомРасширеннаяПодсказка" id="207"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeAddRow">СчетаИтоговПередНачаломДобавления</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="СчетаИтоговНомерСтроки" id="208">
+									<DataPath>Объект.СчетаИтогов.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетаИтоговНомерСтрокиКонтекстноеМеню" id="209"/>
+									<ExtendedTooltip name="СчетаИтоговНомерСтрокиРасширеннаяПодсказка" id="210"/>
+								</LabelField>
+								<InputField name="СчетаИтоговСчетИтога" id="211">
+									<DataPath>Объект.СчетаИтогов.СчетИтога</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетаИтоговСчетИтогаКонтекстноеМеню" id="212"/>
+									<ExtendedTooltip name="СчетаИтоговСчетИтогаРасширеннаяПодсказка" id="213"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПланыСчетовБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПланСчетов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>План счетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyotlar rejasi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СчетаБД.Код КАК Код,
+	СчетаБД.Наименование,
+	СчетаБД.ГруппирующийСчет,
+	СчетаБД.Вид,
+	СчетаБД.Забалансовый КАК Забалансовый,
+	СчетаБД.Валютный КАК Валютный,
+	СчетаБД.ВидКурса КАК ВидКурса,
+	СчетаБД.ПризнакиУчета,
+	СчетаБД.Родитель,
+	Субконто1.Субконто КАК Субконто1,
+	Субконто2.Субконто КАК Субконто2,
+	Субконто3.Субконто КАК Субконто3,
+	СчетаБД.СчетСсылка,
+	СчетаБД.РазделПланаСчетов,
+	СчетаБД.ВидОтложенногоНалога КАК ВидОтложенногоНалога
+ИЗ
+	Справочник.СчетаБД КАК СчетаБД
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			СчетаБДВидыСубконто.ВидСубконто + ВЫБОР
+				КОГДА СчетаБДВидыСубконто.ТолькоОбороты
+					ТОГДА " (об)"
+				КОГДА СчетаБДВидыСубконто.ТолькоСальдо
+					ТОГДА " (сальдо)"
+				ИНАЧЕ ""
+			КОНЕЦ КАК Субконто,
+			СчетаБДВидыСубконто.Ссылка КАК Ссылка
+		ИЗ
+			Справочник.СчетаБД.ВидыСубконто КАК СчетаБДВидыСубконто
+		ГДЕ
+			СчетаБДВидыСубконто.НомерСтроки = 1) КАК Субконто1
+		ПО СчетаБД.Ссылка = Субконто1.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			СчетаБДВидыСубконто.ВидСубконто + ВЫБОР
+				КОГДА СчетаБДВидыСубконто.ТолькоОбороты
+					ТОГДА " (об)"
+				КОГДА СчетаБДВидыСубконто.ТолькоСальдо
+					ТОГДА " (сальдо)"
+				ИНАЧЕ ""
+			КОНЕЦ КАК Субконто,
+			СчетаБДВидыСубконто.Ссылка КАК Ссылка
+		ИЗ
+			Справочник.СчетаБД.ВидыСубконто КАК СчетаБДВидыСубконто
+		ГДЕ
+			СчетаБДВидыСубконто.НомерСтроки = 2) КАК Субконто2
+		ПО СчетаБД.Ссылка = Субконто2.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			СчетаБДВидыСубконто.ВидСубконто + ВЫБОР
+				КОГДА СчетаБДВидыСубконто.ТолькоОбороты
+					ТОГДА " (об)"
+				КОГДА СчетаБДВидыСубконто.ТолькоСальдо
+					ТОГДА " (сальдо)"
+				ИНАЧЕ ""
+			КОНЕЦ КАК Субконто,
+			СчетаБДВидыСубконто.Ссылка КАК Ссылка
+		ИЗ
+			Справочник.СчетаБД.ВидыСубконто КАК СчетаБДВидыСубконто
+		ГДЕ
+			СчетаБДВидыСубконто.НомерСтроки = 3) КАК Субконто3
+		ПО СчетаБД.Ссылка = Субконто3.Ссылка
+{ГДЕ
+	СчетаБД.Владелец.*}</QueryText>
+				<MainTable>Catalog.СчетаБД</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ВидыДвижений" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды движений</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harakatlar turlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>1:fcde3c2f-7f2c-4125-8d8e-ae1dd7efd59c</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ЗначениеКопирования" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение копирования</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Nusxa ko‘chirish qiymati</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПланыСчетовБД</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОбновитьПоДаннымВИБ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить по данным ВИБ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>TAB ma'lumotlari bo'yicha yangilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить по данным ВИБ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>TAB ma'lumotlari bo'yicha yangilash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗагрузитьСписок</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="13" y="6"/>
+			</Picture>
+			<Action>ОбновитьПоДаннымВИБ</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаполнитьСчетаИтоговТР" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить итоговые счета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yakuniy schyotlarni to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить счета итогов ТР</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jami oxirgi TR schyotlarini to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСчетаИтоговТР</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

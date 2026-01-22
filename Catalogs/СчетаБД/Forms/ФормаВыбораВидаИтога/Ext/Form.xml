@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="ТаблицаОСВ" id="1">
+			<Representation>Tree</Representation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>ТаблицаОСВ</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет</v8:content>
+				</v8:item>
+			</Title>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<ContextMenu name="ТаблицаОСВКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ТаблицаОСВКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТаблицаОСВРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ТаблицаОСВСтрокаПоиска" id="32">
+				<AdditionSource>
+					<Item>ТаблицаОСВ</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОСВСтрокаПоискаКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ТаблицаОСВСтрокаПоискаРасширеннаяПодсказка" id="34"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаОСВСостояниеПросмотра" id="35">
+				<AdditionSource>
+					<Item>ТаблицаОСВ</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОСВСостояниеПросмотраКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="ТаблицаОСВСостояниеПросмотраРасширеннаяПодсказка" id="37"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаОСВУправлениеПоиском" id="38">
+				<AdditionSource>
+					<Item>ТаблицаОСВ</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОСВУправлениеПоискомКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ТаблицаОСВУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">ТаблицаОСВВыбор</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="КодСчета" id="8">
+					<DataPath>ТаблицаОСВ.КодСчета</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kod</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодСчетаКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="КодСчетаРасширеннаяПодсказка" id="10"/>
+				</InputField>
+				<InputField name="НаименованиеСчета" id="29">
+					<DataPath>ТаблицаОСВ.НаименованиеСчета</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Nomi</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеСчетаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="НаименованиеСчетаРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="СНД" id="11">
+					<DataPath>ТаблицаОСВ.СНД</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ContextMenu name="СНДКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="СНДРасширеннаяПодсказка" id="13"/>
+				</InputField>
+				<InputField name="СНК" id="14">
+					<DataPath>ТаблицаОСВ.СНК</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ContextMenu name="СНККонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="СНКРасширеннаяПодсказка" id="16"/>
+				</InputField>
+				<InputField name="ДО" id="17">
+					<DataPath>ТаблицаОСВ.ДО</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ContextMenu name="ДОКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ДОРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="КО" id="20">
+					<DataPath>ТаблицаОСВ.КО</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ContextMenu name="КОКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="КОРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="СКД" id="23">
+					<DataPath>ТаблицаОСВ.СКД</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ContextMenu name="СКДКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="СКДРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="СКК" id="26">
+					<DataPath>ТаблицаОСВ.СКК</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>10</Width>
+					<BackColor>style:ToolTipBackColor</BackColor>
+					<ContextMenu name="СКККонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="СККРасширеннаяПодсказка" id="28"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ТаблицаОСВ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица ОСВ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>ASQ jadvali</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Счет" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КодСчета" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код счета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Schyot kodi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СНД" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СНД</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SBD</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>5</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СНК" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СНК</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SBK</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>5</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДО" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>HA</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>5</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КО" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>КО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>KO</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>5</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СКД" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СКД</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MKT</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>5</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СКК" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>СКК</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SKK</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>5</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НаименованиеСчета" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование счета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob nomi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Parameters>
+		<Parameter name="ПланСчетов">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПланыСчетовБД</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

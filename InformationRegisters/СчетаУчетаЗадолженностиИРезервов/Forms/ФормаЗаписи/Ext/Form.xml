@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="СчетЗадолженности" id="1">
+			<DataPath>Запись.СчетЗадолженности</DataPath>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="СчетЗадолженностиКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="СчетЗадолженностиРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="СчетОбесцененнойЗадолженности" id="7">
+			<DataPath>Запись.СчетОбесцененнойЗадолженности</DataPath>
+			<Visible>false</Visible>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="СчетОбесцененнойЗадолженностиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="СчетОбесцененнойЗадолженностиРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="СчетРезерва" id="4">
+			<DataPath>Запись.СчетРезерва</DataPath>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="СчетРезерваКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="СчетРезерваРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="СчетДолгосрочнойЗадолженности" id="24">
+			<DataPath>Запись.СчетДолгосрочнойЗадолженности</DataPath>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="СчетДолгосрочнойЗадолженностиКонтекстноеМеню" id="25"/>
+			<ExtendedTooltip name="СчетДолгосрочнойЗадолженностиРасширеннаяПодсказка" id="26"/>
+		</InputField>
+		<InputField name="СчетОбесцененнойДолгосрочнойЗадолженности" id="27">
+			<DataPath>Запись.СчетОбесцененнойДолгосрочнойЗадолженности</DataPath>
+			<Visible>false</Visible>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="СчетОбесцененнойДолгосрочнойЗадолженностиКонтекстноеМеню" id="28"/>
+			<ExtendedTooltip name="СчетОбесцененнойДолгосрочнойЗадолженностиРасширеннаяПодсказка" id="29"/>
+		</InputField>
+		<InputField name="СчетРезерваДляДолгосрочнойЗадолженности" id="30">
+			<DataPath>Запись.СчетРезерваДляДолгосрочнойЗадолженности</DataPath>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="СчетРезерваДляДолгосрочнойЗадолженностиКонтекстноеМеню" id="31"/>
+			<ExtendedTooltip name="СчетРезерваДляДолгосрочнойЗадолженностиРасширеннаяПодсказка" id="32"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="22">
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="23"/>
+			<ChildItems>
+				<InputField name="СчетРасхода" id="10">
+					<DataPath>Запись.СчетРасхода</DataPath>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="СчетРасходаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="СчетРасходаРасширеннаяПодсказка" id="12"/>
+					<Events>
+						<Event name="OnChange">СчетРасходаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="СчетРасходаСубконто1" id="13">
+					<DataPath>Запись.СчетРасходаСубконто1</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СчетРасходаСубконто1КонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СчетРасходаСубконто1РасширеннаяПодсказка" id="15"/>
+					<Events>
+						<Event name="OnChange">СчетРасходаСубконто1ПриИзменении</Event>
+						<Event name="StartChoice">СчетРасходаСубконто1НачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="СчетРасходаСубконто2" id="16">
+					<DataPath>Запись.СчетРасходаСубконто2</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СчетРасходаСубконто2КонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="СчетРасходаСубконто2РасширеннаяПодсказка" id="18"/>
+					<Events>
+						<Event name="OnChange">СчетРасходаСубконто2ПриИзменении</Event>
+						<Event name="StartChoice">СчетРасходаСубконто2НачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="СчетРасходаСубконто3" id="19">
+					<DataPath>Запись.СчетРасходаСубконто3</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СчетРасходаСубконто3КонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="СчетРасходаСубконто3РасширеннаяПодсказка" id="21"/>
+					<Events>
+						<Event name="OnChange">СчетРасходаСубконто3ПриИзменении</Event>
+						<Event name="StartChoice">СчетРасходаСубконто3НачалоВыбора</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.СчетаУчетаЗадолженностиИРезервов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="КэшируемыеЗначения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кэшируемые значения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Keshlanadigan qiymatlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+	</Attributes>
+</Form>

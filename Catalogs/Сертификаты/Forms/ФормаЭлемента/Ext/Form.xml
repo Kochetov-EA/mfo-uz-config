@@ -1,0 +1,311 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoFillCheck>false</AutoFillCheck>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаДействиеФормыФайлы" id="17">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.ДействиеФормыФайлы</CommandName>
+				<ExtendedTooltip name="ФормаДействиеФормыФайлыРасширеннаяПодсказка" id="33"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Владелец" id="51">
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="52"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="53"/>
+		</InputField>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="34"/>
+		</InputField>
+		<InputField name="НомерБланка" id="13">
+			<DataPath>Объект.НомерБланка</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>№ бланка сертификата</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>№ sertifikat blankasi</v8:content>
+				</v8:item>
+			</Title>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="НомерБланкаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="НомерБланкаРасширеннаяПодсказка" id="35"/>
+		</InputField>
+		<UsualGroup name="КартинкаИСведения" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Картинка и сведения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm va tafsilotlar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Картинка и сведения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm va tafsilotlar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="КартинкаИСведенияРасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<UsualGroup name="ЛеваяКолонка" id="30">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основное изображение</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Левая колонка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻng stun</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>StrongSeparation</Representation>
+					<ExtendedTooltip name="ЛеваяКолонкаРасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<PictureField name="АдресКартинки" id="28">
+							<DataPath>АдресКартинки</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<PictureSize>Proportionally</PictureSize>
+							<NonselectedPictureText>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Нет изображения</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Rasm mavjud emas</v8:content>
+								</v8:item>
+							</NonselectedPictureText>
+							<TextColor>style:BorderColor</TextColor>
+							<Font height="16" kind="AutoFont"/>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="АдресКартинкиКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="АдресКартинкиРасширеннаяПодсказка" id="38"/>
+						</PictureField>
+						<InputField name="ФайлКартинки" id="31">
+							<DataPath>Объект.ФайлКартинки</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ФайлКартинкиКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ФайлКартинкиРасширеннаяПодсказка" id="39"/>
+							<Events>
+								<Event name="OnChange">ФайлКартинкиПриИзменении</Event>
+								<Event name="StartChoice">ФайлКартинкиНачалоВыбора</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ПраваяКолонка" id="20">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сведения о регистрации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Roʻyxatga olish haqida maʼlumot</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правая колонка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻng ustun</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>StrongSeparation</Representation>
+					<ExtendedTooltip name="ПраваяКолонкаРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<InputField name="ОрганСертификации" id="21">
+							<DataPath>Объект.ОрганСертификации</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="ОрганСертификацииКонтекстноеМеню" id="22"/>
+							<ExtendedTooltip name="ОрганСертификацииРасширеннаяПодсказка" id="41"/>
+						</InputField>
+						<InputField name="ДатаВыдачи" id="9">
+							<DataPath>Объект.ДатаРегистрации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаВыдачиКонтекстноеМеню" id="10"/>
+							<ExtendedTooltip name="ДатаВыдачиРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="Номер" id="7">
+							<DataPath>Объект.Номер</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="43"/>
+						</InputField>
+						<InputField name="ДатаОкончания" id="11">
+							<DataPath>Объект.ДатаОкончания</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Действет до</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tegishli sana</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="12"/>
+							<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="44"/>
+						</InputField>
+						<UsualGroup name="СерияНомер" id="18">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Серия номер</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Raqam seriyasi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="СерияНомерРасширеннаяПодсказка" id="45"/>
+						</UsualGroup>
+						<UsualGroup name="ПериодДействия" id="19">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Период действия</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Harakat davri</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Период действия</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Harakat davri</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ПериодДействияРасширеннаяПодсказка" id="46"/>
+						</UsualGroup>
+						<InputField name="КодОКП" id="23">
+							<DataPath>Объект.КодОКП</DataPath>
+							<ContextMenu name="КодОКПКонтекстноеМеню" id="24"/>
+							<ExtendedTooltip name="КодОКПРасширеннаяПодсказка" id="47"/>
+						</InputField>
+						<InputField name="Серия" id="5">
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СерияКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="СерияРасширеннаяПодсказка" id="48"/>
+						</InputField>
+						<InputField name="КодТНВЭД" id="25">
+							<DataPath>Объект.КодТНВЭД</DataPath>
+							<ContextMenu name="КодТНВЭДКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="КодТНВЭДРасширеннаяПодсказка" id="49"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комментарий" id="15">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="16"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="50"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Сертификаты</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="АдресКартинки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес картинки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm manzili</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ДействиеФормыФайлы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Файлы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fayllar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Действие формы файлы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Amaldagi fayl harakati</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДействиеФормыФайлы</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

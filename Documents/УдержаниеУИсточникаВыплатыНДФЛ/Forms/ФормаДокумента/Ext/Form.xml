@@ -1,0 +1,1393 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="186">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="187"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛевая" id="188">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛеваяРасширеннаяПодсказка" id="189"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерДата" id="190">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam sana</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Номер сана гуруҳи</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam sana</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Номер сана гуруҳи</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="191"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПравая" id="192">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh o'ng</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh o'ng</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПраваяРасширеннаяПодсказка" id="193"/>
+					<ChildItems>
+						<InputField name="Подразделения" id="236">
+							<DataPath>Объект.Подразделение</DataPath>
+							<ChoiceParameterLinks>
+								<xr:Link>
+									<xr:Name>Отбор.Владелец</xr:Name>
+									<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+									<xr:ValueChange>Clear</xr:ValueChange>
+								</xr:Link>
+							</ChoiceParameterLinks>
+							<ContextMenu name="ПодразделенияКонтекстноеМеню" id="237"/>
+							<ExtendedTooltip name="ПодразделенияРасширеннаяПодсказка" id="238"/>
+						</InputField>
+						<InputField name="Ответственный" id="13">
+							<DataPath>Объект.Ответственный</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="15"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Саҳифалар</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<Page name="ГруппаНДФЛСведенияОДоходах" id="27">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сведения о доходах</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Daromadlar to'g'risida ma'lumot</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Даромад маълумотлари</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНДФЛСведенияОДоходахРасширеннаяПодсказка" id="28"/>
+					<ChildItems>
+						<Table name="НДФЛСведенияОДоходах" id="29">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НДФЛСведенияОДоходах</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НДФЛСведенияОДоходахКонтекстноеМеню" id="30"/>
+							<AutoCommandBar name="НДФЛСведенияОДоходахКоманднаяПанель" id="31">
+								<ChildItems>
+									<Button name="НДФЛСведенияОДоходахПодборФизЛиц" id="212">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПодборФизЛицСведенияОДоходах</CommandName>
+										<ExtendedTooltip name="НДФЛСведенияОДоходахПодборФизЛицРасширеннаяПодсказка" id="213"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="НДФЛСведенияОДоходахРасширеннаяПодсказка" id="32"/>
+							<SearchStringAddition name="НДФЛСведенияОДоходахСтрокаПоиска" id="33">
+								<AdditionSource>
+									<Item>НДФЛСведенияОДоходах</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛСведенияОДоходахСтрокаПоискаКонтекстноеМеню" id="34"/>
+								<ExtendedTooltip name="НДФЛСведенияОДоходахСтрокаПоискаРасширеннаяПодсказка" id="35"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НДФЛСведенияОДоходахСостояниеПросмотра" id="36">
+								<AdditionSource>
+									<Item>НДФЛСведенияОДоходах</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛСведенияОДоходахСостояниеПросмотраКонтекстноеМеню" id="37"/>
+								<ExtendedTooltip name="НДФЛСведенияОДоходахСостояниеПросмотраРасширеннаяПодсказка" id="38"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НДФЛСведенияОДоходахУправлениеПоиском" id="39">
+								<AdditionSource>
+									<Item>НДФЛСведенияОДоходах</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛСведенияОДоходахУправлениеПоискомКонтекстноеМеню" id="40"/>
+								<ExtendedTooltip name="НДФЛСведенияОДоходахУправлениеПоискомРасширеннаяПодсказка" id="41"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="ChoiceProcessing">НДФЛСведенияОДоходахОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="НДФЛСведенияОДоходахНомерСтроки" id="42">
+									<DataPath>Объект.НДФЛСведенияОДоходах.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛСведенияОДоходахНомерСтрокиКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахНомерСтрокиРасширеннаяПодсказка" id="44"/>
+								</LabelField>
+								<ColumnGroup name="НДФЛСведенияОДоходахГруппаФизЛицо" id="194">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа физ лицо</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar toʻgʻrisida maʼlumotlar guruh jismoniy shaxs</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа физ лицо</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar toʻgʻrisida maʼlumotlar guruh jismoniy shaxs</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахГруппаФизЛицоРасширеннаяПодсказка" id="195"/>
+									<ChildItems>
+										<InputField name="НДФЛСведенияОДоходахФизЛицо" id="45">
+											<DataPath>Объект.НДФЛСведенияОДоходах.ФизЛицо</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахФизЛицоКонтекстноеМеню" id="46"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахФизЛицоРасширеннаяПодсказка" id="47"/>
+										</InputField>
+										<InputField name="НДФЛСведенияОДоходахПодразделениеОрганизации" id="66">
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахПодразделениеОрганизацииКонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахПодразделениеОрганизацииРасширеннаяПодсказка" id="68"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="НДФЛСведенияОДоходахДатаДохода" id="48">
+									<DataPath>Объект.НДФЛСведенияОДоходах.ДатаДохода</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛСведенияОДоходахДатаДоходаКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахДатаДоходаРасширеннаяПодсказка" id="50"/>
+									<Events>
+										<Event name="OnChange">НДФЛСведенияОДоходахДатаДоходаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<ColumnGroup name="НДФЛСведенияОДоходахГруппаПериод" id="196">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа период</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar toʻgʻrisida maʼlumotlar guruh davr</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа период</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar toʻgʻrisida maʼlumotlar guruh davr</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахГруппаПериодРасширеннаяПодсказка" id="197"/>
+									<ChildItems>
+										<InputField name="НДФЛСведенияОДоходахМесяцНалоговогоПериода" id="51">
+											<DataPath>Объект.НДФЛСведенияОДоходах.МесяцНалоговогоПериода</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>ДФ=ъММММ ггггъ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+											</Format>
+											<EditFormat>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>ДФ=ъММММ ггггъ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+											</EditFormat>
+											<ContextMenu name="НДФЛСведенияОДоходахМесяцНалоговогоПериодаКонтекстноеМеню" id="52"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахМесяцНалоговогоПериодаРасширеннаяПодсказка" id="53"/>
+										</InputField>
+										<InputField name="НДФЛСведенияОДоходахПериодРегистрации" id="54">
+											<DataPath>Объект.НДФЛСведенияОДоходах.ПериодРегистрации</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахПериодРегистрацииКонтекстноеМеню" id="55"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахПериодРегистрацииРасширеннаяПодсказка" id="56"/>
+											<Events>
+												<Event name="OnChange">НДФЛСведенияОДоходахПериодРегистрацииПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НДФЛСведенияОДоходахГруппаДоход" id="198">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа доход</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar toʻgʻrisida maʼlumotlar daromad guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа доход</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar toʻgʻrisida maʼlumotlar daromad guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахГруппаДоходРасширеннаяПодсказка" id="199"/>
+									<ChildItems>
+										<InputField name="НДФЛСведенияОДоходахКодДохода" id="57">
+											<DataPath>Объект.НДФЛСведенияОДоходах.КодДохода</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахКодДоходаКонтекстноеМеню" id="58"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахКодДоходаРасширеннаяПодсказка" id="59"/>
+										</InputField>
+										<InputField name="НДФЛСведенияОДоходахСуммаДохода" id="60">
+											<DataPath>Объект.НДФЛСведенияОДоходах.СуммаДохода</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахСуммаДоходаКонтекстноеМеню" id="61"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахСуммаДоходаРасширеннаяПодсказка" id="62"/>
+											<Events>
+												<Event name="OnChange">НДФЛСведенияОДоходахСуммаДоходаПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НДФЛСведенияОДоходахГруппаВычета" id="239">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа вычета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar to'g'risida ma'lumotlar ushlab qolish guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛСведения о доходах группа вычета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Daromadlar to'g'risida ma'lumotlar ushlab qolish guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахГруппаВычетаРасширеннаяПодсказка" id="240"/>
+									<ChildItems>
+										<InputField name="НДФЛСведенияОДоходахКодВычета" id="241">
+											<DataPath>Объект.НДФЛСведенияОДоходах.КодВычета</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахКодВычетаКонтекстноеМеню" id="242"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахКодВычетаРасширеннаяПодсказка" id="243"/>
+											<Events>
+												<Event name="OnChange">НДФЛСведенияОДоходахКодВычетаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="НДФЛСведенияОДоходахСуммаВычета" id="244">
+											<DataPath>Объект.НДФЛСведенияОДоходах.СуммаВычета</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛСведенияОДоходахСуммаВычетаКонтекстноеМеню" id="245"/>
+											<ExtendedTooltip name="НДФЛСведенияОДоходахСуммаВычетаРасширеннаяПодсказка" id="246"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="НДФЛСведенияОДоходахДокументОснование" id="63">
+									<DataPath>Объект.НДФЛСведенияОДоходах.ДокументОснование</DataPath>
+									<UserVisible>
+										<xr:Common>false</xr:Common>
+									</UserVisible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛСведенияОДоходахДокументОснованиеКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="НДФЛСведенияОДоходахДокументОснованиеРасширеннаяПодсказка" id="65"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНДФЛИсчисленныйШкала" id="69">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исчисленный</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisoblangan</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНДФЛИсчисленныйШкалаРасширеннаяПодсказка" id="70"/>
+					<ChildItems>
+						<Table name="НДФЛИсчисленныйШкала" id="71">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НДФЛИсчисленныйШкала</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НДФЛИсчисленныйШкалаКонтекстноеМеню" id="72"/>
+							<AutoCommandBar name="НДФЛИсчисленныйШкалаКоманднаяПанель" id="73">
+								<ChildItems>
+									<Button name="НДФЛИсчисленныйШкалаПодборФизЛиц" id="214">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПодборФизЛицИсчиленный</CommandName>
+										<ExtendedTooltip name="НДФЛИсчисленныйШкалаПодборФизЛицРасширеннаяПодсказка" id="215"/>
+									</Button>
+									<Popup name="ЗаполнитьИсчисленный" id="226">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить исчисленный</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Hisoblangan to'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗаполнитьИсчисленныйРасширеннаяПодсказка" id="227"/>
+										<ChildItems>
+											<Button name="НДФЛИсчисленныйШкалаЗаполнитьСуммыИсчисленный" id="228">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьСуммыИсчисленный</CommandName>
+												<Font bold="true" kind="AutoFont"/>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить суммами, расчитанными по доходам</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Daromadlar boʻyicha hisoblangan miqdorlar bilan to'ldirish</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="НДФЛИсчисленныйШкалаЗаполнитьСуммыИсчисленныйРасширеннаяПодсказка" id="229"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="НДФЛИсчисленныйШкалаРасширеннаяПодсказка" id="74"/>
+							<SearchStringAddition name="НДФЛИсчисленныйШкалаСтрокаПоиска" id="75">
+								<AdditionSource>
+									<Item>НДФЛИсчисленныйШкала</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛИсчисленныйШкалаСтрокаПоискаКонтекстноеМеню" id="76"/>
+								<ExtendedTooltip name="НДФЛИсчисленныйШкалаСтрокаПоискаРасширеннаяПодсказка" id="77"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НДФЛИсчисленныйШкалаСостояниеПросмотра" id="78">
+								<AdditionSource>
+									<Item>НДФЛИсчисленныйШкала</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛИсчисленныйШкалаСостояниеПросмотраКонтекстноеМеню" id="79"/>
+								<ExtendedTooltip name="НДФЛИсчисленныйШкалаСостояниеПросмотраРасширеннаяПодсказка" id="80"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НДФЛИсчисленныйШкалаУправлениеПоиском" id="81">
+								<AdditionSource>
+									<Item>НДФЛИсчисленныйШкала</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛИсчисленныйШкалаУправлениеПоискомКонтекстноеМеню" id="82"/>
+								<ExtendedTooltip name="НДФЛИсчисленныйШкалаУправлениеПоискомРасширеннаяПодсказка" id="83"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="ChoiceProcessing">НДФЛИсчисленныйШкалаОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="НДФЛИсчисленныйШкалаНомерСтроки" id="84">
+									<DataPath>Объект.НДФЛИсчисленныйШкала.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛИсчисленныйШкалаНомерСтрокиКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="НДФЛИсчисленныйШкалаНомерСтрокиРасширеннаяПодсказка" id="86"/>
+								</LabelField>
+								<InputField name="НДФЛИсчисленныйШкалаФизЛицо" id="87">
+									<DataPath>Объект.НДФЛИсчисленныйШкала.ФизЛицо</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛИсчисленныйШкалаФизЛицоКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="НДФЛИсчисленныйШкалаФизЛицоРасширеннаяПодсказка" id="89"/>
+								</InputField>
+								<ColumnGroup name="НДФЛИсчисленныйШкалаГруппаПериод" id="200">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛИсчисленный шкала группа период</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Hisoblangan shkalasi guruh davr</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛИсчисленный шкала группа период</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Hisoblangan shkalasi guruh davr</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛИсчисленныйШкалаГруппаПериодРасширеннаяПодсказка" id="201"/>
+									<ChildItems>
+										<InputField name="НДФЛИсчисленныйШкалаМесяцНалоговогоПериода" id="93">
+											<DataPath>Объект.НДФЛИсчисленныйШкала.МесяцНалоговогоПериода</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>ДФ=ъММММ ггггъ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+											</Format>
+											<EditFormat>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>ДФ=ъММММ ггггъ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+											</EditFormat>
+											<ContextMenu name="НДФЛИсчисленныйШкалаМесяцНалоговогоПериодаКонтекстноеМеню" id="94"/>
+											<ExtendedTooltip name="НДФЛИсчисленныйШкалаМесяцНалоговогоПериодаРасширеннаяПодсказка" id="95"/>
+											<Events>
+												<Event name="OnChange">НДФЛИсчисленныйШкалаМесяцНалоговогоПериодаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="НДФЛИсчисленныйШкалаПериодРегистрации" id="90">
+											<DataPath>Объект.НДФЛИсчисленныйШкала.ПериодРегистрации</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛИсчисленныйШкалаПериодРегистрацииКонтекстноеМеню" id="91"/>
+											<ExtendedTooltip name="НДФЛИсчисленныйШкалаПериодРегистрацииРасширеннаяПодсказка" id="92"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НДФЛИсчисленныйШкалаГруппаНалог" id="202">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛИсчисленный шкала группа налог</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Hisoblangan shkala guruh soliq</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛИсчисленный шкала группа налог</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Hisoblangan shkala guruh soliq</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛИсчисленныйШкалаГруппаНалогРасширеннаяПодсказка" id="203"/>
+									<ChildItems>
+										<InputField name="НДФЛИсчисленныйШкалаСтавкаНалогообложения" id="96">
+											<DataPath>Объект.НДФЛИсчисленныйШкала.СтавкаНалогообложения</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛИсчисленныйШкалаСтавкаНалогообложенияКонтекстноеМеню" id="97"/>
+											<ExtendedTooltip name="НДФЛИсчисленныйШкалаСтавкаНалогообложенияРасширеннаяПодсказка" id="98"/>
+										</InputField>
+										<InputField name="НДФЛИсчисленныйШкалаНалог" id="99">
+											<DataPath>Объект.НДФЛИсчисленныйШкала.Налог</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛИсчисленныйШкалаНалогКонтекстноеМеню" id="100"/>
+											<ExtendedTooltip name="НДФЛИсчисленныйШкалаНалогРасширеннаяПодсказка" id="101"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНДФЛУдержанный" id="102">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удержанный</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ushlab qolingan</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНДФЛУдержанныйРасширеннаяПодсказка" id="103"/>
+					<ChildItems>
+						<Table name="НДФЛУдержанный" id="104">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НДФЛУдержанный</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НДФЛУдержанныйКонтекстноеМеню" id="105"/>
+							<AutoCommandBar name="НДФЛУдержанныйКоманднаяПанель" id="106">
+								<ChildItems>
+									<Button name="НДФЛУдержанныйПодборФизЛиц" id="216">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПодборФизЛицУдержанный</CommandName>
+										<ExtendedTooltip name="НДФЛУдержанныйПодборФизЛицРасширеннаяПодсказка" id="217"/>
+									</Button>
+									<Popup name="ЗаполнитьУдержанный" id="222">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить удержанный</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish ushlab qolingan</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗаполнитьУдержанныйРасширеннаяПодсказка" id="223"/>
+										<ChildItems>
+											<Button name="НДФЛУдержанныйЗаполнитьСуммыУдержанный" id="224">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьСуммыУдержанный</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить суммами исчисленного налого</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Hisoblangan soliq miqdorlari bilan to'ldirish</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="НДФЛУдержанныйЗаполнитьСуммыУдержанныйРасширеннаяПодсказка" id="225"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="НДФЛУдержанныйРасширеннаяПодсказка" id="107"/>
+							<SearchStringAddition name="НДФЛУдержанныйСтрокаПоиска" id="108">
+								<AdditionSource>
+									<Item>НДФЛУдержанный</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛУдержанныйСтрокаПоискаКонтекстноеМеню" id="109"/>
+								<ExtendedTooltip name="НДФЛУдержанныйСтрокаПоискаРасширеннаяПодсказка" id="110"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НДФЛУдержанныйСостояниеПросмотра" id="111">
+								<AdditionSource>
+									<Item>НДФЛУдержанный</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛУдержанныйСостояниеПросмотраКонтекстноеМеню" id="112"/>
+								<ExtendedTooltip name="НДФЛУдержанныйСостояниеПросмотраРасширеннаяПодсказка" id="113"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НДФЛУдержанныйУправлениеПоиском" id="114">
+								<AdditionSource>
+									<Item>НДФЛУдержанный</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НДФЛУдержанныйУправлениеПоискомКонтекстноеМеню" id="115"/>
+								<ExtendedTooltip name="НДФЛУдержанныйУправлениеПоискомРасширеннаяПодсказка" id="116"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="ChoiceProcessing">НДФЛУдержанныйОбработкаВыбора</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="НДФЛУдержанныйНомерСтроки" id="117">
+									<DataPath>Объект.НДФЛУдержанный.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛУдержанныйНомерСтрокиКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="НДФЛУдержанныйНомерСтрокиРасширеннаяПодсказка" id="119"/>
+								</LabelField>
+								<InputField name="НДФЛУдержанныйФизЛицо" id="120">
+									<DataPath>Объект.НДФЛУдержанный.ФизЛицо</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НДФЛУдержанныйФизЛицоКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="НДФЛУдержанныйФизЛицоРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<ColumnGroup name="НДФЛУдержанныйГруппаПериод" id="204">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛУдержанный группа период</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS ushlangan guruh davr</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛУдержанный группа период</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS ushlangan guruh davr</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛУдержанныйГруппаПериодРасширеннаяПодсказка" id="205"/>
+									<ChildItems>
+										<InputField name="НДФЛУдержанныйМесяцНалоговогоПериода" id="126">
+											<DataPath>Объект.НДФЛУдержанный.МесяцНалоговогоПериода</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>ДФ=ъММММ ггггъ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+											</Format>
+											<EditFormat>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>ДФ=ъММММ ггггъ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>ДФ='ММММ гггг'</v8:content>
+												</v8:item>
+											</EditFormat>
+											<ContextMenu name="НДФЛУдержанныйМесяцНалоговогоПериодаКонтекстноеМеню" id="127"/>
+											<ExtendedTooltip name="НДФЛУдержанныйМесяцНалоговогоПериодаРасширеннаяПодсказка" id="128"/>
+											<Events>
+												<Event name="OnChange">НДФЛУдержанныйМесяцНалоговогоПериодаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="НДФЛУдержанныйПериодРегистрации" id="123">
+											<DataPath>Объект.НДФЛУдержанный.ПериодРегистрации</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛУдержанныйПериодРегистрацииКонтекстноеМеню" id="124"/>
+											<ExtendedTooltip name="НДФЛУдержанныйПериодРегистрацииРасширеннаяПодсказка" id="125"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НДФЛУдержанныйГруппаНалог" id="206">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛУдержанный группа налог</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Saqlangan guruh soliq</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НДФЛУдержанный группа налог</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>JSHDS Saqlangan guruh soliq</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НДФЛУдержанныйГруппаНалогРасширеннаяПодсказка" id="207"/>
+									<ChildItems>
+										<InputField name="НДФЛУдержанныйСтавкаНалогообложения" id="129">
+											<DataPath>Объект.НДФЛУдержанный.СтавкаНалогообложения</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛУдержанныйСтавкаНалогообложенияКонтекстноеМеню" id="130"/>
+											<ExtendedTooltip name="НДФЛУдержанныйСтавкаНалогообложенияРасширеннаяПодсказка" id="131"/>
+										</InputField>
+										<InputField name="НДФЛУдержанныйНалог" id="132">
+											<DataPath>Объект.НДФЛУдержанный.Налог</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НДФЛУдержанныйНалогКонтекстноеМеню" id="133"/>
+											<ExtendedTooltip name="НДФЛУдержанныйНалогРасширеннаяПодсказка" id="134"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаОтражениеВУчете" id="135">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отражение в учете</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Muhosabada aks ettirish</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОтражениеВУчетеРасширеннаяПодсказка" id="136"/>
+					<ChildItems>
+						<Table name="ОтражениеВУчете" id="137">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОтражениеВУчете</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОтражениеВУчетеКонтекстноеМеню" id="138"/>
+							<AutoCommandBar name="ОтражениеВУчетеКоманднаяПанель" id="139">
+								<ChildItems>
+									<Popup name="Заполнить" id="220">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="221"/>
+										<ChildItems>
+											<Button name="ОтражениеВУчетеЗаполнитьПоУмолчанию" id="218">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьПоУмолчанию</CommandName>
+												<ExtendedTooltip name="ОтражениеВУчетеЗаполнитьПоУмолчаниюРасширеннаяПодсказка" id="219"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОтражениеВУчетеРасширеннаяПодсказка" id="140"/>
+							<SearchStringAddition name="ОтражениеВУчетеСтрокаПоиска" id="141">
+								<AdditionSource>
+									<Item>ОтражениеВУчете</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОтражениеВУчетеСтрокаПоискаКонтекстноеМеню" id="142"/>
+								<ExtendedTooltip name="ОтражениеВУчетеСтрокаПоискаРасширеннаяПодсказка" id="143"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОтражениеВУчетеСостояниеПросмотра" id="144">
+								<AdditionSource>
+									<Item>ОтражениеВУчете</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОтражениеВУчетеСостояниеПросмотраКонтекстноеМеню" id="145"/>
+								<ExtendedTooltip name="ОтражениеВУчетеСостояниеПросмотраРасширеннаяПодсказка" id="146"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОтражениеВУчетеУправлениеПоиском" id="147">
+								<AdditionSource>
+									<Item>ОтражениеВУчете</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОтражениеВУчетеУправлениеПоискомКонтекстноеМеню" id="148"/>
+								<ExtendedTooltip name="ОтражениеВУчетеУправлениеПоискомРасширеннаяПодсказка" id="149"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="BeforeRowChange">ОтражениеВУчетеПередНачаломИзменения</Event>
+								<Event name="OnChange">ОтражениеВУчетеПриИзменении</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ОтражениеВУчетеНомерСтроки" id="150">
+									<DataPath>Объект.ОтражениеВУчете.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОтражениеВУчетеНомерСтрокиКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="ОтражениеВУчетеНомерСтрокиРасширеннаяПодсказка" id="152"/>
+								</LabelField>
+								<ColumnGroup name="ОтражениеВУчетеГруппаФизЛицо" id="210">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отражение в учете группа физ лицо</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Buxgalteriyada aks ettirish guruh jismoniy shaxs</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отражение в учете группа физ лицо</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Buxgalteriyada aks ettirish guruh jismoniy shaxs</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОтражениеВУчетеГруппаФизЛицоРасширеннаяПодсказка" id="211"/>
+									<ChildItems>
+										<InputField name="ОтражениеВУчетеПериодРегистрации" id="183">
+											<DataPath>Объект.ОтражениеВУчете.ПериодРегистрации</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОтражениеВУчетеПериодРегистрацииКонтекстноеМеню" id="184"/>
+											<ExtendedTooltip name="ОтражениеВУчетеПериодРегистрацииРасширеннаяПодсказка" id="185"/>
+										</InputField>
+										<InputField name="ОтражениеВУчетеФизлицо" id="180">
+											<DataPath>Объект.ОтражениеВУчете.Физлицо</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОтражениеВУчетеФизлицоКонтекстноеМеню" id="181"/>
+											<ExtendedTooltip name="ОтражениеВУчетеФизлицоРасширеннаяПодсказка" id="182"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ОтражениеВУчетеСчетДт" id="153">
+									<DataPath>Объект.ОтражениеВУчете.СчетДт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОтражениеВУчетеСчетДтКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="ОтражениеВУчетеСчетДтРасширеннаяПодсказка" id="155"/>
+									<Events>
+										<Event name="OnChange">ОтражениеВУчетеСчетДтПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОтражениеВУчетеСчетКт" id="247">
+									<DataPath>Объект.ОтражениеВУчете.СчетКт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОтражениеВУчетеСчетКтКонтекстноеМеню" id="248"/>
+									<ExtendedTooltip name="ОтражениеВУчетеСчетКтРасширеннаяПодсказка" id="249"/>
+								</InputField>
+								<ColumnGroup name="ОтражениеВУчетеГруппаСубконто" id="208">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отражение в учете группа субконто</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobda aks ettirish subkonto guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отражение в учете группа субконто</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobda aks ettirish subkonto guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОтражениеВУчетеГруппаСубконтоРасширеннаяПодсказка" id="209"/>
+									<ChildItems>
+										<InputField name="ОтражениеВУчетеСубконтоДт1" id="156">
+											<DataPath>Объект.ОтражениеВУчете.СубконтоДт1</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Субконто</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Subkonto</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Субконто</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОтражениеВУчетеСубконтоДт1КонтекстноеМеню" id="157"/>
+											<ExtendedTooltip name="ОтражениеВУчетеСубконтоДт1РасширеннаяПодсказка" id="158"/>
+											<Events>
+												<Event name="OnChange">ОтражениеВУчетеСубконтоДт1ПриИзменении</Event>
+												<Event name="StartChoice">ОтражениеВУчетеСубконтоДт1НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="ОтражениеВУчетеСубконтоДт2" id="230">
+											<DataPath>Объект.ОтражениеВУчете.СубконтоДт2</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОтражениеВУчетеСубконтоДт2КонтекстноеМеню" id="231"/>
+											<ExtendedTooltip name="ОтражениеВУчетеСубконтоДт2РасширеннаяПодсказка" id="232"/>
+											<Events>
+												<Event name="OnChange">ОтражениеВУчетеСубконтоДт2ПриИзменении</Event>
+												<Event name="StartChoice">ОтражениеВУчетеСубконтоДт2НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="ОтражениеВУчетеСубконтоДт3" id="233">
+											<DataPath>Объект.ОтражениеВУчете.СубконтоДт3</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content> </v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОтражениеВУчетеСубконтоДт3КонтекстноеМеню" id="234"/>
+											<ExtendedTooltip name="ОтражениеВУчетеСубконтоДт3РасширеннаяПодсказка" id="235"/>
+											<Events>
+												<Event name="OnChange">ОтражениеВУчетеСубконтоДт3ПриИзменении</Event>
+												<Event name="StartChoice">ОтражениеВУчетеСубконтоДт3НачалоВыбора</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ОтражениеВУчетеСумма" id="177">
+									<DataPath>Объект.ОтражениеВУчете.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОтражениеВУчетеСуммаКонтекстноеМеню" id="178"/>
+									<ExtendedTooltip name="ОтражениеВУчетеСуммаРасширеннаяПодсказка" id="179"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Комментарий" id="10">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="12"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.УдержаниеУИсточникаВыплатыНДФЛ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.ОтражениеВУчете">
+					<Column name="СубконтоДт1Доступность" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто дт1 доступность</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Subkonto dt1 mavjudligi</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="СубконтоДт2Доступность" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто дт2 доступность</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Subkonto dt2 mavjudligi</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="СубконтоДт3Доступность" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто дт3 доступность</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Subkonto dt3 mavjudligi</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВалютаРегламентированногоУчета" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта регламентированного учета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tartibga solingan buxgalteriya valyutasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тартибга солинадиган бухгалтерия валютаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПодборФизЛицИсчиленный" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Танлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор физ лиц исчиленный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarni tanlash hisoblangan</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборФизЛицИсчиленный</Action>
+		</Command>
+		<Command name="ПодборФизЛицСведенияОДоходах" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Танлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор физ лиц сведения о доходах</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarni tanlash daromadlar to'g'risidagi ma'lumotlar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборФизЛицСведенияОДоходах</Action>
+		</Command>
+		<Command name="ПодборФизЛицУдержанный" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Танлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор физ лиц удержанный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarni tanlash ushlab qolingan</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборФизЛицУдержанный</Action>
+		</Command>
+		<Command name="ЗаполнитьПоУмолчанию" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить проводки по умолчанию</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>O'tkazmalarni Sukut Boʻyicha To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по умолчанию</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Standart bo'yicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоУмолчанию</Action>
+		</Command>
+		<Command name="ЗаполнитьСуммыУдержанный" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить суммы удержанный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ushlab qolingan miqdorlarni to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить суммы удержанный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ushlab qolingan miqdorlarni to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСуммыУдержанный</Action>
+		</Command>
+		<Command name="ЗаполнитьСуммыИсчисленный" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить суммы исчисленный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish miqdorlar hisoblangan</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСуммыИсчисленный</Action>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,712 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<ButtonGroup name="ГруппаКоманднаяПанель" id="92">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа командная панель</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Guruh buyruqlar paneli</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Буйруқлар панели гуруҳи</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа командная панель</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Guruh buyruqlar paneli</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Буйруқлар панели гуруҳи</v8:content>
+					</v8:item>
+				</ToolTip>
+				<CommandSource>Form</CommandSource>
+				<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="93"/>
+			</ButtonGroup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Наименование" id="53">
+			<DataPath>Объект.Description</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="54"/>
+			<ExtendedTooltip name="НаименованиеExtendedTooltip" id="55"/>
+		</InputField>
+		<InputField name="Владелец" id="89">
+			<DataPath>Объект.Owner</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="90"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="91"/>
+		</InputField>
+		<InputField name="Родитель" id="94">
+			<DataPath>Объект.Parent</DataPath>
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<ContextMenu name="РодительКонтекстноеМеню" id="95"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="96"/>
+		</InputField>
+		<UsualGroup name="РасходМатериалов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Материалы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Materiallar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Материаллар</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход материалов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Materiallar sarfi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="РасходМатериаловExtendedTooltip" id="2"/>
+			<ChildItems>
+				<UsualGroup name="Выход" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выход</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Chiqish</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Чиқиш</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выход</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Chiqish</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Чиқиш</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ВыходExtendedTooltip" id="4"/>
+					<ChildItems>
+						<LabelDecoration name="НормаРасходаНадпись" id="5">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Норма расхода на</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Sarflash normasi uchun</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НормаРасходаНадписьКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="НормаРасходаНадписьРасширеннаяПодсказка" id="7"/>
+						</LabelDecoration>
+						<InputField name="Количество" id="8">
+							<DataPath>Объект.Количество</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Норма расхода на</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Sarflash normasi uchun</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>5</MaxWidth>
+							<DropListButton>false</DropListButton>
+							<ChoiceButton>false</ChoiceButton>
+							<ContextMenu name="КоличествоКонтекстноеМеню" id="9"/>
+							<ExtendedTooltip name="КоличествоExtendedTooltip" id="10"/>
+						</InputField>
+						<LabelField name="ЕдиницаИзмерения" id="11">
+							<DataPath>Объект.Owner.ЕдиницаИзмерения</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<MaxWidth>2</MaxWidth>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="ЕдиницаИзмеренияКонтекстноеМеню" id="12"/>
+							<ExtendedTooltip name="ЕдиницаИзмеренияExtendedTooltip" id="13"/>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
+				<Pages name="Группа" id="128">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Гуруҳ</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Гуруҳ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<PagesRepresentation>TabsOnTop</PagesRepresentation>
+					<ExtendedTooltip name="ГруппаРасширеннаяПодсказка" id="129"/>
+					<ChildItems>
+						<Page name="ГруппаИсходныеКомплектующие" id="126">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Исходные комплектующие</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Dastlabki komplektlar</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа исходные комплектующие</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh chiqish komplektatsiya ajratish asoslari</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<ExtendedTooltip name="ГруппаИсходныеКомплектующиеРасширеннаяПодсказка" id="127"/>
+							<ChildItems>
+								<Table name="ИсходныеКомплектующие" id="56">
+									<Representation>List</Representation>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>Объект.ИсходныеКомплектующие</DataPath>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="ИсходныеКомплектующиеКонтекстноеМеню" id="57"/>
+									<AutoCommandBar name="ИсходныеКомплектующиеКоманднаяПанель" id="58">
+										<Autofill>false</Autofill>
+										<ChildItems>
+											<Button name="ИсходныеКомплектующиеДобавить" id="81">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Item.ИсходныеКомплектующие.StandardCommand.Add</CommandName>
+												<ExtendedTooltip name="ИсходныеКомплектующиеДобавитьРасширеннаяПодсказка" id="82"/>
+											</Button>
+											<ButtonGroup name="ИсходныеКомплектующиеДействия" id="83">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Исходные комплектующие - Действия</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Asosiy komplektlar - Harakatlar</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Исходные комплектующие действия</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Dastlabki komplektlar harakatlari</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ИсходныеКомплектующиеДействияРасширеннаяПодсказка" id="84"/>
+												<ChildItems>
+													<Button name="ИсходныеКомплектующиеПодобратьМатериалы" id="85">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ПодобратьМатериалы</CommandName>
+														<ExtendedTooltip name="ИсходныеКомплектующиеПодобратьМатериалыExtendedTooltip" id="86"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+											<ButtonGroup name="ИсходныеКомплектующиеКнопкиКоманднойПанели" id="87">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Исходные комплектующие кнопки командной панели</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Dastlabki tarkibiy qismlar buyruqlar paneli</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Исходные комплектующие кнопки командной панели</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Dastlabki tarkibiy qismlar buyruqlar paneli</v8:content>
+													</v8:item>
+												</ToolTip>
+												<CommandSource>Item.ИсходныеКомплектующие</CommandSource>
+												<ExtendedTooltip name="ИсходныеКомплектующиеКнопкиКоманднойПанелиРасширеннаяПодсказка" id="88"/>
+											</ButtonGroup>
+											<Button name="ИсходныеКомплектующиеИзменитьФорму" id="97">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+												<ExtendedTooltip name="ИсходныеКомплектующиеИзменитьФормуРасширеннаяПодсказка" id="98"/>
+											</Button>
+											<Button name="ИсходныеКомплектующиеЗагрузитьДанныеИзExcel" id="140">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗагрузитьДанныеИзExcel</CommandName>
+												<ExtendedTooltip name="ИсходныеКомплектующиеЗагрузитьДанныеИзExcelРасширеннаяПодсказка" id="141"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ИсходныеКомплектующиеРасширеннаяПодсказка" id="59"/>
+									<SearchStringAddition name="ИсходныеКомплектующиеСтрокаПоиска" id="60">
+										<AdditionSource>
+											<Item>ИсходныеКомплектующие</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ИсходныеКомплектующиеСтрокаПоискаКонтекстноеМеню" id="61"/>
+										<ExtendedTooltip name="ИсходныеКомплектующиеСтрокаПоискаРасширеннаяПодсказка" id="62"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ИсходныеКомплектующиеСостояниеПросмотра" id="63">
+										<AdditionSource>
+											<Item>ИсходныеКомплектующие</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ИсходныеКомплектующиеСостояниеПросмотраКонтекстноеМеню" id="64"/>
+										<ExtendedTooltip name="ИсходныеКомплектующиеСостояниеПросмотраРасширеннаяПодсказка" id="65"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ИсходныеКомплектующиеУправлениеПоиском" id="66">
+										<AdditionSource>
+											<Item>ИсходныеКомплектующие</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ИсходныеКомплектующиеУправлениеПоискомКонтекстноеМеню" id="67"/>
+										<ExtendedTooltip name="ИсходныеКомплектующиеУправлениеПоискомРасширеннаяПодсказка" id="68"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<LabelField name="ИсходныеКомплектующиеНомерСтроки" id="69">
+											<DataPath>Объект.ИсходныеКомплектующие.LineNumber</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ИсходныеКомплектующиеНомерСтрокиКонтекстноеМеню" id="70"/>
+											<ExtendedTooltip name="ИсходныеКомплектующиеНомерСтрокиExtendedTooltip" id="71"/>
+										</LabelField>
+										<InputField name="ИсходныеКомплектующиеНоменклатура" id="72">
+											<DataPath>Объект.ИсходныеКомплектующие.Номенклатура</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ChoiceFoldersAndItems>FoldersAndItems</ChoiceFoldersAndItems>
+											<ContextMenu name="ИсходныеКомплектующиеНоменклатураКонтекстноеМеню" id="73"/>
+											<ExtendedTooltip name="ИсходныеКомплектующиеНоменклатураExtendedTooltip" id="74"/>
+											<Events>
+												<Event name="OnChange">ИсходныеКомплектующиеНоменклатураПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ИсходныеКомплектующиеКоличество" id="75">
+											<DataPath>Объект.ИсходныеКомплектующие.Количество</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<EditMode>EnterOnInput</EditMode>
+											<HeaderHorizontalAlign>Right</HeaderHorizontalAlign>
+											<FooterDataPath>Объект.ИсходныеКомплектующие.TotalКоличество</FooterDataPath>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>10</MaxWidth>
+											<ContextMenu name="ИсходныеКомплектующиеКоличествоКонтекстноеМеню" id="76"/>
+											<ExtendedTooltip name="ИсходныеКомплектующиеКоличествоExtendedTooltip" id="77"/>
+										</InputField>
+										<LabelField name="ИсходныеКомплектующиеНоменклатураЕдиницаИзмерения" id="78">
+											<DataPath>Объект.ИсходныеКомплектующие.Номенклатура.ЕдиницаИзмерения</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Единица</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>O'lchov birligi</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Единица измерения</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>O'lchov birligi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Бирлик</v8:content>
+												</v8:item>
+											</ToolTip>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.ИсходныеКомплектующие.Номенклатура.ЕдиницаИзмерения</FooterDataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ИсходныеКомплектующиеНоменклатураЕдиницаИзмеренияКонтекстноеМеню" id="79"/>
+											<ExtendedTooltip name="ИсходныеКомплектующиеНоменклатураЕдиницаИзмеренияExtendedTooltip" id="80"/>
+										</LabelField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаВозвратныеОтходы" id="124">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Возвратные отходы</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qaytariladigan chiqindilar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Қайтарилувчи чиқиндилар</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа возвратные отходы</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh qaytariladigan chiqindilar</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<ExtendedTooltip name="ГруппаВозвратныеОтходыРасширеннаяПодсказка" id="125"/>
+							<ChildItems>
+								<Table name="ВозвратныеОтходы" id="99">
+									<Representation>List</Representation>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<AutoMarkIncomplete>false</AutoMarkIncomplete>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>Объект.ВозвратныеОтходы</DataPath>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="ВозвратныеОтходыКонтекстноеМеню" id="100"/>
+									<AutoCommandBar name="ВозвратныеОтходыКоманднаяПанель" id="101"/>
+									<ExtendedTooltip name="ВозвратныеОтходыРасширеннаяПодсказка" id="102"/>
+									<SearchStringAddition name="ВозвратныеОтходыСтрокаПоиска" id="103">
+										<AdditionSource>
+											<Item>ВозвратныеОтходы</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ВозвратныеОтходыСтрокаПоискаКонтекстноеМеню" id="104"/>
+										<ExtendedTooltip name="ВозвратныеОтходыСтрокаПоискаРасширеннаяПодсказка" id="105"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ВозвратныеОтходыСостояниеПросмотра" id="106">
+										<AdditionSource>
+											<Item>ВозвратныеОтходы</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ВозвратныеОтходыСостояниеПросмотраКонтекстноеМеню" id="107"/>
+										<ExtendedTooltip name="ВозвратныеОтходыСостояниеПросмотраРасширеннаяПодсказка" id="108"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ВозвратныеОтходыУправлениеПоиском" id="109">
+										<AdditionSource>
+											<Item>ВозвратныеОтходы</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ВозвратныеОтходыУправлениеПоискомКонтекстноеМеню" id="110"/>
+										<ExtendedTooltip name="ВозвратныеОтходыУправлениеПоискомРасширеннаяПодсказка" id="111"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<LabelField name="ВозвратныеОтходыНомерСтроки" id="112">
+											<DataPath>Объект.ВозвратныеОтходы.LineNumber</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ВозвратныеОтходыНомерСтрокиКонтекстноеМеню" id="113"/>
+											<ExtendedTooltip name="ВозвратныеОтходыНомерСтрокиРасширеннаяПодсказка" id="114"/>
+										</LabelField>
+										<InputField name="ВозвратныеОтходыНоменклатура" id="115">
+											<DataPath>Объект.ВозвратныеОтходы.Номенклатура</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ВозвратныеОтходыНоменклатураКонтекстноеМеню" id="116"/>
+											<ExtendedTooltip name="ВозвратныеОтходыНоменклатураРасширеннаяПодсказка" id="117"/>
+										</InputField>
+										<InputField name="ВозвратныеОтходыКоличество" id="118">
+											<DataPath>Объект.ВозвратныеОтходы.Количество</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ВозвратныеОтходыКоличествоКонтекстноеМеню" id="119"/>
+											<ExtendedTooltip name="ВозвратныеОтходыКоличествоРасширеннаяПодсказка" id="120"/>
+										</InputField>
+										<InputField name="ВозвратныеОтходыПолеИсходныеКомплектующие" id="121">
+											<DataPath>Объект.ВозвратныеОтходы.Номенклатура.ЕдиницаИзмерения</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ВозвратныеОтходыПолеИсходныеКомплектующиеКонтекстноеМеню" id="122"/>
+											<ExtendedTooltip name="ВозвратныеОтходыПолеИсходныеКомплектующиеРасширеннаяПодсказка" id="123"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаПодписи" id="130">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подписи</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Imzolar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Имзолар</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа подписи</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh imzo</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Имзо гуруҳи</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаПодписиРасширеннаяПодсказка" id="131"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаФизЛица" id="138">
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа физ лица</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh jismoniy shaxslar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="ГруппаФизЛицаРасширеннаяПодсказка" id="139"/>
+									<ChildItems>
+										<InputField name="ФизЛицо" id="135">
+											<DataPath>Объект.ФизЛицо</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Утверждаю</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tasdiqlayman</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ФизЛицоКонтекстноеМеню" id="136"/>
+											<ExtendedTooltip name="ФизЛицоРасширеннаяПодсказка" id="137"/>
+										</InputField>
+										<InputField name="НачальникПроизводства" id="132">
+											<DataPath>Объект.НачальникПроизводства</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Начальник производства</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НачальникПроизводстваКонтекстноеМеню" id="133"/>
+											<ExtendedTooltip name="НачальникПроизводстваРасширеннаяПодсказка" id="134"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДействияФормы" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа действия формы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh forma harakatlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа действия формы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh forma harakatlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДействияФормыРасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<Button name="Ок" id="49">
+					<Type>UsualButton</Type>
+					<CommandName>Form.StandardCommand.WriteAndClose</CommandName>
+					<BackColor>#FFE100</BackColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ОК</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>OK</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ОК</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ОкРасширеннаяПодсказка" id="50"/>
+				</Button>
+				<Button name="Отмена" id="51">
+					<Type>UsualButton</Type>
+					<CommandName>Form.StandardCommand.Cancel</CommandName>
+					<ExtendedTooltip name="ОтменаРасширеннаяПодсказка" id="52"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.СпецификацииНоменклатуры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПодобратьМатериалы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Танлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подобрать материалы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Materiallarni tanlash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодобратьМатериалы</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗагрузитьДанныеИзExcel" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные из Excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Exceldan ma'lumotlarni yuklash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные из excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>exceldan ma'lumotlarni yuklash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ФорматExcel</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьДанныеИзExcel</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ОткрытоИзКарточкиНоменклатуры">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

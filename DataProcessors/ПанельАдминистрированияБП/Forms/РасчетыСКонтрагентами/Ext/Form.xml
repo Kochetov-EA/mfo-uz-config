@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>en</v8:lang>
+			<v8:content>Расчеты с контрагентами</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Расчеты с контрагентами</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Kontragentlar bilan hisob-kitoblar</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>Контрагентлар билан ҳисоб-китоблар</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаФормаЗаписатьИЗакрыть" id="9">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ФормаЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="ФормаФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="10"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаАналитическийУчет" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа аналитический учет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh analitik hisob</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа аналитический учет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh analitik hisob</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>54</Width>
+			<Group>Vertical</Group>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаАналитическийУчетРасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<LabelDecoration name="Надпись" id="1">
+					<Width>47</Width>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет расчетов с контрагентами всегда ведется по контрагентам и договорам. 
+Дополнительно ведется аналитический учет:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НадписьРасширеннаяПодсказка" id="3"/>
+				</LabelDecoration>
+				<CheckBoxField name="РасчетПоДокументам" id="6">
+					<DataPath>ВестиРасчетыПоДокументам</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По документам расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hujjatlar boʻyicha hisoblar</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<CheckBoxType>CheckBox</CheckBoxType>
+					<ContextMenu name="РасчетПоДокументамКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="РасчетПоДокументамРасширеннаяПодсказка" id="8"/>
+					<Events>
+						<Event name="OnChange">РасчетПоДокументамПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<CheckBoxField name="ОтключитьРегламентнуюОперациюЗачетАвансовыхПлатежейПоКонтрагентам" id="27">
+					<DataPath>ОтключитьРегламентнуюОперациюЗачетАвансовыхПлатежейПоКонтрагентам</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОтключитьРегламентнуюОперациюЗачетАвансовыхПлатежейПоКонтрагентамКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ОтключитьРегламентнуюОперациюЗачетАвансовыхПлатежейПоКонтрагентамРасширеннаяПодсказка" id="29"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="РасчетДолговПоВзаиморасчетам" id="21">
+			<DataPath>РасчетДолговПоВзаиморасчетам</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отображение состояния взаиморасчетов с контрагентами</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragentlar bilan o‘zaro hisob-kitob holatini ko‘rsatish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Контрагентлар билан ўзаро ҳисоб-китоблар ҳолатини кўрсатиш</v8:content>
+				</v8:item>
+			</Title>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Механизм расчета суммы задолженности по взаиморасчетам между организацией и контрагентами.</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashkilot va kontragentlar o‘rtasidagi o‘zaro hisob-kitob bo‘yicha qarz miqdorini hisoblash mexanizmi.</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ташкилот ва контрагентлар ўртасидаги ўзаро ҳисоб-китоблар бўйича қарз миқдорини ҳисоблаш механизми.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="РасчетДолговПоВзаиморасчетамКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="РасчетДолговПоВзаиморасчетамРасширеннаяПодсказка" id="23"/>
+			<Events>
+				<Event name="OnChange">РасчетДолговПоВзаиморасчетамПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<CheckBoxField name="РасчетДолгаНаТекущуюДату" id="24">
+			<DataPath>РасчетДолгаНаТекущуюДату</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="РасчетДолгаНаТекущуюДатуКонтекстноеМеню" id="25"/>
+			<ExtendedTooltip name="РасчетДолгаНаТекущуюДатуРасширеннаяПодсказка" id="26"/>
+		</CheckBoxField>
+		<UsualGroup name="ГруппаСпособЗачетаАвансов" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Способ зачета авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslarni hisobga olish usuli</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Способ зачета авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslarni hisobga olish usuli</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Width>55</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаСпособЗачетаАвансовРасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<LabelDecoration name="НадписьСпособЗачетаАвансов" id="16">
+					<Width>53</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Система позволяет настроить соответсвия счетов, по которым производится зачет авансов по контрагентам. Если соответсвия не установлены, то зачет авансов производиться по всем счетам в разрезе каждого контрагента и каждого договора.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>
+Tizim kontragentlar bo'yicha avanslarni hisobga oladigan schyotlarning mosligini sozlash imkonini beradi. Agar moslik o'rnatilmagan bo'lsa, u holda avanslar har bir kontragent va har bir shartnoma kesimida barcha schyotlar bo'yicha hisobga olinadi.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьСпособЗачетаАвансовКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="НадписьСпособЗачетаАвансовРасширеннаяПодсказка" id="18"/>
+				</LabelDecoration>
+				<CheckBoxField name="ЗачитыватьАвансыКонтрагентовПоСчетам" id="13">
+					<DataPath>ЗачитыватьАвансыКонтрагентовПоСчетам</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>CheckBox</CheckBoxType>
+					<ContextMenu name="ЗачитыватьАвансыКонтрагентовПоСчетамКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ЗачитыватьАвансыКонтрагентовПоСчетамРасширеннаяПодсказка" id="15"/>
+					<Events>
+						<Event name="OnChange">ЗачитыватьАвансыКонтрагентовПоСчетамПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<Button name="ОткрытьСчетаСоответствияДляЗачетаАвансов" id="19">
+					<Type>Hyperlink</Type>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<CommandName>Form.Command.ОткрытьСчетаСоответствияДляЗачетаАвансов</CommandName>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<ExtendedTooltip name="ОткрытьСчетаСоответствияДляЗачетаАвансовРасширеннаяПодсказка" id="20"/>
+				</Button>
+				<LabelDecoration name="НадписьСчетаИсключенияИзЗачетаАванса" id="32">
+					<Width>53</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Система позволяет устанавливать исключения из механизма зачета авансов в регламентной операции при закрытии месяца. Исключения рекомендуется устанавливать для счетов учета долгосрочной задолженности и резервов по расчетам.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Система позволяет устанавливать исключения из механизма зачета авансов в регламентной операции при закрытии месяца. Исключения рекомендуется устанавливать для счетов учета долгосрочной задолженности и резервов по расчетам.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tizim oy yakunida  reglament amaliyotida avanslarni hisobga olish mexanizmidan istisnolarni o‘rnatishga imkon beradi. Istisnolarni uzoq muddatli qarz hisob schyotlari va hisob-kitoblar boʻyicha zaxiralar uchun oʻrnatish tavsiya etiladi.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Система позволяет устанавливать исключения из механизма зачета авансов в регламентной операции при закрытии месяца. Исключения рекомендуется устанавливать для счетов учета долгосрочной задолженности и резервов по расчетам.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьСчетаИсключенияИзЗачетаАвансаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="НадписьСчетаИсключенияИзЗачетаАвансаРасширеннаяПодсказка" id="34"/>
+				</LabelDecoration>
+				<Button name="ОткрытьСчетаИсключенияИзЗачетаАванса" id="30">
+					<Type>Hyperlink</Type>
+					<CommandName>Form.Command.ОткрытьСчетаИсключенияИзЗачетаАванса</CommandName>
+					<ExtendedTooltip name="ОткрытьСчетаИсключенияИзЗачетаАвансаРасширеннаяПодсказка" id="31"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанельАдминистрированияБП</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ВестиРасчетыПоДокументам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вести расчеты по документам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjatlar boʻyicha hisob-kitoblarni yuritish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ЗачитыватьАвансыКонтрагентовПоСчетам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зачитывать авансы по контрагентам только по установленным соответсвиям счетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragentlar bo'yicha avanslarni faqat schyotlar mosliklari bo'yicha hisobga olish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасчетДолговПоВзаиморасчетам" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет долгов по взаиморасчетам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Oʻzaro hisob-kitoblar boʻyicha qarzlarni hisoblash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ўзаро ҳисоб-китоблар бўйича қарзларни ҳисоблаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасчетДолгаНаТекущуюДату" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитывать результат на текущую дату</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Joriy sanaga natijani hisoblash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ўзаро ҳисоб-китоблар бўйича қарзларни ҳисоблаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ОтключитьРегламентнуюОперациюЗачетАвансовыхПлатежейПоКонтрагентам" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отключить регламентную операцию "Зачет авансовых платежей по контрагентам"</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>""Kontragentlar bo'yicha avans to'lovlarini hisobga olish" reglament amalini o'chirish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ФормаЗаписатьИЗакрыть" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Форма записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Forma yozish va yopish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ФормаЗаписатьИЗакрыть</Action>
+		</Command>
+		<Command name="ОткрытьСчетаСоответствияДляЗачетаАвансов" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить соответствия счетов для зачета авансов по контрагентам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragentlar boʻyicha avanslarni hisobga olish uchun schyotlar mosligini o‘rnatish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть счета соответствия для зачета авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslarni hisobga olish uchun muvofiqlik schyotlarini ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСчетаСоответствияДляЗачетаАвансов</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьСчетаИсключенияИзЗачетаАванса" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Счета, подлежащие исключению из зачета авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета, подлежащие исключению из зачета авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslarni hisobga olishdan chiqarilishi lozim boʻlgan schyotlar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Счета, подлежащие исключению из зачета авансов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть счета соответствия для зачета авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslarni hisobga olish uchun muvofiqlik schyotlarini ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСчетаИсключенияИзЗачетаАванса</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

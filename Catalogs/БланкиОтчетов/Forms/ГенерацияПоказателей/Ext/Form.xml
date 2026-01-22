@@ -1,0 +1,1089 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Генерация показателей отчета</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Hisobot ko'rsatkichlarini generatsiya qilish</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаЗаписатьИЗакрыть" id="8">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьExtendedTooltip" id="64"/>
+			</Button>
+			<Button name="ФормаЗакрыть" id="9">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.StandardCommand.Close</CommandName>
+				<ExtendedTooltip name="ФормаЗакрытьExtendedTooltip" id="65"/>
+			</Button>
+			<Button name="ФормаСправка" id="10">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.Help</CommandName>
+				<ExtendedTooltip name="ФормаСправкаExtendedTooltip" id="66"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Карта" id="1">
+			<Representation>List</Representation>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Карта</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<ContextMenu name="КартаКонтекстноеМеню" id="2">
+				<ChildItems>
+					<Popup name="Строка_КМ" id="49">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Для текущей строки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Joriy qator uchun</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Строка</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Qator</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="Строка_КМExtendedTooltip" id="67"/>
+						<ChildItems>
+							<Button name="КартаНаследоватьНастройкиОтКолонкиДляСтроки_КМ" id="50">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтКолонкиДляСтроки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтКолонкиДляСтроки_КМExtendedTooltip" id="68"/>
+							</Button>
+							<Button name="КартаНаследоватьНастройкиОтСтрокДляСтроки_КМ" id="51">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтСтрокДляСтроки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтСтрокДляСтроки_КМExtendedTooltip" id="69"/>
+							</Button>
+							<ButtonGroup name="КартаГруппаСтрокаФлажки_КМ" id="52">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа строка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh qator belgilari</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа строка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh qator belgilari</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="КартаГруппаСтрокаФлажки_КМExtendedTooltip" id="70"/>
+								<ChildItems>
+									<Button name="КартаУстановитьФлажкиДляСтроки1" id="53">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УстановитьФлажкиДляСтроки</CommandName>
+										<ExtendedTooltip name="КартаУстановитьФлажкиДляСтроки1ExtendedTooltip" id="71"/>
+									</Button>
+									<Button name="КартаСнятьФлажкиДляСтроки1" id="54">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.СнятьФлажкиДляСтроки</CommandName>
+										<ExtendedTooltip name="КартаСнятьФлажкиДляСтроки1ExtendedTooltip" id="72"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+						</ChildItems>
+					</Popup>
+					<Popup name="Колонка_КМ" id="55">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Для текущей колонки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Joriy ustun uchun</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Колонка</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Ustun</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="Колонка_КМExtendedTooltip" id="73"/>
+						<ChildItems>
+							<Button name="КартаНаследоватьНастройкиОтКолонкиДляКолонки_КМ" id="56">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтКолонкиДляКолонки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтКолонкиДляКолонки_КМExtendedTooltip" id="74"/>
+							</Button>
+							<Button name="КартаНаследоватьНастройкиОтСтрокДляКолонки_КМ" id="57">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтСтрокДляКолонки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтСтрокДляКолонки_КМExtendedTooltip" id="75"/>
+							</Button>
+							<ButtonGroup name="КартаГруппаКолонкаФлажки_КМ" id="58">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа колонка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh ustun belgilar</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа колонка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh ustun belgilar</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="КартаГруппаКолонкаФлажки_КМExtendedTooltip" id="76"/>
+								<ChildItems>
+									<Button name="КартаУстановитьФлажкиДляКолонки1" id="59">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УстановитьФлажкиДляКолонки</CommandName>
+										<ExtendedTooltip name="КартаУстановитьФлажкиДляКолонки1ExtendedTooltip" id="77"/>
+									</Button>
+									<Button name="КартаСнятьФлажкиДляКолонки1" id="60">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.СнятьФлажкиДляКолонки</CommandName>
+										<ExtendedTooltip name="КартаСнятьФлажкиДляКолонки1ExtendedTooltip" id="78"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+						</ChildItems>
+					</Popup>
+					<Popup name="Показатель_КМ" id="61">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Для текущего показателя</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Joriy ko'rsatkich uchun</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показатель</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Ko'rsatkich</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="Показатель_КМExtendedTooltip" id="79"/>
+						<ChildItems>
+							<Button name="КартаНаследоватьНастройкиОтКолонки_КМ" id="62">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтКолонки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтКолонки_КМExtendedTooltip" id="80"/>
+							</Button>
+							<Button name="КартаНаследоватьНастройкиОтСтрок_КМ" id="63">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтСтрок</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтСтрок_КМExtendedTooltip" id="81"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="КартаКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Popup name="Строка" id="34">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Для текущей строки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Joriy qator uchun</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Строка</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Qator</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="СтрокаExtendedTooltip" id="82"/>
+						<ChildItems>
+							<Button name="КартаНаследоватьНастройкиОтКолонкиДляСтроки" id="37">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтКолонкиДляСтроки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтКолонкиДляСтрокиExtendedTooltip" id="83"/>
+							</Button>
+							<Button name="КартаНаследоватьНастройкиОтСтрокДляСтроки" id="38">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтСтрокДляСтроки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтСтрокДляСтрокиExtendedTooltip" id="84"/>
+							</Button>
+							<ButtonGroup name="КартаГруппаСтрокаФлажки" id="41">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа строка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh qator belgilari</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа строка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh qator belgilari</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="КартаГруппаСтрокаФлажкиExtendedTooltip" id="85"/>
+								<ChildItems>
+									<Button name="КартаУстановитьФлажкиДляСтроки" id="40">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УстановитьФлажкиДляСтроки</CommandName>
+										<ExtendedTooltip name="КартаУстановитьФлажкиДляСтрокиExtendedTooltip" id="86"/>
+									</Button>
+									<Button name="КартаСнятьФлажкиДляСтроки" id="39">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.СнятьФлажкиДляСтроки</CommandName>
+										<ExtendedTooltip name="КартаСнятьФлажкиДляСтрокиExtendedTooltip" id="87"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+						</ChildItems>
+					</Popup>
+					<Popup name="Колонка" id="35">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Для текущей колонки</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Joriy ustun uchun</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Колонка</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Ustun</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="КолонкаExtendedTooltip" id="88"/>
+						<ChildItems>
+							<Button name="КартаНаследоватьНастройкиОтКолонкиДляКолонки" id="42">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтКолонкиДляКолонки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтКолонкиДляКолонкиExtendedTooltip" id="89"/>
+							</Button>
+							<Button name="КартаНаследоватьНастройкиОтСтрокДляКолонки" id="43">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтСтрокДляКолонки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтСтрокДляКолонкиExtendedTooltip" id="90"/>
+							</Button>
+							<ButtonGroup name="КартаГруппаКолонкаФлажки" id="44">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа колонка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh ustun belgilar</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Карта группа колонка флажки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Karta guruh ustun belgilar</v8:content>
+									</v8:item>
+								</ToolTip>
+								<ExtendedTooltip name="КартаГруппаКолонкаФлажкиExtendedTooltip" id="91"/>
+								<ChildItems>
+									<Button name="КартаУстановитьФлажкиДляКолонки" id="45">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УстановитьФлажкиДляКолонки</CommandName>
+										<ExtendedTooltip name="КартаУстановитьФлажкиДляКолонкиExtendedTooltip" id="92"/>
+									</Button>
+									<Button name="КартаСнятьФлажкиДляКолонки" id="46">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.СнятьФлажкиДляКолонки</CommandName>
+										<ExtendedTooltip name="КартаСнятьФлажкиДляКолонкиExtendedTooltip" id="93"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+						</ChildItems>
+					</Popup>
+					<Popup name="Показатель" id="36">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Для текущего показателя</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Joriy ko'rsatkich uchun</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Показатель</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Ko'rsatkich</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ПоказательExtendedTooltip" id="94"/>
+						<ChildItems>
+							<Button name="КартаНаследоватьНастройкиОтКолонки" id="47">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтКолонки</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтКолонкиExtendedTooltip" id="95"/>
+							</Button>
+							<Button name="КартаНаследоватьНастройкиОтСтрок" id="48">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НаследоватьНастройкиОтСтрок</CommandName>
+								<ExtendedTooltip name="КартаНаследоватьНастройкиОтСтрокExtendedTooltip" id="96"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="КартаExtendedTooltip" id="97"/>
+			<SearchStringAddition name="КартаСтрокаПоиска" id="109">
+				<AdditionSource>
+					<Item>Карта</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КартаСтрокаПоискаКонтекстноеМеню" id="110"/>
+				<ExtendedTooltip name="КартаСтрокаПоискаРасширеннаяПодсказка" id="111"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КартаСостояниеПросмотра" id="112">
+				<AdditionSource>
+					<Item>Карта</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КартаСостояниеПросмотраКонтекстноеМеню" id="113"/>
+				<ExtendedTooltip name="КартаСостояниеПросмотраРасширеннаяПодсказка" id="114"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КартаУправлениеПоиском" id="115">
+				<AdditionSource>
+					<Item>Карта</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КартаУправлениеПоискомКонтекстноеМеню" id="116"/>
+				<ExtendedTooltip name="КартаУправлениеПоискомРасширеннаяПодсказка" id="117"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="КартаСтрока" id="4">
+					<DataPath>Карта.Строка</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<FixingInTable>Left</FixingInTable>
+					<BackColor>web:AliceBlue</BackColor>
+					<ContextMenu name="КартаСтрокаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="КартаСтрокаExtendedTooltip" id="98"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="Группа_Легенда" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Легенда</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа легенда</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh afsona</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="Группа_ЛегендаExtendedTooltip" id="99"/>
+			<ChildItems>
+				<UsualGroup name="Группа_НаследованиеОтСтроки" id="19">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа наследование от строки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh satrdan meros olish</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа наследование от строки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh satrdan meros olish</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа_НаследованиеОтСтрокиExtendedTooltip" id="100"/>
+					<ChildItems>
+						<PictureDecoration name="Картинка_НаследованиеОтСтроки" id="22">
+							<Width>6</Width>
+							<Height>1</Height>
+							<Picture>
+								<xr:Ref>CommonPicture.НаследованиеРеквизитовОтСтроки</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="Картинка_НаследованиеОтСтрокиКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="Картинка_НаследованиеОтСтрокиExtendedTooltip" id="101"/>
+						</PictureDecoration>
+						<LabelDecoration name="Надпись_НаследованиеОтСтроки" id="24">
+							<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Реквизиты показателя наследуются от строки</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ko'rsatkich rekvizitlari qatorlardan meros qilib olinadi</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Надпись_НаследованиеОтСтрокиКонтекстноеМеню" id="25"/>
+							<ExtendedTooltip name="Надпись_НаследованиеОтСтрокиExtendedTooltip" id="102"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа_НаследованиеОтКолонки" id="20">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа наследование от колонки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh ustundan meros olish</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа наследование от колонки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh ustundan meros olish</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа_НаследованиеОтКолонкиExtendedTooltip" id="103"/>
+					<ChildItems>
+						<PictureDecoration name="Картинка_НаследованиеОтКолонки" id="26">
+							<Width>6</Width>
+							<Height>1</Height>
+							<Picture>
+								<xr:Ref>CommonPicture.НаследованиеРеквизитовОтКолонки</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="Картинка_НаследованиеОтКолонкиКонтекстноеМеню" id="27"/>
+							<ExtendedTooltip name="Картинка_НаследованиеОтКолонкиExtendedTooltip" id="104"/>
+						</PictureDecoration>
+						<LabelDecoration name="Надпись_НаследованиеОтКолонки" id="28">
+							<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Реквизиты показателя наследуются от колонки</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ko'rsatkich rekvizitlari ustundan meros qilinadi</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Надпись_НаследованиеОтКолонкиКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="Надпись_НаследованиеОтКолонкиExtendedTooltip" id="105"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа_УжеСформированныеПоказатели" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа уже сформированные показатели</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh allaqachon shakllangan ko'rsatkichlar</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа уже сформированные показатели</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh allaqachon shakllangan ko'rsatkichlar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа_УжеСформированныеПоказателиExtendedTooltip" id="106"/>
+					<ChildItems>
+						<PictureDecoration name="Картинка_УжеСформированныеПоказатели" id="30">
+							<Width>6</Width>
+							<Height>1</Height>
+							<Picture>
+								<xr:Ref>CommonPicture.УжеСформированныйПоказатель</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="Картинка_УжеСформированныеПоказателиКонтекстноеМеню" id="31"/>
+							<ExtendedTooltip name="Картинка_УжеСформированныеПоказателиExtendedTooltip" id="107"/>
+						</PictureDecoration>
+						<LabelDecoration name="Надпись_УжеСформированныеПоказатели" id="32">
+							<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Уже сформированные показатели</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Allaqachon shakllangan ko'rsatkichlar</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="Надпись_УжеСформированныеПоказателиКонтекстноеМеню" id="33"/>
+							<ExtendedTooltip name="Надпись_УжеСформированныеПоказателиExtendedTooltip" id="108"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Карта" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Карта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Karta</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Строка" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Строка\Колонка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qator\Ustun</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтрокиОтчетов</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВидОтчета" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид отчета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot turi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыОтчетов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="МассивКодовСтрок" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Массив кодов строк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlar kodlari massivi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="МассивКодовКолонок" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Массив кодов колонок</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustunlar kodlari massivі</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ДлинаКодаСтроки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Длина кода строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator kodi uzunligi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДлинаКодаКолонки" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Длина кода колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustun kodi uzunligi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СтруктураКодовИСсылокНаКолонки" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структура кодов и ссылок на колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kodlar va ustunlarga havolalar tarkibi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="НаследоватьНастройкиОтСтрок" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator sozlamalaridan meros olish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для выбранных показателей при создании наследовать настройки строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlangan ko'rsatkichlar uchun yaratishda qator sozlamalarini meros olish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.СтрокиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="0" y="11"/>
+			</Picture>
+			<Action>НаследоватьНастройкиОтСтрок</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НаследоватьНастройкиОтКолонки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustundan sozlamalarni meros qilib olish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для выбранных показателей при создании наследовать настройки колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlangan ko'rsatkichlar uchun yaratishda ustun sozlamalarini meros qilib olish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.КолонкиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="1" y="10"/>
+			</Picture>
+			<Action>НаследоватьНастройкиОтКолонки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаписатьИЗакрыть" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bajarish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.GenerateReport</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗаписатьИЗакрыть</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УстановитьФлажкиДляСтроки" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить флажки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Belgilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить флажки для строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator uchun belgilarni o‘rnatish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>УстановитьФлажкиДляСтроки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УстановитьФлажкиДляКолонки" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить флажки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Belgilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить флажки для колонки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>УстановитьФлажкиДляКолонки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СнятьФлажкиДляСтроки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять флажки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Belgilashlarni olib tashlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять флажки для строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator uchun belgilarni olib tashlash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СнятьФлажкиДляСтроки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СнятьФлажкиДляКолонки" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять флажки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Belgilashlarni olib tashlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять флажки для колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustun uchun belgilarni olib tashlash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СнятьФлажкиДляКолонки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НаследоватьНастройкиОтКолонкиДляСтроки" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustundan sozlamalarni meros qilib olish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от колонки для строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator uchun ustundan sozlamalarni meros olish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.КолонкиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="1" y="10"/>
+			</Picture>
+			<Action>НаследоватьНастройкиОтКолонкиДляСтроки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НаследоватьНастройкиОтКолонкиДляКолонки" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustundan sozlamalarni meros qilib olish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от колонки для колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustundan ustun uchun sozlamalarni meros olish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.КолонкиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="1" y="10"/>
+			</Picture>
+			<Action>НаследоватьНастройкиОтКолонкиДляКолонки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НаследоватьНастройкиОтСтрокДляСтроки" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator sozlamalaridan meros olish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от строк для строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator uchun qatorlardan sozlamalarni meros olish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.СтрокиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="0" y="11"/>
+			</Picture>
+			<Action>НаследоватьНастройкиОтСтрокДляСтроки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НаследоватьНастройкиОтСтрокДляКолонки" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qator sozlamalaridan meros olish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наследовать настройки от строк для колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustun uchun qatorlardan sozlamalarni meros olish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.СтрокиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="0" y="11"/>
+			</Picture>
+			<Action>НаследоватьНастройкиОтСтрокДляКолонки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ВидОтчета">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыОтчетов</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="МассивКодовСтрок">
+			<Type/>
+		</Parameter>
+		<Parameter name="МассивКодовКолонок">
+			<Type/>
+		</Parameter>
+	</Parameters>
+</Form>

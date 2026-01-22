@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ТипКотировки" id="7">
+			<DataPath>Объект.ТипКотировки</DataPath>
+			<TitleHeight>1</TitleHeight>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТипКотировкиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ТипКотировкиРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ТипКотировкиПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаКонтрагент" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагент</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kontragent</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагент</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kontragent</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКонтрагентРасширеннаяПодсказка" id="49"/>
+			<ChildItems>
+				<InputField name="Контрагент" id="16">
+					<DataPath>Объект.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="ЦеннаяБумага" id="65">
+					<DataPath>Объект.ЦеннаяБумага</DataPath>
+					<ContextMenu name="ЦеннаяБумагаКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ЦеннаяБумагаРасширеннаяПодсказка" id="67"/>
+					<Events>
+						<Event name="OnChange">ЦеннаяБумагаПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Валюта" id="13">
+			<DataPath>Объект.Валюта</DataPath>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<EditMode>EnterOnInput</EditMode>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="ВалютаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ВалютаРасширеннаяПодсказка" id="15"/>
+			<Events>
+				<Event name="OnChange">ВалютаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ФункциональнаяВалюта" id="57">
+			<DataPath>Объект.ФункциональнаяВалюта</DataPath>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ContextMenu name="ФункциональнаяВалютаКонтекстноеМеню" id="58"/>
+			<ExtendedTooltip name="ФункциональнаяВалютаРасширеннаяПодсказка" id="59"/>
+			<Events>
+				<Event name="OnChange">ФункциональнаяВалютаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаКотировки" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа котировки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kotirovkalar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа котировки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kotirovkalar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКотировкиРасширеннаяПодсказка" id="53"/>
+			<ChildItems>
+				<InputField name="ВидКотировкиПоправка" id="39">
+					<DataPath>Объект.ВидКотировкиПоправка</DataPath>
+					<ContextMenu name="ВидКотировкиПоправкаКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="ВидКотировкиПоправкаРасширеннаяПодсказка" id="41"/>
+				</InputField>
+				<InputField name="БазовыйВидКотировки" id="19">
+					<DataPath>Объект.БазовыйВидКотировки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="БазовыйВидКотировкиКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="БазовыйВидКотировкиРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПроизводные" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа производные</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh hosilalar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа производные</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh hosilalar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПроизводныеРасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<InputField name="ПроцентНадБазовой" id="42">
+					<DataPath>Объект.ПроцентНадБазовой</DataPath>
+					<ContextMenu name="ПроцентНадБазовойКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="ПроцентНадБазовойРасширеннаяПодсказка" id="44"/>
+				</InputField>
+				<InputField name="ЗначениеНадБазовой" id="45">
+					<DataPath>Объект.ЗначениеНадБазовой</DataPath>
+					<ContextMenu name="ЗначениеНадБазовойКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="ЗначениеНадБазовойРасширеннаяПодсказка" id="47"/>
+				</InputField>
+				<InputField name="ФиксированноеЗначение" id="33">
+					<DataPath>Объект.ФиксированноеЗначение</DataPath>
+					<ContextMenu name="ФиксированноеЗначениеКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ФиксированноеЗначениеРасширеннаяПодсказка" id="35"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОписаниеЗначения" id="60">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа описание значения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qiymatlar tavsifi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа описание значения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qiymatlar tavsifi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОписаниеЗначенияРасширеннаяПодсказка" id="61"/>
+			<ChildItems>
+				<LabelField name="ТекущееЗначение" id="54">
+					<DataPath>ТекущееЗначениеКотировки</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущее значение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Joriy qiymat</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущее значение котировки</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Amaldagi kotirovka qiymati</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ТекущееЗначениеКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="ТекущееЗначениеРасширеннаяПодсказка" id="56"/>
+				</LabelField>
+				<LabelDecoration name="ДекорацияОписание" id="62">
+					<ContextMenu name="ДекорацияОписаниеКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ДекорацияОписаниеРасширеннаяПодсказка" id="64"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ВидыКотировокФинансовыхИнструментов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="КэшируемыеЗначения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кэшируемые значения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Keshlanadigan qiymatlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ТекущееЗначениеКотировки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущее значение котировки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Amaldagi kotirovka qiymati</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>4</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

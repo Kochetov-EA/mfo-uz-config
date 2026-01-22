@@ -1,0 +1,2573 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<ButtonGroup name="ГруппаВажныеКоманды" id="161">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Важные команды</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Muhim buyruqlar</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Зарур буйруқлар</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Важные команды</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Muhim buyruqlar</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Зарур буйруқлар</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаВажныеКомандыРасширеннаяПодсказка" id="162"/>
+				<ChildItems>
+					<Popup name="ПодменюПечать" id="241">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Печать</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Chop etish</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Чоп етиш</v8:content>
+							</v8:item>
+						</Title>
+						<Picture>
+							<xr:Ref>StdPicture.Print</xr:Ref>
+							<xr:LoadTransparent>true</xr:LoadTransparent>
+						</Picture>
+						<Representation>PictureAndText</Representation>
+						<ExtendedTooltip name="ПодменюПечатьРасширеннаяПодсказка" id="242"/>
+					</Popup>
+				</ChildItems>
+			</ButtonGroup>
+			<ButtonGroup name="ГруппаГлобальныеКоманды" id="163">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Глобальные команды</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Global buyruqlar</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Умумий буйруқлар</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Глобальные команды</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Global buyruqlar</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Умумий буйруқлар</v8:content>
+					</v8:item>
+				</ToolTip>
+				<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+				<ExtendedTooltip name="ГруппаГлобальныеКомандыРасширеннаяПодсказка" id="164"/>
+				<ChildItems>
+					<Button name="ОбщаяКомандаСтруктураПодчиненности" id="167">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.СвязанныеДокументы</CommandName>
+						<DataPath>Объект.Ref</DataPath>
+						<ExtendedTooltip name="ОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="168"/>
+					</Button>
+					<Button name="ОбщаяКомандаДополнительныеСведенияКоманднаяПанель" id="169">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.ДополнительныеСведенияКоманднаяПанель</CommandName>
+						<DataPath>Объект.Ref</DataPath>
+						<ExtendedTooltip name="ОбщаяКомандаДополнительныеСведенияКоманднаяПанельРасширеннаяПодсказка" id="170"/>
+					</Button>
+					<Button name="ОбщаяКомандаИсторияИзменений" id="203">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.ИсторияИзменений</CommandName>
+						<DataPath>Объект.Ref</DataPath>
+						<ExtendedTooltip name="ОбщаяКомандаИсторияИзмененийРасширеннаяПодсказка" id="204"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<Popup name="ПодменюЗаполнить" id="243">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Заполнить</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>To'ldirish</v8:content>
+					</v8:item>
+				</Title>
+				<Picture>
+					<xr:Ref>CommonPicture.ЗаполнитьФорму</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Representation>PictureAndText</Representation>
+				<ExtendedTooltip name="ПодменюДополнительныхОбработокЗаполненияРасширеннаяПодсказка" id="244"/>
+			</Popup>
+			<Button name="ФормаЗаполнитьВсеЗадолженности" id="104">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаполнитьВсеЗадолженности</CommandName>
+				<ExtendedTooltip name="ФормаЗаполнитьВсеЗадолженностиExtendedTooltip" id="105"/>
+			</Button>
+			<Popup name="ПодменюОтчеты" id="245">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Отчеты</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Hisobotlar</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Ҳисоботлар</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Подменю отчеты</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Hisobotlar ichki menyusi</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Ҳисоботлар пастки менюси</v8:content>
+					</v8:item>
+				</ToolTip>
+				<Picture>
+					<xr:Ref>CommonPicture.Отчеты</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Representation>PictureAndText</Representation>
+				<ExtendedTooltip name="ПодменюОтчетыРасширеннаяПодсказка" id="246"/>
+			</Popup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаExtendedTooltip" id="106"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаШапкаЛево" id="291">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаЛевоРасширеннаяПодсказка" id="292"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерДата" id="293">
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="294"/>
+							<ChildItems>
+								<InputField name="Номер" id="3">
+									<DataPath>Объект.Number</DataPath>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="НомерКонтекстноеМеню" id="4"/>
+									<ExtendedTooltip name="НомерExtendedTooltip" id="108"/>
+								</InputField>
+								<InputField name="Дата" id="5">
+									<DataPath>Объект.Date</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>dan</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>sana</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="6"/>
+									<ExtendedTooltip name="ДатаExtendedTooltip" id="109"/>
+								</InputField>
+								<PictureField name="СостояниеДокумента" id="200">
+									<DataPath>СостояниеДокумента</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<Width>2</Width>
+									<Height>1</Height>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.СостоянияДокумента</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<Border width="1">
+										<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+									</Border>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="СостояниеДокументаКонтекстноеМеню" id="201">
+										<Autofill>false</Autofill>
+									</ContextMenu>
+									<ExtendedTooltip name="СостояниеДокументаРасширеннаяПодсказка" id="202"/>
+								</PictureField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ВалютаДокумента" id="300">
+							<DataPath>Объект.ВалютаДокумента</DataPath>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ClearButton>true</ClearButton>
+							<OpenButton>false</OpenButton>
+							<ContextMenu name="ВалютаДокументаКонтекстноеМеню" id="301"/>
+							<ExtendedTooltip name="ВалютаДокументаРасширеннаяПодсказка" id="302"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаШапкаПраво" id="295">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаПравоРасширеннаяПодсказка" id="296"/>
+					<ChildItems>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="110"/>
+							<Events>
+								<Event name="OnChange">ОрганизацияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПодразделениеОрганизации" id="297">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<ClearButton>true</ClearButton>
+							<OpenButton>false</OpenButton>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="298"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="299"/>
+						</InputField>
+						<InputField name="СчетСписания" id="353">
+							<DataPath>Объект.СчетСписания</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobdan chiqarish schyoti</v8:content>
+								</v8:item>
+							</Title>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ClearButton>true</ClearButton>
+							<OpenButton>false</OpenButton>
+							<ContextMenu name="СчетСписанияКонтекстноеМеню" id="354"/>
+							<ExtendedTooltip name="СчетСписанияРасширеннаяПодсказка" id="355"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh sahifalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Саҳифа гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыExtendedTooltip" id="111"/>
+			<ChildItems>
+				<Page name="СтраницаДебиторы" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дебиторская задолженность</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Debitorlik qarzi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Дебитор қарздорлик</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница дебиторы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa debitorlar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>КоличествоДебиторов</TitleDataPath>
+					<ExtendedTooltip name="СтраницаДебиторыExtendedTooltip" id="112"/>
+					<ChildItems>
+						<Table name="Дебиторы" id="52">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Дебиторы</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДебиторыКонтекстноеМеню" id="53"/>
+							<AutoCommandBar name="ДебиторыКоманднаяПанель" id="54">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ДебиторыКнопкаДобавить" id="173">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Дебиторы.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ДебиторыКнопкаДобавитьРасширеннаяПодсказка" id="174"/>
+									</Button>
+									<ButtonGroup name="ДебиторыДействия" id="175">
+										<ExtendedTooltip name="ДебиторыДействияРасширеннаяПодсказка" id="176"/>
+										<ChildItems>
+											<Button name="ДебиторыЗаполнитьДебиторскуюЗадолженность" id="100">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьДебиторскуюЗадолженность</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>To'ldirish</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="ДебиторыЗаполнитьДебиторскуюЗадолженностьExtendedTooltip" id="114"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="ДебиторыКнопкиКоманднойПанели" id="177">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Дебиторы кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Debitorlar buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Дебиторы кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Debitorlar buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+										</ToolTip>
+										<CommandSource>Item.Дебиторы</CommandSource>
+										<ExtendedTooltip name="ДебиторыКнопкиКоманднойПанелиРасширеннаяПодсказка" id="178"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ДебиторыExtendedTooltip" id="115"/>
+							<SearchStringAddition name="ДебиторыСтрокаПоиска" id="205">
+								<AdditionSource>
+									<Item>Дебиторы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДебиторыСтрокаПоискаКонтекстноеМеню" id="206"/>
+								<ExtendedTooltip name="ДебиторыСтрокаПоискаРасширеннаяПодсказка" id="207"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДебиторыСостояниеПросмотра" id="208">
+								<AdditionSource>
+									<Item>Дебиторы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДебиторыСостояниеПросмотраКонтекстноеМеню" id="209"/>
+								<ExtendedTooltip name="ДебиторыСостояниеПросмотраРасширеннаяПодсказка" id="210"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДебиторыУправлениеПоиском" id="211">
+								<AdditionSource>
+									<Item>Дебиторы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДебиторыУправлениеПоискомКонтекстноеМеню" id="212"/>
+								<ExtendedTooltip name="ДебиторыУправлениеПоискомРасширеннаяПодсказка" id="213"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnEditEnd">ДебиторыПриОкончанииРедактирования</Event>
+								<Event name="AfterDeleteRow">ДебиторыПослеУдаления</Event>
+								<Event name="OnChange">ДебиторыПриИзменении</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ДебиторыПодразделениеОрганизации" id="247">
+									<DataPath>Дебиторы.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Владелец</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="ДебиторыПодразделениеОрганизацииКонтекстноеМеню" id="248"/>
+									<ExtendedTooltip name="ДебиторыПодразделениеОрганизацииРасширеннаяПодсказка" id="249"/>
+								</InputField>
+								<InputField name="ДебиторыКонтрагент" id="55">
+									<DataPath>Дебиторы.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ДебиторыКонтрагентКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="ДебиторыКонтрагентExtendedTooltip" id="116"/>
+								</InputField>
+								<InputField name="ДебиторыДоговорКонтрагента" id="250">
+									<DataPath>Дебиторы.ДоговорКонтрагента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Организация</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+										<xr:Link>
+											<xr:Name>Отбор.Владелец</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Items.Дебиторы.CurrentData.Контрагент</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="ДебиторыДоговорКонтрагентаКонтекстноеМеню" id="251"/>
+									<ExtendedTooltip name="ДебиторыДоговорКонтрагентаРасширеннаяПодсказка" id="252"/>
+								</InputField>
+								<InputField name="ДебиторыДокументРасчетов" id="253">
+									<DataPath>Дебиторы.ДокументРасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Организация</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+										<xr:Link>
+											<xr:Name>Отбор.Контрагент</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Items.Дебиторы.CurrentData.Контрагент</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="ДебиторыДокументРасчетовКонтекстноеМеню" id="254"/>
+									<ExtendedTooltip name="ДебиторыДокументРасчетовРасширеннаяПодсказка" id="255"/>
+								</InputField>
+								<ColumnGroup name="ДебиторыГруппаВалюты" id="277">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа валюты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar valyuta guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа валюты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar valyuta guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДебиторыГруппаВалютыРасширеннаяПодсказка" id="278"/>
+									<ChildItems>
+										<InputField name="ДебиторыВалютаВзаиморасчетов" id="256">
+											<DataPath>Дебиторы.ВалютаВзаиморасчетов</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыВалютаВзаиморасчетовКонтекстноеМеню" id="257"/>
+											<ExtendedTooltip name="ДебиторыВалютаВзаиморасчетовРасширеннаяПодсказка" id="258"/>
+										</InputField>
+										<InputField name="ДебиторыКурсВзаиморасчетов" id="262">
+											<DataPath>Дебиторы.КурсВзаиморасчетов</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыКурсВзаиморасчетовКонтекстноеМеню" id="263"/>
+											<ExtendedTooltip name="ДебиторыКурсВзаиморасчетовРасширеннаяПодсказка" id="264"/>
+											<Events>
+												<Event name="OnChange">ДебиторыКурсВзаиморасчетовПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ДебиторыСчетРасчетов" id="57">
+									<DataPath>Дебиторы.СчетРасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ChoiceParameters>
+										<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:boolean">false</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="ДебиторыСчетРасчетовКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ДебиторыСчетРасчетовExtendedTooltip" id="117"/>
+								</InputField>
+								<ColumnGroup name="ДебиторыГруппаСуммыДолга" id="285">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа суммы долга</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar guruh qarz miqdori</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа суммы долга</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar guruh qarz miqdori</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДебиторыГруппаСуммыДолгаРасширеннаяПодсказка" id="286"/>
+									<ChildItems>
+										<InputField name="ДебиторыСуммаДолгаВал" id="279">
+											<DataPath>Дебиторы.СуммаДолгаВал</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыСуммаДолгаВалКонтекстноеМеню" id="280"/>
+											<ExtendedTooltip name="ДебиторыСуммаДолгаВалРасширеннаяПодсказка" id="281"/>
+											<Events>
+												<Event name="OnChange">ДебиторыСуммаДолгаВалПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ДебиторыСуммаДолга" id="265">
+											<DataPath>Дебиторы.СуммаДолга</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыСуммаДолгаКонтекстноеМеню" id="266"/>
+											<ExtendedTooltip name="ДебиторыСуммаДолгаРасширеннаяПодсказка" id="267"/>
+											<Events>
+												<Event name="OnChange">ДебиторыСуммаДолгаПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ДебиторыСчетМСФО" id="268">
+									<DataPath>Дебиторы.СчетМСФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ChoiceParameters>
+										<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:boolean">false</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="ДебиторыСчетМСФОКонтекстноеМеню" id="269"/>
+									<ExtendedTooltip name="ДебиторыСчетМСФОРасширеннаяПодсказка" id="270"/>
+								</InputField>
+								<ColumnGroup name="ДебиторыГруппаСуммыМСФО" id="287">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа суммы МСФО</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar guruh MHXS miqdorlari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа суммы МСФО</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar guruh MHXS miqdorlari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДебиторыГруппаСуммыМСФОРасширеннаяПодсказка" id="288"/>
+									<ChildItems>
+										<InputField name="ДебиторыСуммаМСФОВал" id="282">
+											<DataPath>Дебиторы.СуммаМСФОВал</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыСуммаМСФОВалКонтекстноеМеню" id="283"/>
+											<ExtendedTooltip name="ДебиторыСуммаМСФОВалРасширеннаяПодсказка" id="284"/>
+											<Events>
+												<Event name="OnChange">ДебиторыСуммаМСФОВалПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ДебиторыСуммаМСФО" id="271">
+											<DataPath>Дебиторы.СуммаМСФО</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыСуммаМСФОКонтекстноеМеню" id="272"/>
+											<ExtendedTooltip name="ДебиторыСуммаМСФОРасширеннаяПодсказка" id="273"/>
+											<Events>
+												<Event name="OnChange">ДебиторыСуммаМСФОПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ДебиторыГруппаРазница" id="289">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа разница</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar guruh farq</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дебиторы группа разница</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Debitorlar guruh farq</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДебиторыГруппаРазницаРасширеннаяПодсказка" id="290"/>
+									<ChildItems>
+										<InputField name="ДебиторыРазницаВал" id="347">
+											<DataPath>Дебиторы.РазницаВал</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыРазницаВалКонтекстноеМеню" id="348"/>
+											<ExtendedTooltip name="ДебиторыРазницаВалРасширеннаяПодсказка" id="349"/>
+										</InputField>
+										<InputField name="ДебиторыРазница" id="274">
+											<DataPath>Дебиторы.Разница</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ДебиторыРазницаКонтекстноеМеню" id="275"/>
+											<ExtendedTooltip name="ДебиторыРазницаРасширеннаяПодсказка" id="276"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<CheckBoxField name="ДебиторыСписатьРазницу" id="259">
+									<DataPath>Дебиторы.СписатьРазницу</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ДебиторыСписатьРазницуКонтекстноеМеню" id="260"/>
+									<ExtendedTooltip name="ДебиторыСписатьРазницуРасширеннаяПодсказка" id="261"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаКредиторы" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кредиторская задолженность</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kreditorlik qarzi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница кредиторы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa kreditorlar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>КоличествоКредиторов</TitleDataPath>
+					<ExtendedTooltip name="СтраницаКредиторыExtendedTooltip" id="124"/>
+					<ChildItems>
+						<Table name="Кредиторы" id="65">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Кредиторы</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="КредиторыКонтекстноеМеню" id="66"/>
+							<AutoCommandBar name="КредиторыКоманднаяПанель" id="67">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="КредиторыКнопкаДобавить" id="183">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Кредиторы.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="КредиторыКнопкаДобавитьРасширеннаяПодсказка" id="184"/>
+									</Button>
+									<ButtonGroup name="КредиторыДействия" id="179">
+										<ExtendedTooltip name="КредиторыДействияРасширеннаяПодсказка" id="180"/>
+										<ChildItems>
+											<Button name="КредиторыЗаполнитьКредиторскуюЗадолженность" id="102">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьКредиторскуюЗадолженность</CommandName>
+												<ExtendedTooltip name="КредиторыЗаполнитьКредиторскуюЗадолженностьExtendedTooltip" id="126"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="КредиторыКнопкиКоманднойПанели" id="181">
+										<CommandSource>Item.Кредиторы</CommandSource>
+										<ExtendedTooltip name="КредиторыКнопкиКоманднойПанелиРасширеннаяПодсказка" id="182"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="КредиторыExtendedTooltip" id="127"/>
+							<SearchStringAddition name="КредиторыСтрокаПоиска" id="214">
+								<AdditionSource>
+									<Item>Кредиторы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КредиторыСтрокаПоискаКонтекстноеМеню" id="215"/>
+								<ExtendedTooltip name="КредиторыСтрокаПоискаРасширеннаяПодсказка" id="216"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="КредиторыСостояниеПросмотра" id="217">
+								<AdditionSource>
+									<Item>Кредиторы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КредиторыСостояниеПросмотраКонтекстноеМеню" id="218"/>
+								<ExtendedTooltip name="КредиторыСостояниеПросмотраРасширеннаяПодсказка" id="219"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="КредиторыУправлениеПоиском" id="220">
+								<AdditionSource>
+									<Item>Кредиторы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="КредиторыУправлениеПоискомКонтекстноеМеню" id="221"/>
+								<ExtendedTooltip name="КредиторыУправлениеПоискомРасширеннаяПодсказка" id="222"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnEditEnd">КредиторыПриОкончанииРедактирования</Event>
+								<Event name="AfterDeleteRow">КредиторыПослеУдаления</Event>
+								<Event name="OnChange">КредиторыПриИзменении</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="КредиторыПодразделениеОрганизации" id="303">
+									<DataPath>Кредиторы.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Владелец</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="КредиторыПодразделениеОрганизацииКонтекстноеМеню" id="304"/>
+									<ExtendedTooltip name="КредиторыПодразделениеОрганизацииРасширеннаяПодсказка" id="305"/>
+								</InputField>
+								<InputField name="КредиторыКонтрагент" id="68">
+									<DataPath>Кредиторы.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="КредиторыКонтрагентКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="КредиторыКонтрагентExtendedTooltip" id="128"/>
+								</InputField>
+								<InputField name="КредиторыДоговорКонтрагента" id="306">
+									<DataPath>Кредиторы.ДоговорКонтрагента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Организация</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+										<xr:Link>
+											<xr:Name>Отбор.Владелец</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Items.Дебиторы.CurrentData.Контрагент</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="КредиторыДоговорКонтрагентаКонтекстноеМеню" id="307"/>
+									<ExtendedTooltip name="КредиторыДоговорКонтрагентаРасширеннаяПодсказка" id="308"/>
+								</InputField>
+								<InputField name="КредиторыДокументРасчетов" id="309">
+									<DataPath>Кредиторы.ДокументРасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Организация</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+										<xr:Link>
+											<xr:Name>Отбор.Контрагент</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Items.Дебиторы.CurrentData.Контрагент</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="КредиторыДокументРасчетовКонтекстноеМеню" id="310"/>
+									<ExtendedTooltip name="КредиторыДокументРасчетовРасширеннаяПодсказка" id="311"/>
+								</InputField>
+								<ColumnGroup name="КредиторыГруппаВалюты" id="321">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа валюты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditorlar valyuta guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа валюты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditorlar valyuta guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="КредиторыГруппаВалютыРасширеннаяПодсказка" id="322"/>
+									<ChildItems>
+										<InputField name="КредиторыВалютаВзаиморасчетов" id="315">
+											<DataPath>Кредиторы.ВалютаВзаиморасчетов</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыВалютаВзаиморасчетовКонтекстноеМеню" id="316"/>
+											<ExtendedTooltip name="КредиторыВалютаВзаиморасчетовРасширеннаяПодсказка" id="317"/>
+										</InputField>
+										<InputField name="КредиторыКурсВзаиморасчетов" id="318">
+											<DataPath>Кредиторы.КурсВзаиморасчетов</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыКурсВзаиморасчетовКонтекстноеМеню" id="319"/>
+											<ExtendedTooltip name="КредиторыКурсВзаиморасчетовРасширеннаяПодсказка" id="320"/>
+											<Events>
+												<Event name="OnChange">КредиторыКурсВзаиморасчетовПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="КредиторыСчетРасчетов" id="70">
+									<DataPath>Кредиторы.СчетРасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ChoiceParameters>
+										<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:boolean">false</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="КредиторыСчетРасчетовКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="КредиторыСчетРасчетовExtendedTooltip" id="129"/>
+								</InputField>
+								<ColumnGroup name="КредиторыГруппаСуммыДолга" id="323">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа суммы долга</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditorlar qarz miqdori guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа суммы долга</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditorlar qarz miqdori guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="КредиторыГруппаСуммыДолгаРасширеннаяПодсказка" id="324"/>
+									<ChildItems>
+										<InputField name="КредиторыСуммаДолгаВал" id="325">
+											<DataPath>Кредиторы.СуммаДолгаВал</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыСуммаДолгаВалКонтекстноеМеню" id="326"/>
+											<ExtendedTooltip name="КредиторыСуммаДолгаВалРасширеннаяПодсказка" id="327"/>
+											<Events>
+												<Event name="OnChange">КредиторыСуммаДолгаВалПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="КредиторыСуммаДолга" id="328">
+											<DataPath>Кредиторы.СуммаДолга</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыСуммаДолгаКонтекстноеМеню" id="329"/>
+											<ExtendedTooltip name="КредиторыСуммаДолгаРасширеннаяПодсказка" id="330"/>
+											<Events>
+												<Event name="OnChange">КредиторыСуммаДолгаПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="КредиторыСчетМСФО" id="331">
+									<DataPath>Кредиторы.СчетМСФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ChoiceParameters>
+										<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:boolean">false</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="КредиторыСчетМСФОКонтекстноеМеню" id="332"/>
+									<ExtendedTooltip name="КредиторыСчетМСФОРасширеннаяПодсказка" id="333"/>
+								</InputField>
+								<ColumnGroup name="КредиторыГруппаСуммыМСФО" id="334">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа суммы МСФО</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditorlar guruhi MHXS miqdorlari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа суммы МСФО</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditorlar guruhi MHXS miqdorlari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="КредиторыГруппаСуммыМСФОРасширеннаяПодсказка" id="335"/>
+									<ChildItems>
+										<InputField name="КредиторыСуммаМСФОВал" id="336">
+											<DataPath>Кредиторы.СуммаМСФОВал</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыСуммаМСФОВалКонтекстноеМеню" id="337"/>
+											<ExtendedTooltip name="КредиторыСуммаМСФОВалРасширеннаяПодсказка" id="338"/>
+											<Events>
+												<Event name="OnChange">КредиторыСуммаМСФОВалПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="КредиторыСуммаМСФО" id="339">
+											<DataPath>Кредиторы.СуммаМСФО</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыСуммаМСФОКонтекстноеМеню" id="340"/>
+											<ExtendedTooltip name="КредиторыСуммаМСФОРасширеннаяПодсказка" id="341"/>
+											<Events>
+												<Event name="OnChange">КредиторыСуммаМСФОПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="КредиторыГруппаРазница" id="345">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа разница</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditорlar guruh farq</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Кредиторы группа разница</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kreditорlar guruh farq</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="КредиторыГруппаРазницаРасширеннаяПодсказка" id="346"/>
+									<ChildItems>
+										<InputField name="КредиторыРазницаВал" id="350">
+											<DataPath>Кредиторы.РазницаВал</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыРазницаВалКонтекстноеМеню" id="351"/>
+											<ExtendedTooltip name="КредиторыРазницаВалРасширеннаяПодсказка" id="352"/>
+										</InputField>
+										<InputField name="КредиторыРазница" id="342">
+											<DataPath>Кредиторы.Разница</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="КредиторыРазницаКонтекстноеМеню" id="343"/>
+											<ExtendedTooltip name="КредиторыРазницаРасширеннаяПодсказка" id="344"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<CheckBoxField name="КредиторыСписатьРазницу" id="312">
+									<DataPath>Кредиторы.СписатьРазницу</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="КредиторыСписатьРазницуКонтекстноеМеню" id="313"/>
+									<ExtendedTooltip name="КредиторыСписатьРазницуРасширеннаяПодсказка" id="314"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаСчетаРасчетов" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счета расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisoblar schyotlari</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисоб-китоблар ҳисоби</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список счетов, по которым производится инвентаризация расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob-kitoblarni inventarizatsiya qilish hisoblari roʻyxati</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>Объект.СчетаРасчетов.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="СтраницаСчетаРасчетовExtendedTooltip" id="136"/>
+					<ChildItems>
+						<Table name="СчетаРасчетов" id="78">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<AutoAddIncomplete>false</AutoAddIncomplete>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.СчетаРасчетов</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СчетаРасчетовКонтекстноеМеню" id="79"/>
+							<AutoCommandBar name="СчетаРасчетовКоманднаяПанель" id="80">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="СчетаРасчетовКнопкаДобавить" id="185">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.СчетаРасчетов.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="СчетаРасчетовКнопкаДобавитьРасширеннаяПодсказка" id="186"/>
+									</Button>
+									<ButtonGroup name="СчетаРасчетовДейтсвия" id="187">
+										<ExtendedTooltip name="СчетаРасчетовДейтсвияРасширеннаяПодсказка" id="188"/>
+										<ChildItems>
+											<Button name="СчетаРасчетовЗаполнитьСчетаПоУмолчанию" id="98">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ЗаполнитьСчетаПоУмолчанию</CommandName>
+												<ExtendedTooltip name="СчетаРасчетовЗаполнитьСчетаПоУмолчаниюExtendedTooltip" id="138"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="СчетаРасчетовКнопкиКоманднойПанели" id="189">
+										<CommandSource>Item.СчетаРасчетов</CommandSource>
+										<ExtendedTooltip name="СчетаРасчетовКнопкиКоманднойПанелиРасширеннаяПодсказка" id="190"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СчетаРасчетовExtendedTooltip" id="139"/>
+							<SearchStringAddition name="СчетаРасчетовСтрокаПоиска" id="223">
+								<AdditionSource>
+									<Item>СчетаРасчетов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СчетаРасчетовСтрокаПоискаКонтекстноеМеню" id="224"/>
+								<ExtendedTooltip name="СчетаРасчетовСтрокаПоискаРасширеннаяПодсказка" id="225"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СчетаРасчетовСостояниеПросмотра" id="226">
+								<AdditionSource>
+									<Item>СчетаРасчетов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СчетаРасчетовСостояниеПросмотраКонтекстноеМеню" id="227"/>
+								<ExtendedTooltip name="СчетаРасчетовСостояниеПросмотраРасширеннаяПодсказка" id="228"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СчетаРасчетовУправлениеПоиском" id="229">
+								<AdditionSource>
+									<Item>СчетаРасчетов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СчетаРасчетовУправлениеПоискомКонтекстноеМеню" id="230"/>
+								<ExtendedTooltip name="СчетаРасчетовУправлениеПоискомРасширеннаяПодсказка" id="231"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<CheckBoxField name="СчетаРасчетовУчаствуетВРасчетах" id="197">
+									<DataPath>Объект.СчетаРасчетов.УчаствуетВРасчетах</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СчетаРасчетовУчаствуетВРасчетахКонтекстноеМеню" id="198"/>
+									<ExtendedTooltip name="СчетаРасчетовУчаствуетВРасчетахРасширеннаяПодсказка" id="199"/>
+								</CheckBoxField>
+								<InputField name="СчетаРасчетовСчетРасчетов" id="83">
+									<DataPath>Объект.СчетаРасчетов.СчетРасчетов</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Счет</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisob</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ҳисоб</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>6</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="СчетаРасчетовСчетРасчетовКонтекстноеМеню" id="84"/>
+									<ExtendedTooltip name="СчетаРасчетовСчетРасчетовExtendedTooltip" id="140"/>
+								</InputField>
+								<LabelField name="СчетаРасчетовСчетРасчетовНаименование" id="85">
+									<DataPath>Объект.СчетаРасчетов.СчетРасчетов.Description</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетаРасчетовСчетРасчетовНаименованиеКонтекстноеМеню" id="86"/>
+									<ExtendedTooltip name="СчетаРасчетовСчетРасчетовНаименованиеExtendedTooltip" id="141"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПроведениеИнвентаризации" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проведение инвентаризации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Inventarizatsiyani o‘tkazish</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Инвентаризация қилиш</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа проведение инвентаризации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh inventarizatsiyani o‘tkazish</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПроведениеИнвентаризацииРасширеннаяПодсказка" id="143"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСрокиИнвентаризации" id="25">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа сроки инвентаризации</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh inventarizasiya muddatlari</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа доп шапка левая</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh qoʻshimcha shapka chap</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСрокиИнвентаризацииExtendedTooltip" id="150"/>
+							<ChildItems>
+								<InputField name="ДатаНачалаИнвентаризации" id="26">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Период с</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Davr dan</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Давр</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаНачалаИнвентаризацииКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="ДатаНачалаИнвентаризацииExtendedTooltip" id="151"/>
+								</InputField>
+								<InputField name="ДатаОкончанияИнвентаризации" id="28">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>по</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>bo'yicha</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>-</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаОкончанияИнвентаризацииКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="ДатаОкончанияИнвентаризацииExtendedTooltip" id="152"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДокументИнвентаризации" id="18">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Документ-основание инвентаризации</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Inventarizatsiya asos hujjati</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Инвентаризация учун асос ҳужжат</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Документ-основание инвентаризации</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Inventarizatsiya asos hujjati</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Инвентаризация учун асос ҳужжат</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДокументИнвентаризацииРасширеннаяПодсказка" id="144"/>
+							<ChildItems>
+								<InputField name="ДокументОснованиеВид" id="16">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Документ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hujjat</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ҳужжат</v8:content>
+										</v8:item>
+									</Title>
+									<DropListButton>true</DropListButton>
+									<ChoiceListButton>true</ChoiceListButton>
+									<InputHint>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Название документа-основания инвентаризации</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Inventarizatsiya asos hujjati nomi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Инвентаризация учун асосий ҳужжатнинг номи</v8:content>
+										</v8:item>
+									</InputHint>
+									<ContextMenu name="ДокументОснованиеВидКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ДокументОснованиеВидExtendedTooltip" id="145"/>
+								</InputField>
+								<InputField name="ДокументОснованиеНомер" id="19">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>№</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>№</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>№</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДокументОснованиеНомерКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ДокументОснованиеНомерExtendedTooltip" id="147"/>
+								</InputField>
+								<InputField name="ДокументОснованиеДата" id="21">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>dan</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>sana</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДокументОснованиеДатаКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="ДокументОснованиеДатаExtendedTooltip" id="148"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ПричинаПроведенияИнвентаризации" id="23">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Причина</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Sabab</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Сабаб</v8:content>
+								</v8:item>
+							</Title>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Причина инвентаризации</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Inventarizatsiya sababi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Инвентаризация сабаби</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="ПричинаПроведенияИнвентаризацииКонтекстноеМеню" id="24"/>
+							<ExtendedTooltip name="ПричинаПроведенияИнвентаризацииExtendedTooltip" id="149"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаКомментарийОтветственный" id="171">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комментарий и ответственный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Izoh va mas'ul</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Изоҳ ва жавобгар</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Комментарий и ответственный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Izoh va mas'ul</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Изоҳ ва жавобгар</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомментарийОтветственныйРасширеннаяПодсказка" id="172"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="48">
+					<DataPath>Объект.Комментарий</DataPath>
+					<TitleLocation>Left</TitleLocation>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="49"/>
+					<ExtendedTooltip name="КомментарийExtendedTooltip" id="160"/>
+				</InputField>
+				<InputField name="Ответственный" id="50">
+					<DataPath>Объект.Ответственный</DataPath>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="159"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РеклассификацияДебиторскойИКредиторскойЗадолженности</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="Дебиторы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дебиторы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Debitorlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Columns>
+				<Column name="Контрагент" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контрагент</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kontragent</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Контрагент</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СчетРасчетов" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob-kitoblar schyoti</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисобга олиш счети</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДоговорКонтрагента" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Договор контрагента</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kontragent shartnomasi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Контрагент шартномаси</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДокументРасчетов" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob-kitoblar hujjati</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисоб-китоб ҳужжатлари</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.СписаниеСРасчетногоСчета</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПередачаОС</v8:Type>
+						<v8:Type>cfg:DocumentRef.ВыдачаДенежныхДокументов</v8:Type>
+						<v8:Type>cfg:DocumentRef.ДокументРасчетовСКонтрагентом</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеНаРасчетныйСчет</v8:Type>
+						<v8:Type>cfg:DocumentRef.НачислениеПеней</v8:Type>
+						<v8:Type>cfg:DocumentRef.РасходныйКассовыйОрдер</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеДенежныхДокументов</v8:Type>
+						<v8:Type>cfg:DocumentRef.АктОбОказанииПроизводственныхУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеНМА</v8:Type>
+						<v8:Type>cfg:DocumentRef.КорректировкаДолга</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеТоваровУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОказаниеУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОплатаПлатежнойКартой</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетКомиссионераОПродажах</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетКомитентуОПродажах</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПередачаНМА</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетОРозничныхПродажах</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПриходныйКассовыйОрдер</v8:Type>
+						<v8:Type>cfg:DocumentRef.АвизоРасчетыВходящее</v8:Type>
+						<v8:Type>cfg:DocumentRef.РеализацияУслугПоПереработке</v8:Type>
+						<v8:Type>cfg:DocumentRef.РеализацияТоваровУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ВозвратТоваровПоставщику</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтражениеНачисленияНДС</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтражениеНДСКВычету</v8:Type>
+						<v8:Type>cfg:DocumentRef.РеализацияОтгруженныхТоваров</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеДопРасходов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВалютаВзаиморасчетов" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Валюта взаиморасчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻzaro hisob-kitob valyutasi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КурсВзаиморасчетов" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Курс взаиморасчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻzaro hisob-kitoblar kursi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>O'zaro hisob-kitoblar kursi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>4</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КратностьВзаиморасчетов" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кратность взаиморасчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻzaro hisob-kitoblar nisbati</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>O'zaro hisob-kitoblarning ko'pligi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаДолга" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма долга</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qarz miqdori</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Қарз суммаси</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СчетМСФО" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет МСФО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS schyoti</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СуммаМСФО" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма МСФО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS miqdori</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Разница" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Farq</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СписатьРазницу" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Списать разницу</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Farqni hisobdan chiqarish</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПодразделениеОрганизации" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Bo'lim</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Бўлим</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СуммаДолгаВал" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма долга (в валюте)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qarz miqdori (valyutada)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаМСФОВал" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма МСФО (в валюте)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS miqdori (valyutada)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="РазницаВал" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница (в валюте)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Farq (valyutada)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Кредиторы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кредиторы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kreditorlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Columns>
+				<Column name="Контрагент" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контрагент</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kontragent</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Контрагент</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Контрагенты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СчетРасчетов" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob-kitoblar schyoti</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисобга олиш счети</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДоговорКонтрагента" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Договор контрагента</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kontragent shartnomasi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Контрагент шартномаси</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ДокументРасчетов" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ расчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob-kitoblar hujjati</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисоб-китоб ҳужжатлари</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:DocumentRef.СписаниеСРасчетногоСчета</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПередачаОС</v8:Type>
+						<v8:Type>cfg:DocumentRef.ВыдачаДенежныхДокументов</v8:Type>
+						<v8:Type>cfg:DocumentRef.ДокументРасчетовСКонтрагентом</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеНаРасчетныйСчет</v8:Type>
+						<v8:Type>cfg:DocumentRef.НачислениеПеней</v8:Type>
+						<v8:Type>cfg:DocumentRef.РасходныйКассовыйОрдер</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеДенежныхДокументов</v8:Type>
+						<v8:Type>cfg:DocumentRef.АктОбОказанииПроизводственныхУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеНМА</v8:Type>
+						<v8:Type>cfg:DocumentRef.КорректировкаДолга</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеТоваровУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОказаниеУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОплатаПлатежнойКартой</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетКомиссионераОПродажах</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетКомитентуОПродажах</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПередачаНМА</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтчетОРозничныхПродажах</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПриходныйКассовыйОрдер</v8:Type>
+						<v8:Type>cfg:DocumentRef.АвизоРасчетыВходящее</v8:Type>
+						<v8:Type>cfg:DocumentRef.РеализацияУслугПоПереработке</v8:Type>
+						<v8:Type>cfg:DocumentRef.РеализацияТоваровУслуг</v8:Type>
+						<v8:Type>cfg:DocumentRef.ВозвратТоваровПоставщику</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтражениеНачисленияНДС</v8:Type>
+						<v8:Type>cfg:DocumentRef.ОтражениеНДСКВычету</v8:Type>
+						<v8:Type>cfg:DocumentRef.РеализацияОтгруженныхТоваров</v8:Type>
+						<v8:Type>cfg:DocumentRef.ПоступлениеДопРасходов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ВалютаВзаиморасчетов" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Валюта взаиморасчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻzaro hisob-kitob valyutasi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="КурсВзаиморасчетов" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Курс взаиморасчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻzaro hisob-kitoblar kursi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>O'zaro hisob-kitoblar kursi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>4</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="КратностьВзаиморасчетов" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кратность взаиморасчетов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oʻzaro hisob-kitoblar nisbati</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>O'zaro hisob-kitoblarning ko'pligi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаДолга" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма долга</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qarz miqdori</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Қарз суммаси</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СчетМСФО" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет МСФО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS schyoti</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СуммаМСФО" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма МСФО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS miqdori</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="Разница" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Farq</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПодразделениеОрганизации" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Bo'lim</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Бўлим</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СуммаДолгаВал" id="13">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма долга (в валюте)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qarz miqdori (valyutada)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СуммаМСФОВал" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма МСФО (в валюте)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS miqdori (valyutada)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="СписатьРазницу" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Списать разницу</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Farqni hisobdan chiqarish</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="РазницаВал" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Разница (в валюте)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Farq (valyutada)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>19</v8:Digits>
+							<v8:FractionDigits>2</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТекущаяОрганизация" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текущая организация</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Joriy tashkilot</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳозирги ташкилот</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоДебиторов" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество дебиторов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Debitorlar soni</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КоличествоКредиторов" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество кредиторов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kreditorlar soni</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВсегоДебиторы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего дебиторы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jami debitorlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>17</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВсегоКредиторы" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего кредиторы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jami kreditorlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>17</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СостояниеДокумента" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat holati</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳужжат ҳолати</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресХранилищаАктуализации" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес хранилища актуализации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangilanishlar imkoniyatlari saqlash manzili</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Aктуаллашган омбори манзили</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторЗаданияАктуализации" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор задания актуализации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangilash vazifasi identifikatori</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Aктуализация вазифаси идентификатори</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользуетсяОтложенноеПроведение" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Используется отложенное проведение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kechiktirilgan oʻtkazish ishlatiladi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Кечиктирилган ўтказиш қўлланилади</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресХранилищаСОшибками" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес хранилища с ошибками</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xatolar saqlash manzili</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сақлаш манзили хато билан</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрыПодключаемыхКоманд" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры подключаемых команд</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ulanadigan buyruqlar parametrlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Уланадиган буйруқ параметрлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьДебиторскуюЗадолженность" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить дебиторскую задолженность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Debitorlik qarzdorligini to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьДебиторскуюЗадолженность</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаполнитьКредиторскуюЗадолженность" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить дебиторскую задолженность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Debitorlik qarzdorligini to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьКредиторскуюЗадолженность</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаполнитьСчетаПоУмолчанию" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить счета по умолчанию</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyotlarni odatiy bo'yicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьСчетаПоУмолчанию</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПодборКомиссии" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tanlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Танлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подбор комиссии</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Komissiyalarni tanlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Комиссия танлаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодборКомиссии</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаполнитьВсеЗадолженности" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить все задолженности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Barcha qarzlarni to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьВсеЗадолженности</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

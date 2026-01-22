@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ШаблонДокументаБД" id="1">
+			<DataPath>Запись.ШаблонДокументаБД</DataPath>
+			<ContextMenu name="ШаблонДокументаБДКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ШаблонДокументаБДРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">ШаблонДокументаБДПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ДокументБД" id="4">
+			<DataPath>Запись.ДокументБД</DataPath>
+			<ContextMenu name="ДокументБДКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДокументБДРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="OnChange">ДокументБДПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ВерсияРегламентаПодготовкиОтчетности" id="7">
+			<DataPath>Запись.ВерсияРегламентаПодготовкиОтчетности</DataPath>
+			<Enabled>false</Enabled>
+			<ContextMenu name="ВерсияРегламентаПодготовкиОтчетностиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ВерсияРегламентаПодготовкиОтчетностиРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Организация" id="10">
+			<DataPath>Запись.Организация</DataPath>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Проект" id="13">
+			<DataPath>Запись.Проект</DataPath>
+			<ContextMenu name="ПроектКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПроектРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Исполняющий" id="16">
+			<DataPath>Запись.Исполняющий</DataPath>
+			<Enabled>false</Enabled>
+			<ContextMenu name="ИсполняющийКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ИсполняющийРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="Согласование" id="22">
+			<DataPath>Запись.Согласование</DataPath>
+			<ContextMenu name="СогласованиеКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="СогласованиеРасширеннаяПодсказка" id="24"/>
+			<Events>
+				<Event name="OnChange">СогласованиеПриИзменении</Event>
+			</Events>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.РегистрМатрицыПолномочий</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

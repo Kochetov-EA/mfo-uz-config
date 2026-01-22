@@ -1,0 +1,354 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Что делать?</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Nima qilish kerak?</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<Customizable>false</Customizable>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="27">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1ExtendedTooltip" id="32"/>
+			<ChildItems>
+				<Button name="СоздатьНовыйБланк" id="1">
+					<Type>UsualButton</Type>
+					<Width>22</Width>
+					<Height>2</Height>
+					<CommandName>Form.Command.СоздатьНовыйБланк</CommandName>
+					<ExtendedTooltip name="СоздатьНовыйБланкExtendedTooltip" id="33"/>
+				</Button>
+				<LabelDecoration name="Декорация1" id="9">
+					<Width>50</Width>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Будет открыт диалог для выбора параметров создания нового бланка.
+Вы сможете заменить текущий или создать новый бланк.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация1КонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="Декорация1ExtendedTooltip" id="34"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа2" id="28">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2ExtendedTooltip" id="35"/>
+			<ChildItems>
+				<Button name="СоздатьСтроки" id="2">
+					<Type>UsualButton</Type>
+					<Representation>PictureAndText</Representation>
+					<Width>22</Width>
+					<Height>2</Height>
+					<CommandName>Form.Command.СоздатьСтроки</CommandName>
+					<ExtendedTooltip name="СоздатьСтрокиExtendedTooltip" id="36"/>
+				</Button>
+				<LabelDecoration name="Декорация2" id="11">
+					<Width>50</Width>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>На основе выделенной области макета будут созданы строки вида отчета.
+Выделенная область будет сопоставлена вновь созданным строкам.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация2КонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="Декорация2ExtendedTooltip" id="37"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="29">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3ExtendedTooltip" id="38"/>
+			<ChildItems>
+				<Button name="СоздатьКолонки" id="3">
+					<Type>UsualButton</Type>
+					<Width>22</Width>
+					<Height>2</Height>
+					<CommandName>Form.Command.СоздатьКолонки</CommandName>
+					<ExtendedTooltip name="СоздатьКолонкиExtendedTooltip" id="39"/>
+				</Button>
+				<LabelDecoration name="Декорация3" id="13">
+					<Width>50</Width>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>На основе выделенной области макета будут созданы колонки вида отчета.
+Выделенная область будет сопоставлена вновь созданным колонкам.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация3КонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="Декорация3ExtendedTooltip" id="40"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа4" id="30">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4ExtendedTooltip" id="41"/>
+			<ChildItems>
+				<Button name="ЗаполнитьПоказателями" id="4">
+					<Type>UsualButton</Type>
+					<Width>22</Width>
+					<Height>3</Height>
+					<CommandName>Form.Command.СоздатьПоказатели</CommandName>
+					<ExtendedTooltip name="ЗаполнитьПоказателямиExtendedTooltip" id="42"/>
+				</Button>
+				<LabelDecoration name="Декорация4" id="15">
+					<Width>50</Width>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>На пересечении строк и колонок выделенной области макета будут созданы показатели вида отчета.
+Выделенная область будет сопоставлена вновь созданным показателям.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация4КонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="Декорация4ExtendedTooltip" id="43"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа5" id="31">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа5ExtendedTooltip" id="44"/>
+			<ChildItems>
+				<Button name="УдалитьСопоставления" id="6">
+					<Type>UsualButton</Type>
+					<Width>22</Width>
+					<Height>2</Height>
+					<CommandName>Form.Command.УдалитьСопоставления</CommandName>
+					<ExtendedTooltip name="УдалитьСопоставленияExtendedTooltip" id="45"/>
+				</Button>
+				<LabelDecoration name="Декорация5" id="17">
+					<Width>50</Width>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Все найденные сопоставления в выделенной области будут очищены.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ajratilgan sohada topilgan barcha mosliklar tozalanadi.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация5КонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="Декорация5ExtendedTooltip" id="46"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа6" id="47">
+			<Visible>false</Visible>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<Button name="ИзменитьОтборыИсточников" id="49">
+					<Type>UsualButton</Type>
+					<Width>22</Width>
+					<Height>2</Height>
+					<CommandName>Form.Command.ИзменитьОтборыИсточников</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Изменить параметры заполнения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>To'ldirish parametrlarini o'zgartirish</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ИзменитьОтборыИсточниковРасширеннаяПодсказка" id="50"/>
+				</Button>
+				<LabelDecoration name="Декорация6" id="51">
+					<Width>50</Width>
+					<TextColor>style:ПоясняющийТекст</TextColor>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Групповое изменение параметров заполнения показателей</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ko'rsatkichlarni to'ldirish parametrlari guruhli o'zgartirish</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="Декорация6КонтекстноеМеню" id="52"/>
+					<ExtendedTooltip name="Декорация6РасширеннаяПодсказка" id="53"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<Commands>
+		<Command name="СоздатьНовыйБланк" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новый бланк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangi blank yaratish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать новый бланк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangi blank yaratish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьНовыйБланк</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СоздатьСтроки" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlar yaratish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать строки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlar yaratish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьСтроки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СоздатьКолонки" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustunlar yaratish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать колонки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustunlar yaratish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьКолонки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СоздатьПоказатели" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать показатели</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko'rsatkichlar yaratish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать показатели</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko'rsatkichlar yaratish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьПоказатели</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УдалитьСопоставления" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить сопоставления</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Mos yozuvlarni o'chirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить сопоставления</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Mos yozuvlarni o'chirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьСопоставления</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ИзменитьОтборыИсточников" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить отборы источников</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Manbalar tanlovlarini o'zgartirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить отборы источников</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Manbalar tanlovlarini o'zgartirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьОтборыИсточников</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

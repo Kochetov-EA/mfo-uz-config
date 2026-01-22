@@ -1,0 +1,1277 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Width>70</Width>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаКомандаРедактировать" id="105">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.КомандаРедактировать</CommandName>
+				<ExtendedTooltip name="ФормаКомандаРедактироватьРасширеннаяПодсказка" id="106"/>
+			</Button>
+			<Button name="ФормаКомандаСохранить" id="107">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<CommandName>Form.Command.КомандаСохранить</CommandName>
+				<ExtendedTooltip name="ФормаКомандаСохранитьРасширеннаяПодсказка" id="108"/>
+			</Button>
+			<Button name="ФормаКомандаОбновитьДанныеПрофиля" id="103">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.КомандаОбновитьДанныеПрофиля</CommandName>
+				<ExtendedTooltip name="ФормаКомандаОбновитьДанныеПрофиляРасширеннаяПодсказка" id="104"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Логин" id="7">
+			<DataPath>Объект.Логин</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+			<EditMode>EnterOnInput</EditMode>
+			<BorderColor>style:FieldBackColor</BorderColor>
+			<ContextMenu name="ЛогинКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ЛогинРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<UsualGroup name="ГруппаПароль" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пароль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh parol</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пароль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh parol</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПарольРасширеннаяПодсказка" id="50"/>
+			<ChildItems>
+				<InputField name="Пароль" id="10">
+					<DataPath>Объект.Пароль</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<EditMode>EnterOnInput</EditMode>
+					<PasswordMode>true</PasswordMode>
+					<BorderColor>style:FieldBackColor</BorderColor>
+					<ContextMenu name="ПарольКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<Button name="КомандаСкрытьПоказатьПароль" id="54">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.КомандаСкрытьПоказатьПароль</CommandName>
+					<ShapeRepresentation>None</ShapeRepresentation>
+					<ExtendedTooltip name="КомандаСкрытьПоказатьПарольРасширеннаяПодсказка" id="55"/>
+				</Button>
+				<LabelDecoration name="ДекорацияИзменитьПароль" id="56">
+					<Visible>false</Visible>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Изменить пароль</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Parolni o'zgartirish</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="ДекорацияИзменитьПарольКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ДекорацияИзменитьПарольРасширеннаяПодсказка" id="58"/>
+					<Events>
+						<Event name="Click">ДекорацияИзменитьПарольНажатие</Event>
+					</Events>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="EMail" id="13">
+			<DataPath>Объект.EMail</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="EMailКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="EMailРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Имя" id="16">
+			<DataPath>Объект.Имя</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИмяКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ИмяРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="Фамилия" id="19">
+			<DataPath>Объект.Фамилия</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ФамилияКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ФамилияРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="НомерТелефона" id="67">
+			<DataPath>Объект.НомерТелефона</DataPath>
+			<Mask>999999999999</Mask>
+			<ContextMenu name="НомерТелефонаКонтекстноеМеню" id="68"/>
+			<ExtendedTooltip name="НомерТелефонаРасширеннаяПодсказка" id="69"/>
+		</InputField>
+		<Pages name="ГруппаТЧ" id="70">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ТЧ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh JQ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ТЧ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh JQ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаТЧРасширеннаяПодсказка" id="71"/>
+			<ChildItems>
+				<Page name="ГруппаБанковскиеСчета" id="72">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Банковские счета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>bank hisoblari</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Банк ҳисоблари</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа банковские счета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh bank hisoblari</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Банк ҳисоби пароли</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаБанковскиеСчетаРасширеннаяПодсказка" id="73"/>
+					<ChildItems>
+						<Table name="ПривязанныеОрганизации" id="22">
+							<Representation>List</Representation>
+							<Visible>false</Visible>
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ПривязанныеОрганизации</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПривязанныеОрганизацииКонтекстноеМеню" id="23"/>
+							<AutoCommandBar name="ПривязанныеОрганизацииКоманднаяПанель" id="24">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ПривязанныеОрганизацииКомандаПривязатьБанк" id="47">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаПривязатьБанк</CommandName>
+										<ExtendedTooltip name="ПривязанныеОрганизацииКомандаПривязатьБанкРасширеннаяПодсказка" id="48"/>
+									</Button>
+									<Button name="ПривязанныеОрганизацииКомандаОбновитьСтатусБанковскихСчетов" id="59">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаОбновитьСтатусБанковскихСчетов</CommandName>
+										<ExtendedTooltip name="ПривязанныеОрганизацииКомандаОбновитьСтатусБанковскихСчетовРасширеннаяПодсказка" id="60"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ПривязанныеОрганизацииРасширеннаяПодсказка" id="25"/>
+							<SearchStringAddition name="ПривязанныеОрганизацииСтрокаПоиска" id="26">
+								<AdditionSource>
+									<Item>ПривязанныеОрганизации</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПривязанныеОрганизацииСтрокаПоискаКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="ПривязанныеОрганизацииСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПривязанныеОрганизацииСостояниеПросмотра" id="29">
+								<AdditionSource>
+									<Item>ПривязанныеОрганизации</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПривязанныеОрганизацииСостояниеПросмотраКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="ПривязанныеОрганизацииСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПривязанныеОрганизацииУправлениеПоиском" id="32">
+								<AdditionSource>
+									<Item>ПривязанныеОрганизации</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПривязанныеОрганизацииУправлениеПоискомКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="ПривязанныеОрганизацииУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПривязанныеОрганизацииНомерСтроки" id="35">
+									<DataPath>Объект.ПривязанныеОрганизации.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПривязанныеОрганизацииНомерСтрокиКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииНомерСтрокиРасширеннаяПодсказка" id="37"/>
+								</LabelField>
+								<InputField name="ПривязанныеОрганизацииОрганизация" id="38">
+									<DataPath>Объект.ПривязанныеОрганизации.Организация</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПривязанныеОрганизацииОрганизацияКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииОрганизацияРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<CheckBoxField name="ПривязанныеОрганизацииАктивный" id="61">
+									<DataPath>Объект.ПривязанныеОрганизации.Активный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПривязанныеОрганизацииАктивныйКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииАктивныйРасширеннаяПодсказка" id="63"/>
+								</CheckBoxField>
+								<InputField name="ПривязанныеОрганизацииБанковскийСчет" id="44">
+									<DataPath>Объект.ПривязанныеОрганизации.БанковскийСчет</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПривязанныеОрганизацииБанковскийСчетКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииБанковскийСчетРасширеннаяПодсказка" id="46"/>
+								</InputField>
+								<InputField name="ПривязанныеОрганизацииБанк" id="41">
+									<DataPath>Объект.ПривязанныеОрганизации.Банк</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПривязанныеОрганизацииБанкКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииБанкРасширеннаяПодсказка" id="43"/>
+									<Events>
+										<Event name="ChoiceProcessing">ПривязанныеОрганизацииБанкОбработкаВыбора</Event>
+									</Events>
+								</InputField>
+								<InputField name="ПривязанныеОрганизацииСерийныйНомерСертификата" id="64">
+									<DataPath>Объект.ПривязанныеОрганизации.СерийныйНомерСертификата</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПривязанныеОрганизацииСерийныйНомерСертификатаКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииСерийныйНомерСертификатаРасширеннаяПодсказка" id="66"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<Table name="ПривязанныеОрганизацииДерево" id="130">
+							<Representation>Tree</Representation>
+							<ReadOnly>true</ReadOnly>
+							<SelectionMode>SingleRow</SelectionMode>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<InitialTreeView>ExpandTopLevel</InitialTreeView>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ПривязанныеОрганизацииДерево</DataPath>
+							<ContextMenu name="ПривязанныеОрганизацииДеревоКонтекстноеМеню" id="131"/>
+							<AutoCommandBar name="ПривязанныеОрганизацииДеревоКоманднаяПанель" id="132">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ПривязанныеОрганизацииКомандаПривязатьБанк1" id="160">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаПривязатьБанк</CommandName>
+										<ExtendedTooltip name="ПривязанныеОрганизацииКомандаПривязатьБанк1РасширеннаяПодсказка" id="161"/>
+									</Button>
+									<Button name="ПривязанныеОрганизацииКомандаОбновитьСтатусБанковскихСчетов1" id="158">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаОбновитьСтатусБанковскихСчетов</CommandName>
+										<ExtendedTooltip name="ПривязанныеОрганизацииКомандаОбновитьСтатусБанковскихСчетов1РасширеннаяПодсказка" id="159"/>
+									</Button>
+									<Button name="КомандаОтменитьПривязку" id="162">
+										<Type>CommandBarButton</Type>
+										<Enabled>false</Enabled>
+										<CommandName>Form.Command.КомандаОтменитьПривязку</CommandName>
+										<Picture>
+											<xr:Ref>CommonPicture.dibank_СостояниеИнтеграцииОшибка</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="КомандаОтменитьПривязкуРасширеннаяПодсказка" id="163"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ПривязанныеОрганизацииДеревоРасширеннаяПодсказка" id="133"/>
+							<SearchStringAddition name="ПривязанныеОрганизацииДеревоСтрокаПоиска" id="134">
+								<AdditionSource>
+									<Item>ПривязанныеОрганизацииДерево</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПривязанныеОрганизацииДеревоСтрокаПоискаКонтекстноеМеню" id="135"/>
+								<ExtendedTooltip name="ПривязанныеОрганизацииДеревоСтрокаПоискаРасширеннаяПодсказка" id="136"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПривязанныеОрганизацииДеревоСостояниеПросмотра" id="137">
+								<AdditionSource>
+									<Item>ПривязанныеОрганизацииДерево</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПривязанныеОрганизацииДеревоСостояниеПросмотраКонтекстноеМеню" id="138"/>
+								<ExtendedTooltip name="ПривязанныеОрганизацииДеревоСостояниеПросмотраРасширеннаяПодсказка" id="139"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПривязанныеОрганизацииДеревоУправлениеПоиском" id="140">
+								<AdditionSource>
+									<Item>ПривязанныеОрганизацииДерево</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПривязанныеОрганизацииДеревоУправлениеПоискомКонтекстноеМеню" id="141"/>
+								<ExtendedTooltip name="ПривязанныеОрганизацииДеревоУправлениеПоискомРасширеннаяПодсказка" id="142"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">ПривязанныеОрганизацииДеревоПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<CheckBoxField name="ПривязанныеОрганизацииДеревоАктивный" id="152">
+									<DataPath>ПривязанныеОрганизацииДерево.Активный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПривязанныеОрганизацииДеревоАктивныйКонтекстноеМеню" id="153"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииДеревоАктивныйРасширеннаяПодсказка" id="154"/>
+								</CheckBoxField>
+								<ColumnGroup name="ПривязанныеОрганизацииДеревоГруппа1" id="164">
+									<Group>InCell</Group>
+									<ExtendedTooltip name="ПривязанныеОрганизацииДеревоГруппа1РасширеннаяПодсказка" id="165"/>
+									<ChildItems>
+										<InputField name="ПривязанныеОрганизацииДеревоОрганизация" id="143">
+											<DataPath>ПривязанныеОрганизацииДерево.Организация</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ПривязанныеОрганизацииДеревоОрганизацияКонтекстноеМеню" id="144"/>
+											<ExtendedTooltip name="ПривязанныеОрганизацииДеревоОрганизацияРасширеннаяПодсказка" id="145"/>
+										</InputField>
+										<InputField name="ПривязанныеОрганизацииДеревоБанк" id="146">
+											<DataPath>ПривязанныеОрганизацииДерево.Банк</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ПривязанныеОрганизацииДеревоБанкКонтекстноеМеню" id="147"/>
+											<ExtendedTooltip name="ПривязанныеОрганизацииДеревоБанкРасширеннаяПодсказка" id="148"/>
+										</InputField>
+										<InputField name="ПривязанныеОрганизацииДеревоБанковскийСчет" id="149">
+											<DataPath>ПривязанныеОрганизацииДерево.БанковскийСчет</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ПривязанныеОрганизацииДеревоБанковскийСчетКонтекстноеМеню" id="150"/>
+											<ExtendedTooltip name="ПривязанныеОрганизацииДеревоБанковскийСчетРасширеннаяПодсказка" id="151"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ПривязанныеОрганизацииДеревоСерийныйНомерСертификата" id="155">
+									<DataPath>ПривязанныеОрганизацииДерево.СерийныйНомерСертификата</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПривязанныеОрганизацииДеревоСерийныйНомерСертификатаКонтекстноеМеню" id="156"/>
+									<ExtendedTooltip name="ПривязанныеОрганизацииДеревоСерийныйНомерСертификатаРасширеннаяПодсказка" id="157"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаКорпоративныеКарты" id="74">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Корпоративные карты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Korporativ kartalar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Корпоратив карталар</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа корпоративные карты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh korporativ kartalar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Корпоратив карталар гуруҳи</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаКорпоративныеКартыРасширеннаяПодсказка" id="75"/>
+					<ChildItems>
+						<Table name="КорпоративныеКарты" id="76">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.КорпоративныеКарты</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="КорпоративныеКартыКонтекстноеМеню" id="77"/>
+							<AutoCommandBar name="КорпоративныеКартыКоманднаяПанель" id="78">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="КорпоративныеКартыКомандаДобавитьКорпоративнуюКарту" id="101">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаДобавитьКорпоративнуюКарту</CommandName>
+										<ExtendedTooltip name="КорпоративныеКартыКомандаДобавитьКорпоративнуюКартуРасширеннаяПодсказка" id="102"/>
+									</Button>
+									<Button name="КорпоративныеКартыКомандаУправлениеАктивностьюКорпоративныхКарт" id="118">
+										<Type>CommandBarButton</Type>
+										<Visible>false</Visible>
+										<CommandName>Form.Command.КомандаУправлениеАктивностьюКорпоративныхКарт</CommandName>
+										<ExtendedTooltip name="КорпоративныеКартыКомандаУправлениеАктивностьюКорпоративныхКартРасширеннаяПодсказка" id="119"/>
+									</Button>
+									<Button name="КорпоративныеКартыКомандаАктивироватьКорпоративнуюКарту" id="120">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаАктивироватьКорпоративнуюКарту</CommandName>
+										<ExtendedTooltip name="КорпоративныеКартыКомандаАктивироватьКорпоративнуюКартуРасширеннаяПодсказка" id="121"/>
+									</Button>
+									<Button name="КорпоративныеКартыКомандаОбновитьСтатусыКорпоративныхКарт" id="122">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.КомандаОбновитьСтатусыКорпоративныхКарт</CommandName>
+										<ExtendedTooltip name="КорпоративныеКартыКомандаОбновитьСтатусыКорпоративныхКартРасширеннаяПодсказка" id="123"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="КорпоративныеКартыРасширеннаяПодсказка" id="79"/>
+							<SearchStringAddition name="КорпоративныеКартыСтрокаПоиска" id="80">
+								<AdditionSource>
+									<Item>КорпоративныеКарты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КорпоративныеКартыСтрокаПоискаКонтекстноеМеню" id="81"/>
+								<ExtendedTooltip name="КорпоративныеКартыСтрокаПоискаРасширеннаяПодсказка" id="82"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="КорпоративныеКартыСостояниеПросмотра" id="83">
+								<AdditionSource>
+									<Item>КорпоративныеКарты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="КорпоративныеКартыСостояниеПросмотраКонтекстноеМеню" id="84"/>
+								<ExtendedTooltip name="КорпоративныеКартыСостояниеПросмотраРасширеннаяПодсказка" id="85"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="КорпоративныеКартыУправлениеПоиском" id="86">
+								<AdditionSource>
+									<Item>КорпоративныеКарты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="КорпоративныеКартыУправлениеПоискомКонтекстноеМеню" id="87"/>
+								<ExtendedTooltip name="КорпоративныеКартыУправлениеПоискомРасширеннаяПодсказка" id="88"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">КорпоративныеКартыПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="КорпоративныеКартыНомерСтроки" id="89">
+									<DataPath>Объект.КорпоративныеКарты.LineNumber</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КорпоративныеКартыНомерСтрокиКонтекстноеМеню" id="90"/>
+									<ExtendedTooltip name="КорпоративныеКартыНомерСтрокиРасширеннаяПодсказка" id="91"/>
+								</LabelField>
+								<CheckBoxField name="КорпоративныеКартыАктивный" id="109">
+									<DataPath>Объект.КорпоративныеКарты.Активный</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="КорпоративныеКартыАктивныйКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="КорпоративныеКартыАктивныйРасширеннаяПодсказка" id="111"/>
+								</CheckBoxField>
+								<InputField name="КорпоративныеКартыНомерКарты" id="112">
+									<DataPath>Объект.КорпоративныеКарты.НомерКарты</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КорпоративныеКартыНомерКартыКонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="КорпоративныеКартыНомерКартыРасширеннаяПодсказка" id="114"/>
+								</InputField>
+								<InputField name="КорпоративныеКартыОрганизация" id="92">
+									<DataPath>Объект.КорпоративныеКарты.Организация</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КорпоративныеКартыОрганизацияКонтекстноеМеню" id="93"/>
+									<ExtendedTooltip name="КорпоративныеКартыОрганизацияРасширеннаяПодсказка" id="94"/>
+								</InputField>
+								<InputField name="КорпоративныеКартыОтветственный" id="98">
+									<DataPath>Объект.КорпоративныеКарты.Ответственный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КорпоративныеКартыОтветственныйКонтекстноеМеню" id="99"/>
+									<ExtendedTooltip name="КорпоративныеКартыОтветственныйРасширеннаяПодсказка" id="100"/>
+									<Events>
+										<Event name="OnChange">КорпоративныеКартыОтветственныйПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="КорпоративныеКартыБаланс" id="115">
+									<DataPath>Объект.КорпоративныеКарты.Баланс</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КорпоративныеКартыБалансКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="КорпоративныеКартыБалансРасширеннаяПодсказка" id="117"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<HTMLDocumentField name="JS_Браузер" id="124">
+			<DataPath>JS_Браузер</DataPath>
+			<Visible>false</Visible>
+			<TitleTextColor>#FFFFFF</TitleTextColor>
+			<TitleLocation>None</TitleLocation>
+			<Width>1</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<MaxWidth>1</MaxWidth>
+			<Height>1</Height>
+			<AutoMaxHeight>false</AutoMaxHeight>
+			<MaxHeight>1</MaxHeight>
+			<HorizontalStretch>false</HorizontalStretch>
+			<VerticalStretch>false</VerticalStretch>
+			<BorderColor>#FFFFFF</BorderColor>
+			<ContextMenu name="JS_БраузерКонтекстноеМеню" id="125"/>
+			<ExtendedTooltip name="JS_БраузерРасширеннаяПодсказка" id="126"/>
+			<Events>
+				<Event name="DocumentComplete">JS_БраузерДокументСформирован</Event>
+			</Events>
+		</HTMLDocumentField>
+		<HTMLDocumentField name="JS_Браузер1" id="127">
+			<DataPath>JS_Браузер1</DataPath>
+			<Visible>false</Visible>
+			<TitleTextColor>#FFFFFF</TitleTextColor>
+			<TitleLocation>None</TitleLocation>
+			<Width>1</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<MaxWidth>1</MaxWidth>
+			<Height>1</Height>
+			<AutoMaxHeight>false</AutoMaxHeight>
+			<MaxHeight>1</MaxHeight>
+			<HorizontalStretch>false</HorizontalStretch>
+			<VerticalStretch>false</VerticalStretch>
+			<BorderColor>#FFFFFF</BorderColor>
+			<ContextMenu name="JS_Браузер1КонтекстноеМеню" id="128"/>
+			<ExtendedTooltip name="JS_Браузер1РасширеннаяПодсказка" id="129"/>
+			<Events>
+				<Event name="DocumentComplete">JS_БраузерДокументСформирован1</Event>
+			</Events>
+		</HTMLDocumentField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.dibank_УчетныеЗаписиДибанка</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="КлючиЭЦП" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ключи ЭЦП</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>ERI kalitlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ЕРИ калитлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Текст" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текст</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Matn</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Матн</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Значение" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qiymat</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Qiymat</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИНН" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>STIR</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>STIR</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>9</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="JS_Браузер" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Браузер</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Brauzer</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Браузер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="JS_БраузерЗагрузкаОбработана" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Браузер загрузка обработана</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Brauzer yuklash qayta ishlandi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Браузерни қайта юклаш.</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="JS_Браузер1" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Браузер</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Brauzer</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Браузер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="JS_БраузерЗагрузкаОбработана1" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Браузер загрузка обработана</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Brauzer yuklash qayta ishlandi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Браузерни қайта юклаш.</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПривязанныеОрганизацииДерево" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Привязанные организации дерево</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bog'langan tashkilotlar daraxti</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Организация" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tashkilot</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Банк" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Банк</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Bank</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Банки</v8:Type>
+					</Type>
+				</Column>
+				<Column name="БанковскийСчет" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Банковский счет</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Bank hisobi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.БанковскиеСчета</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Активный" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активный</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Faol</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СерийныйНомерСертификата" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Серийный номер сертификата</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sertifikatning seriya raqami</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаПривязатьБанк" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Привязать банковский счет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bank hisob raqamini bog'lash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Банк ҳисобини боғлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда привязать банк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq bankni bog‘lash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаПривязатьБанк</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаИзменитьПароль" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда изменить пароль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq parolni o'zgartirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Parolni o'zgartirish buyrug'i</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда изменить пароль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq parolni o'zgartirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Parolni o'zgartirish buyrug'i</v8:content>
+				</v8:item>
+			</ToolTip>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаСкрытьПоказатьПароль" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скрыть/показать пароль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Parolni yashirish/ko'rsatish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Паролни яшириш/кўрсатиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Скрыть/показать пароль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Parolni yashirish/ko'rsatish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Паролни яшириш/кўрсатиш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.ShowData</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаСкрытьПоказатьПароль</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаОбновитьСтатусБанковскихСчетов" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статусы банковских счетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bank hisoblari statuslarini yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Банк ҳисоби ҳолатини янгилаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда обновить статус банковских счетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bank hisob raqamlar statusini yangilash buyrug'i</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаОбновитьСтатусБанковскихСчетов</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаДобавитьКорпоративнуюКарту" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qo‘shish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Qo'shish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда добавить корпоративную карту</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Korxona kartasini qo‘shish buyrug'i</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Korporativ kartani qo'shish buyrug'i</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаДобавитьКорпоративнуюКарту</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаОбновитьДанныеПрофиля" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить данные профиля</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Profil ma'lumotlarini yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Профил маълумотларини янгилаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить данные профиля</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Profil ma'lumotlarini yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Профил маълумотларини янгилаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаОбновитьДанныеПрофиля</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаРедактировать" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Редактировать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tahrirlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Таҳрирлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Редактировать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tahrirlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Таҳрирлаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Change</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаРедактировать</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаСохранить" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Saqlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сақлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Saqlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сақлаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SaveFile</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаСохранить</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаУправлениеАктивностьюКорпоративныхКарт" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление активностью корпоративных карт</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Korporativ kartalar faolligini boshqarish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Korporativ kartalar faoliyatini boshqarish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление активностью корпоративных карт</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Korporativ kartalar faolligini boshqarish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Korporativ kartalar faoliyatini boshqarish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаУправлениеАктивностьюКорпоративныхКарт</Action>
+		</Command>
+		<Command name="КомандаАктивироватьКорпоративнуюКарту" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активировать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Faollashtirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Фаоллаштириш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активизировать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Faollashtirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Фаоллаштириш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.WriteAndClose</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаАктивироватьКорпоративнуюКарту</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаОбновитьСтатусыКорпоративныхКарт" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статус карты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kart statusini yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Карта ҳолатини янгилаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статусы корпоративных карт</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Korporativ kartalar statuslarini yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Корпоратив карталар ҳолатини янгилаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаОбновитьСтатусыКорпоративныхКарт</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаОтменитьПривязку" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить привязку</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bog'lanishni o'chirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить привязку</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bog'lanishni o'chirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.dibank_СостояниеИнтеграцииОшибка</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаОтменитьПривязку</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>

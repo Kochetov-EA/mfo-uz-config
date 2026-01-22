@@ -1,0 +1,209 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" elementFormQualified="true" attributeFormQualified="false">
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="INFO" type="d2p1:INFO"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="OUT_ROWSET" type="d2p1:OUT_ROWSET"/>
+	<property name="OUT_ROWSET_WRAPPER">
+		<typeDef xsi:type="ObjectType">
+			<property xmlns:d4p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d4p1:OUT_ROWSET" lowerBound="0"/>
+		</typeDef>
+	</property>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="ROWSET" type="d2p1:ROWSET"/>
+	<property name="ROWSET_WRAPPER">
+		<typeDef xsi:type="ObjectType">
+			<property xmlns:d4p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d4p1:ROWSET" lowerBound="0"/>
+		</typeDef>
+	</property>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="SOAPException" type="d2p1:SOAPException"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="disableLn" type="d2p1:disableLn"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="disableLnResponse" type="d2p1:disableLnResponse"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="getLNData" type="d2p1:getLNData"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="getLNDataResponse" type="d2p1:getLNDataResponse"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="prParseFilelnmse" type="d2p1:prParseFilelnmse"/>
+	<property xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="prParseFilelnmseResponse" type="d2p1:prParseFilelnmseResponse"/>
+	<property name="author" type="xs:string" form="Attribute"/>
+	<property name="email" type="xs:string" form="Attribute"/>
+	<property name="phone" type="xs:string" form="Attribute"/>
+	<property name="software" type="xs:string" form="Attribute"/>
+	<property name="version" type="xs:string" form="Attribute"/>
+	<property name="version_software" type="xs:string" form="Attribute"/>
+	<objectType xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="FileOperationsLnUser_disableLn_Out" base="d2p1:WSResult">
+		<property name="DATA" lowerBound="0">
+			<typeDef xsi:type="ObjectType">
+				<property ref="d2p1:OUT_ROWSET" lowerBound="0"/>
+			</typeDef>
+		</property>
+	</objectType>
+	<objectType xmlns:d2p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="FileOperationsLnUser_getLNData_Out" base="d2p1:WSResult">
+		<property name="DATA" lowerBound="0">
+			<typeDef xsi:type="ObjectType">
+				<property ref="d2p1:OUT_ROWSET" lowerBound="0"/>
+			</typeDef>
+		</property>
+	</objectType>
+	<objectType name="INFO">
+		<property name="ROWSET" lowerBound="0">
+			<typeDef xsi:type="ObjectType">
+				<property name="ROW" upperBound="-1">
+					<typeDef xsi:type="ObjectType" ordered="false" sequenced="true">
+						<property name="ROW_NO" type="xs:integer" lowerBound="0" nillable="true"/>
+						<property name="LN_CODE" type="xs:string" lowerBound="0"/>
+						<property name="LN_HASH" type="xs:string" lowerBound="0"/>
+						<property name="STATUS" type="xs:int" lowerBound="0"/>
+						<property name="LN_STATE" type="xs:string" lowerBound="0"/>
+						<property name="ERRORS" lowerBound="0">
+							<typeDef xsi:type="ObjectType">
+								<property name="ERROR" upperBound="-1">
+									<typeDef xsi:type="ObjectType" ordered="false" sequenced="true">
+										<property name="ERR_CODE" type="xs:string"/>
+										<property name="ERR_MESS" type="xs:string"/>
+									</typeDef>
+								</property>
+							</typeDef>
+						</property>
+					</typeDef>
+				</property>
+			</typeDef>
+		</property>
+	</objectType>
+	<objectType name="OUT_ROWSET">
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="ROW" type="d3p1:ROW" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="PrParseFilelnMSEElement">
+		<property name="ogrn" type="xs:string" nillable="true"/>
+		<property name="pXmlFile" nillable="true">
+			<typeDef xsi:type="ObjectType">
+				<property xmlns:d5p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d5p1:ROWSET" lowerBound="0"/>
+			</typeDef>
+		</property>
+	</objectType>
+	<objectType name="ROW" ordered="false" sequenced="true">
+		<property name="SNILS" type="xs:string" lowerBound="0"/>
+		<property name="SURNAME" type="xs:string" lowerBound="0"/>
+		<property name="NAME" type="xs:string" lowerBound="0"/>
+		<property name="PATRONIMIC" type="xs:string" lowerBound="0"/>
+		<property name="BOZ_FLAG" type="xs:int" lowerBound="0"/>
+		<property name="LN_CODE" type="xs:string" lowerBound="0"/>
+		<property name="LPU_EMPLOYER" type="xs:string" lowerBound="0"/>
+		<property name="LPU_EMPL_FLAG" type="xs:int" lowerBound="0"/>
+		<property name="PREV_LN_CODE" type="xs:string" lowerBound="0"/>
+		<property name="PRIMARY_FLAG" type="xs:int" lowerBound="0"/>
+		<property name="DUPLICATE_FLAG" type="xs:int" lowerBound="0"/>
+		<property name="LN_DATE" type="xs:date" lowerBound="0"/>
+		<property name="LPU_NAME" type="xs:string" lowerBound="0"/>
+		<property name="LPU_ADDRESS" type="xs:string" lowerBound="0"/>
+		<property name="LPU_OGRN" type="xs:string" lowerBound="0"/>
+		<property name="BIRTHDAY" type="xs:date" lowerBound="0"/>
+		<property name="GENDER" type="xs:int" lowerBound="0"/>
+		<property name="REASON1" type="xs:string" lowerBound="0"/>
+		<property name="REASON2" type="xs:string" lowerBound="0"/>
+		<property name="REASON3" type="xs:string" lowerBound="0"/>
+		<property name="DIAGNOS" type="xs:string" lowerBound="0"/>
+		<property name="PARENT_CODE" type="xs:string" lowerBound="0"/>
+		<property name="DATE1" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="DATE2" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="VOUCHER_NO" type="xs:string" lowerBound="0"/>
+		<property name="VOUCHER_OGRN" type="xs:string" lowerBound="0"/>
+		<property name="SERV1_AGE" type="xs:int" lowerBound="0" nillable="true"/>
+		<property name="SERV1_MM" type="xs:int" lowerBound="0" nillable="true"/>
+		<property name="SERV1_RELATION_CODE" type="xs:string" lowerBound="0"/>
+		<property name="SERV1_FIO" type="xs:string" lowerBound="0"/>
+		<property name="SERV1_DT1" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="SERV1_DT2" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="SERV2_AGE" type="xs:int" lowerBound="0" nillable="true"/>
+		<property name="SERV2_MM" type="xs:int" lowerBound="0" nillable="true"/>
+		<property name="SERV2_RELATION_CODE" type="xs:string" lowerBound="0"/>
+		<property name="SERV2_FIO" type="xs:string" lowerBound="0"/>
+		<property name="SERV2_DT1" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="SERV2_DT2" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="PREGN12W_FLAG" type="xs:int" lowerBound="0" nillable="true"/>
+		<property name="HOSPITAL_DT1" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="HOSPITAL_DT2" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="HOSPITAL_BREACH" lowerBound="0">
+			<typeDef xsi:type="ObjectType">
+				<property name="HOSPITAL_BREACH_CODE" type="xs:string"/>
+				<property name="HOSPITAL_BREACH_DT" type="xs:date"/>
+			</typeDef>
+		</property>
+		<property name="MSE_DT1" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="MSE_DT2" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="MSE_DT3" type="xs:date" lowerBound="0" nillable="true"/>
+		<property name="MSE_INVALID_GROUP" type="xs:int" lowerBound="0" nillable="true"/>
+		<property name="TREAT_PERIODS" lowerBound="0">
+			<typeDef xsi:type="ObjectType">
+				<property xmlns:d5p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="TREAT_FULL_PERIOD" type="d5p1:TREAT_FULL_PERIOD" upperBound="-1"/>
+			</typeDef>
+		</property>
+		<property name="LN_RESULT" lowerBound="0">
+			<typeDef xsi:type="ObjectType" ordered="false" sequenced="true">
+				<property name="RETURN_DATE_LPU" type="xs:date" lowerBound="0" nillable="true"/>
+				<property name="MSE_RESULT" type="xs:string" lowerBound="0"/>
+				<property name="OTHER_STATE_DT" type="xs:date" lowerBound="0" nillable="true"/>
+				<property name="NEXT_LN_CODE" type="xs:string" lowerBound="0"/>
+			</typeDef>
+		</property>
+		<property name="LN_STATE" type="xs:string" lowerBound="0"/>
+		<property name="LN_HASH" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="ROWSET">
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:version" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:software" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:version_software" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:author" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:phone" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:email" lowerBound="0"/>
+		<property name="ROW" upperBound="-1">
+			<typeDef xsi:type="ObjectType" ordered="false" sequenced="true">
+				<property name="SNILS" type="xs:string" lowerBound="0"/>
+				<property name="LN_CODE" type="xs:string" lowerBound="0"/>
+				<property name="MSE_DT2" type="xs:date" lowerBound="0" nillable="true"/>
+				<property name="MSE_DT3" type="xs:date" lowerBound="0" nillable="true"/>
+				<property name="MSE_INVALID_GROUP" type="xs:string" lowerBound="0"/>
+				<property name="LN_STATE" type="xs:string" lowerBound="0"/>
+				<property name="LN_HASH" type="xs:string" lowerBound="0"/>
+			</typeDef>
+		</property>
+	</objectType>
+	<objectType name="SOAPException">
+		<d3p1:property xmlns:d3p1="http://v8.1c.ru/8.1/xdto" name="message" type="xs:string" lowerBound="0" d3p1:qualified="false"/>
+	</objectType>
+	<objectType name="TREAT_FULL_PERIOD" ordered="false" sequenced="true">
+		<property name="TREAT_CHAIRMAN_ROLE" type="xs:string" lowerBound="0"/>
+		<property name="TREAT_CHAIRMAN" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="TREAT_PERIOD" type="d3p1:TREAT_PERIOD" lowerBound="0"/>
+	</objectType>
+	<objectType name="TREAT_PERIOD" ordered="false" sequenced="true">
+		<property name="TREAT_DT1" type="xs:date"/>
+		<property name="TREAT_DT2" type="xs:date"/>
+		<property name="TREAT_DOCTOR_ROLE" type="xs:string"/>
+		<property name="TREAT_DOCTOR" type="xs:string"/>
+	</objectType>
+	<objectType name="WSResult">
+		<property name="REQUEST_ID" type="xs:string"/>
+		<property name="STATUS" type="xs:int"/>
+		<property name="MESS" type="xs:string" lowerBound="0"/>
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" ref="d3p1:INFO"/>
+	</objectType>
+	<objectType name="disableLn">
+		<property name="ogrn" type="xs:string" lowerBound="0"/>
+		<property name="lnCode" type="xs:string" lowerBound="0"/>
+		<property name="snils" type="xs:string" lowerBound="0"/>
+		<property name="reasonCode" type="xs:string" lowerBound="0"/>
+		<property name="reason" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="disableLnResponse">
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="FileOperationsLnUserDisableLnOut" type="d3p1:FileOperationsLnUser_disableLn_Out" lowerBound="0"/>
+	</objectType>
+	<objectType name="getLNData">
+		<property name="ogrn" type="xs:string" lowerBound="0"/>
+		<property name="lnCode" type="xs:string" lowerBound="0"/>
+		<property name="snils" type="xs:string" lowerBound="0"/>
+	</objectType>
+	<objectType name="getLNDataResponse">
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="FileOperationsLnUserGetLNDataOut" type="d3p1:FileOperationsLnUser_getLNData_Out" lowerBound="0"/>
+	</objectType>
+	<objectType name="prParseFilelnmse">
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="request" type="d3p1:PrParseFilelnMSEElement" lowerBound="0"/>
+	</objectType>
+	<objectType name="prParseFilelnmseResponse">
+		<property xmlns:d3p1="http://ru/ibs/fss/ln/ws/FileOperationsLn.wsdl" name="WSResult" type="d3p1:WSResult" lowerBound="0"/>
+	</objectType>
+</package>

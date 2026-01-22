@@ -1,0 +1,514 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНаименованиеКод" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование и код</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Nomi va kod</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНаименованиеКодExtendedTooltip" id="44"/>
+			<ChildItems>
+				<InputField name="Наименование" id="3">
+					<DataPath>Объект.Description</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="НаименованиеExtendedTooltip" id="45"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодExtendedTooltip" id="46"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Родитель" id="5">
+			<DataPath>Объект.Parent</DataPath>
+			<SkipOnInput>true</SkipOnInput>
+			<EditMode>EnterOnInput</EditMode>
+			<ClearButton>true</ClearButton>
+			<CreateButton>false</CreateButton>
+			<ContextMenu name="РодительКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="РодительExtendedTooltip" id="47"/>
+		</InputField>
+		<InputField name="ВидПрочихДоходовИРасходов" id="7">
+			<DataPath>Объект.ВидПрочихДоходовИРасходов</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид статьи</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Maqola turi</v8:content>
+				</v8:item>
+			</Title>
+			<TitleLocation>Left</TitleLocation>
+			<EditMode>EnterOnInput</EditMode>
+			<InputHint>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид прочих доходов и расходов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Boshqa daromadlar va xarajatlar turi</v8:content>
+				</v8:item>
+			</InputHint>
+			<ContextMenu name="ВидПрочихДоходовИРасходовКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ВидПрочихДоходовИРасходовExtendedTooltip" id="61"/>
+		</InputField>
+		<InputField name="ВидПрочихДоходовПоНалогуСОборота" id="82">
+			<DataPath>Объект.ВидПрочихДоходовПоНалогуСОборота</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид доходов по налогу с оборота</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Aylanma soligʻi boʻyicha daromadlar turi</v8:content>
+				</v8:item>
+			</Title>
+			<InputHint>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид прочих доходов по налогу с оборота</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Aylanma soligʻi boʻyicha boshqa daromadlar turi</v8:content>
+				</v8:item>
+			</InputHint>
+			<ContextMenu name="ВидПрочихДоходовПоНалогуСОборотаКонтекстноеМеню" id="83"/>
+			<ExtendedTooltip name="ВидПрочихДоходовПоНалогуСОборотаРасширеннаяПодсказка" id="84"/>
+		</InputField>
+		<InputField name="ВидДоходовПоНалогуНаПрибыль2020" id="85">
+			<DataPath>Объект.ВидДоходовПоНалогуНаПрибыль2020</DataPath>
+			<ContextMenu name="ВидДоходовПоНалогуНаПрибыль2020КонтекстноеМеню" id="86"/>
+			<ExtendedTooltip name="ВидДоходовПоНалогуНаПрибыль2020РасширеннаяПодсказка" id="87"/>
+		</InputField>
+		<InputField name="ВидРасходовПоНалогуНаПрибыль2020" id="88">
+			<DataPath>Объект.ВидРасходовПоНалогуНаПрибыль2020</DataPath>
+			<ContextMenu name="ВидРасходовПоНалогуНаПрибыль2020КонтекстноеМеню" id="89"/>
+			<ExtendedTooltip name="ВидРасходовПоНалогуНаПрибыль2020РасширеннаяПодсказка" id="90"/>
+			<Events>
+				<Event name="OnChange">ВидРасходовПоНалогуНаПрибыль2020ПриИзменении</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаРасходСВозвратомВНОБ" id="99">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа расход с возвратом ВНОБ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа расход с возвратом ВНОБ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРасходСВозвратомВНОБРасширеннаяПодсказка" id="100"/>
+			<ChildItems>
+				<CheckBoxField name="РасходСВозвратомВНОБ" id="91">
+					<DataPath>Объект.РасходСВозвратомВНОБ</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Расход, возвращаемый в налогооблагаемую базу по налогу на прибыль</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расход, возвращаемый в налогооблагаемую базу по налогу на прибыль</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Soliq solinadigan bazaga qaytariladigan xarajat, foyda soligʻi boʻyicha</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="РасходСВозвратомВНОБКонтекстноеМеню" id="92"/>
+					<ExtendedTooltip name="РасходСВозвратомВНОБРасширеннаяПодсказка" id="93"/>
+					<Events>
+						<Event name="OnChange">РасходСВозвратомВНОБПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<CheckBoxField name="ОтразитьКакПР" id="101">
+					<DataPath>Объект.ОтразитьКакПР</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОтразитьКакПРКонтекстноеМеню" id="102"/>
+					<ExtendedTooltip name="ОтразитьКакПРРасширеннаяПодсказка" id="103"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПереключателей" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья для учета прочих доходов и расходов организации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashkilotning boshqa daromadlari va xarajatlarini hisobga olish moddasi</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаПереключателейExtendedTooltip" id="48"/>
+			<ChildItems>
+				<RadioButtonField name="ВидДеятельностиДляНалоговогоУчетаЗатрат" id="15">
+					<DataPath>Объект.ВидДеятельностиДляНалоговогоУчетаЗатрат</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статья для учета затрат организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tashkilot xarajatlarini hisobga olish moddasi</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>По деятельности с основной системой налогообложения (общая или упрощенная)</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Asosiy soliq tizimi bilan faoliyat bo'yicha (umumiy yoki soddalashtirilgan)</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыДеятельностиДляНалоговогоУчетаЗатрат.EnumValue.ОсновнаяСистемаНалогообложения</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ВидДеятельностиДляНалоговогоУчетаЗатратКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ВидДеятельностиДляНалоговогоУчетаЗатратExtendedTooltip" id="49">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Основная система налогообложения указывается в настройках  налогов и отчетов.
+
+Прибыли и убытки, накопленные в течение месяца, списываются на счет 9910
+"Прибыли и убытки по деятельности с основной системой налогообложения".</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+					<Events>
+						<Event name="OnChange">ВидДеятельностиДляНалоговогоУчетаЗатратПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+				<RadioButtonField name="ВидДеятельностиДляНалоговогоУчетаЗатрат1" id="22">
+					<DataPath>Объект.ВидДеятельностиДляНалоговогоУчетаЗатрат</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статья для учета затрат организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tashkilot xarajatlarini hisobga olish moddasi</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>По отдельным видам деятельности с особым порядком налогообложения</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Soliqqa tortishning maxsus tartibi bilan ayrim faoliyat turlari boʻyicha</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыДеятельностиДляНалоговогоУчетаЗатрат.EnumValue.ОсобыйПорядокНалогообложения</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ВидДеятельностиДляНалоговогоУчетаЗатрат1КонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ВидДеятельностиДляНалоговогоУчетаЗатрат1ExtendedTooltip" id="53">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Доходы и расходы по деятельности, порядок налогообложения которой не совпадает с основным.
+В частности, по деятельности, переведенной на уплату ЕНВД или патентную систему налогообложения.
+
+Прибыли и убытки, накопленные в течение месяца, списываются на счет 9920 
+"Прибыли и убытки по отдельным видам деятельности с особым порядком налогообложения".</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+					<Events>
+						<Event name="OnChange">ВидДеятельностиДляНалоговогоУчетаЗатратПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+				<RadioButtonField name="ВидДеятельностиДляНалоговогоУчетаЗатрат2" id="29">
+					<DataPath>Объект.ВидДеятельностиДляНалоговогоУчетаЗатрат</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статья для учета затрат организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tashkilot xarajatlarini hisobga olish moddasi</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>По разным видам деятельности </v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыДеятельностиДляНалоговогоУчетаЗатрат.EnumValue.РаспределяемыеЗатраты</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ВидДеятельностиДляНалоговогоУчетаЗатрат2КонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ВидДеятельностиДляНалоговогоУчетаЗатрат2ExtendedTooltip" id="57">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Расходы, которые невозможно отнести к определенному виду деятельности.
+
+В конце месяца расходы списываются в дебет субсчетов счета 9900
+"Прибыли и убытки" пропорционально полученным доходам
+
+</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+					<Events>
+						<Event name="OnChange">ВидДеятельностиДляНалоговогоУчетаЗатратПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаНалогообложения" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа налогообложения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliqqa tortish guruhi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа налогообложения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliqqa tortish guruhi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНалогообложенияРасширеннаяПодсказка" id="67"/>
+			<ChildItems>
+				<CheckBoxField name="ПринятиеКналоговомуУчету" id="11">
+					<DataPath>Объект.ПринятиеКналоговомуУчету</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПринятиеКналоговомуУчетуКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ПринятиеКналоговомуУчетуExtendedTooltip" id="62">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Флаг не устанавливается для доходов, не учитываемых в целях налогообложения по налогу на прибыль</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>"O'tkazib" belgisi foyda soligʻi bo'yicha soliqqa tortish uchun hisobga olinmaydigan daromadlar uchun oʻrnatilmaydi.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ИспользованиеПоУмолчанию" id="63">
+			<DataPath>ИспользованиеПоУмолчанию</DataPath>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<DropListButton>true</DropListButton>
+			<ClearButton>true</ClearButton>
+			<InputHint>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не используется</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Foydalanilmaydi</v8:content>
+				</v8:item>
+			</InputHint>
+			<ContextMenu name="ИспользованиеПоУмолчаниюКонтекстноеМеню" id="64"/>
+			<ExtendedTooltip name="ИспользованиеПоУмолчаниюРасширеннаяПодсказка" id="65">
+				<Title formatted="false">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Показывает, какая роль назначена данной статье в программе. Например, подстановка в документ. Чтобы отказаться от подстановки статьи, очистие это поле.
+Если поле недоступно для изменения, значит данная статья необходима для корректной работы программы и ее назначение менять нельзя.</v8:content>
+					</v8:item>
+				</Title>
+			</ExtendedTooltip>
+		</InputField>
+		<UsualGroup name="ГруппаОтчетностьITPark" id="94">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчетность IT-Park</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>IT-Park hisobotlari</v8:content>
+				</v8:item>
+			</Title>
+			<TitleFont ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ExtendedTooltip name="ГруппаОтчетностьITParkРасширеннаяПодсказка" id="95"/>
+			<ChildItems>
+				<InputField name="ВидПрочихДоходовITPark" id="96">
+					<DataPath>Объект.ВидПрочихДоходовITPark</DataPath>
+					<ContextMenu name="ВидПрочихДоходовITParkКонтекстноеМеню" id="97"/>
+					<ExtendedTooltip name="ВидПрочихДоходовITParkРасширеннаяПодсказка" id="98"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПрочиеДоходыИРасходы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ИспользованиеПоУмолчанию" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использование по умолчанию</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Standart boʻyicha foydalanish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрыПодключаемыхКоманд" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры подключаемых команд</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ulanadigan buyruqlar parametrlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Уланадиган буйруқ параметрлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ВозращаетсяВНОБПоНалогуНаПрибыль" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расход, возвращаемый в налогооблагаемую базу по налогу на прибыль</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliq solinadigan bazaga qaytariladigan xarajat, foyda soligʻi boʻyicha</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОписаниеСтрокиПриложенияОтчетности" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Описание строки приложения отчетности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot ilovasi qatori tavsifi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

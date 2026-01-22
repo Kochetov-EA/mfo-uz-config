@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Table name="СвязанныеСчетаУчета" id="7">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.СвязанныеСчетаУчета</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СвязанныеСчетаУчетаКонтекстноеМеню" id="8"/>
+			<AutoCommandBar name="СвязанныеСчетаУчетаКоманднаяПанель" id="9"/>
+			<ExtendedTooltip name="СвязанныеСчетаУчетаРасширеннаяПодсказка" id="10"/>
+			<SearchStringAddition name="СвязанныеСчетаУчетаСтрокаПоиска" id="11">
+				<AdditionSource>
+					<Item>СвязанныеСчетаУчета</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СвязанныеСчетаУчетаСтрокаПоискаКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="СвязанныеСчетаУчетаСтрокаПоискаРасширеннаяПодсказка" id="13"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СвязанныеСчетаУчетаСостояниеПросмотра" id="14">
+				<AdditionSource>
+					<Item>СвязанныеСчетаУчета</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СвязанныеСчетаУчетаСостояниеПросмотраКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="СвязанныеСчетаУчетаСостояниеПросмотраРасширеннаяПодсказка" id="16"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СвязанныеСчетаУчетаУправлениеПоиском" id="17">
+				<AdditionSource>
+					<Item>СвязанныеСчетаУчета</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СвязанныеСчетаУчетаУправлениеПоискомКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="СвязанныеСчетаУчетаУправлениеПоискомРасширеннаяПодсказка" id="19"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СвязанныеСчетаУчетаНомерСтроки" id="20">
+					<DataPath>Объект.СвязанныеСчетаУчета.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвязанныеСчетаУчетаНомерСтрокиКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СвязанныеСчетаУчетаНомерСтрокиРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<InputField name="СвязанныеСчетаУчетаСчет" id="23">
+					<DataPath>Объект.СвязанныеСчетаУчета.Счет</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвязанныеСчетаУчетаСчетКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="СвязанныеСчетаУчетаСчетРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<CheckBoxField name="СвязанныеСчетаУчетаПросроченный" id="26">
+					<DataPath>Объект.СвязанныеСчетаУчета.Просроченный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СвязанныеСчетаУчетаПросроченныйКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="СвязанныеСчетаУчетаПросроченныйРасширеннаяПодсказка" id="28"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.МФОВидыНачислений</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

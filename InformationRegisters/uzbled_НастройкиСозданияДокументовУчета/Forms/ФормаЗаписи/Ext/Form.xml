@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Контрагент" id="1">
+			<DataPath>Запись.Контрагент</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="КонтрагентКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="НаправлениеЭД" id="4">
+			<DataPath>Запись.НаправлениеЭД</DataPath>
+			<Visible>false</Visible>
+			<ContextMenu name="НаправлениеЭДКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаправлениеЭДРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ТипДокумента" id="7">
+			<DataPath>Запись.ТипДокумента</DataPath>
+			<ChooseType>false</ChooseType>
+			<ContextMenu name="ТипДокументаКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ТипДокументаРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ТипДокументаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ВидДокумента" id="10">
+			<DataPath>Запись.ВидДокумента</DataPath>
+			<ChooseType>false</ChooseType>
+			<ContextMenu name="ВидДокументаКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидДокументаРасширеннаяПодсказка" id="12"/>
+			<Events>
+				<Event name="ChoiceProcessing">ВидДокументаОбработкаВыбора</Event>
+			</Events>
+		</InputField>
+		<InputField name="ВидДоговора" id="22">
+			<DataPath>Запись.ВидДоговора</DataPath>
+			<ContextMenu name="ВидДоговораКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ВидДоговораРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="ГруппаДляНовыхКонтрагентов" id="25">
+			<DataPath>Запись.ГруппаДляНовыхКонтрагентов</DataPath>
+			<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
+			<ContextMenu name="ГруппаДляНовыхКонтрагентовКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ГруппаДляНовыхКонтрагентовРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="ЕдиницаИзмеренияДляНовойНоменклатуры" id="43">
+			<DataPath>Запись.ЕдиницаИзмеренияДляНовойНоменклатуры</DataPath>
+			<ContextMenu name="ЕдиницаИзмеренияДляНовойНоменклатурыКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="ЕдиницаИзмеренияДляНовойНоменклатурыРасширеннаяПодсказка" id="45"/>
+		</InputField>
+		<CheckBoxField name="НеСоздаватьНоменклатуру" id="40">
+			<DataPath>Запись.НеСоздаватьНоменклатуру</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При установленном флаге в документе учета если номенклатура не найдена, то номенклатура не создаётся в справочнике «Номенклатура», в табличной части документа номенклатура не заполняется.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="НеСоздаватьНоменклатуруКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="НеСоздаватьНоменклатуруРасширеннаяПодсказка" id="42"/>
+		</CheckBoxField>
+		<CheckBoxField name="ПоискНоменклатурыТолькоПоИКПУ" id="37">
+			<DataPath>Запись.ПоискНоменклатурыТолькоПоИКПУ</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При установленном флаге поиск номенклатуры осуществляться только по ИКПУ. При соответствии ИКПУ, в табличной части документа загружается найденная номенклатура. При несоответствии ИКПУ, создаётся новая номенклатура по ИКПУ.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоискНоменклатурыТолькоПоИКПУКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="ПоискНоменклатурыТолькоПоИКПУРасширеннаяПодсказка" id="39"/>
+		</CheckBoxField>
+		<CheckBoxField name="ПерезаполнятьИКПУВНоменклатуре" id="34">
+			<DataPath>Запись.ПерезаполнятьИКПУВНоменклатуре</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При установленном флаге поиск номенклатуры осуществляется по наименованию и в найденной номенклатуре ИКПУ перезаполняется.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПерезаполнятьИКПУВНоменклатуреКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="ПерезаполнятьИКПУВНоменклатуреРасширеннаяПодсказка" id="36"/>
+		</CheckBoxField>
+		<CheckBoxField name="НоменклатураНаименованиеСодержит" id="31">
+			<DataPath>Запись.НоменклатураНаименованиеСодержит</DataPath>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>При установленном флаге поиск номенклатуры осуществляется не по точному совпадению, а по совпадению по похожим словам.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="НоменклатураНаименованиеСодержитКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="НоменклатураНаименованиеСодержитРасширеннаяПодсказка" id="33"/>
+		</CheckBoxField>
+		<RadioButtonField name="ТипПродукции" id="13">
+			<DataPath>Запись.ТипПродукции</DataPath>
+			<RadioButtonType>Tumbler</RadioButtonType>
+			<ChoiceList>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Товары</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Tovarlar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Товарлар</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">0</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Услуги</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Xizmatlar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Хизматлар</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">1</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Материалы</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Materiallar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Материаллар</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">2</Value>
+					</xr:Value>
+				</xr:Item>
+			</ChoiceList>
+			<ContextMenu name="ТипПродукцииКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ТипПродукцииРасширеннаяПодсказка" id="15"/>
+		</RadioButtonField>
+		<UsualGroup name="ГруппаКоманды" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruqlar guruhi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Буйруқлар гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruqlar guruhi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Буйруқлар гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<LabelDecoration name="ГруппаКомандыПустаяДекорация" id="28">
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ГруппаКомандыПустаяДекорацияКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ГруппаКомандыПустаяДекорацияРасширеннаяПодсказка" id="30"/>
+				</LabelDecoration>
+				<Button name="КомандаСохранить" id="18">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.КомандаСохранить</CommandName>
+					<ExtendedTooltip name="КомандаСохранитьРасширеннаяПодсказка" id="19"/>
+				</Button>
+				<Button name="КомандаОтменить" id="20">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.КомандаОтменить</CommandName>
+					<ExtendedTooltip name="КомандаОтменитьРасширеннаяПодсказка" id="21"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.uzbled_НастройкиСозданияДокументовУчета</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПроверкаСохранения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверка сохранения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДанныеСохранены" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Данные сохранены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаСохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Saqlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сақлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаСохранить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаОтменить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bekor qilish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бекор қилиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда отменить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаОтменить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

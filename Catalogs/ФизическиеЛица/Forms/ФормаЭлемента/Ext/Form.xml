@@ -1,0 +1,3431 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Width>100</Width>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КомандаЗаписатьИЗакрыть" id="477">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.КомандаЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="КомандаЗаписатьИЗакрытьРасширеннаяПодсказка" id="478"/>
+			</Button>
+			<Button name="ФормаЗаписатьИЗакрыть" id="481">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<CommandName>Form.StandardCommand.WriteAndClose</CommandName>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="482"/>
+			</Button>
+			<Button name="КомандаЗаписать" id="479">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.КомандаЗаписать</CommandName>
+				<ExtendedTooltip name="КомандаЗаписатьРасширеннаяПодсказка" id="480"/>
+			</Button>
+			<Button name="ФормаЗаполнитьРеквизитыПоПИНФЛ" id="655">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаполнитьРеквизитыПоПИНФЛ</CommandName>
+				<ExtendedTooltip name="ФормаЗаполнитьРеквизитыПоПИНФЛРасширеннаяПодсказка" id="656"/>
+			</Button>
+			<Button name="ФормаЗаписать" id="483">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<CommandName>Form.StandardCommand.Write</CommandName>
+				<ExtendedTooltip name="ФормаЗаписатьРасширеннаяПодсказка" id="484"/>
+			</Button>
+			<ButtonGroup name="ФормаГруппаКомандФормы" id="485">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Форма группа команд формы</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Forma formalar buyruqlar guruhi</v8:content>
+					</v8:item>
+				</Title>
+				<CommandSource>Form</CommandSource>
+				<ExtendedTooltip name="ФормаГруппаКомандФормыРасширеннаяПодсказка" id="486"/>
+			</ButtonGroup>
+			<Button name="ФормаСправка" id="487">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.Help</CommandName>
+				<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="488"/>
+			</Button>
+			<Button name="ФормаОбщаяКомандаИсторияИзменений" id="653">
+				<Type>CommandBarButton</Type>
+				<CommandName>CommonCommand.ИсторияИзменений</CommandName>
+				<DataPath>ФизическоеЛицо.Ref</DataPath>
+				<ExtendedTooltip name="ФормаОбщаяКомандаИсторияИзмененийРасширеннаяПодсказка" id="654"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnWriteAtServer">ПриЗаписиНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаДополнительныеДанные" id="395">
+			<Group>Horizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДополнительныеДанныеExtendedTooltip" id="473"/>
+			<ChildItems>
+				<Button name="Работа" id="491">
+					<Type>Hyperlink</Type>
+					<CommandName>Form.Command.Работа</CommandName>
+					<ExtendedTooltip name="РаботаРасширеннаяПодсказка" id="492"/>
+				</Button>
+				<Button name="Страхование" id="396">
+					<Type>Hyperlink</Type>
+					<CommandName>Form.Command.Страхование</CommandName>
+					<ExtendedTooltip name="СтрахованиеExtendedTooltip" id="474"/>
+				</Button>
+				<Button name="НалогНаДоходы" id="501">
+					<Type>Hyperlink</Type>
+					<CommandName>Form.Command.НалогНаДоходы</CommandName>
+					<ExtendedTooltip name="НалогНаДоходыРасширеннаяПодсказка" id="502"/>
+				</Button>
+				<Button name="ОбщаяКомандаПрисоединенныеФайлы" id="499">
+					<Type>Hyperlink</Type>
+					<CommandName>CommonCommand.ПрисоединенныеФайлы</CommandName>
+					<DataPath>ФизическоеЛицоСсылка</DataPath>
+					<ExtendedTooltip name="ОбщаяКомандаПрисоединенныеФайлыРасширеннаяПодсказка" id="500"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ФИОНомер" id="250">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ФИОНомерExtendedTooltip" id="397"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаФИО" id="251">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ФИО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh FISH</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаФИОExtendedTooltip" id="398"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаФИОСклонения" id="505">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаФИОСклоненияРасширеннаяПодсказка" id="506"/>
+							<ChildItems>
+								<InputField name="ФИО" id="252">
+									<DataPath>ФизическоеЛицо.ФИО</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Полное имя</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>To'liq ism</v8:content>
+										</v8:item>
+									</Title>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ChooseType>false</ChooseType>
+									<ContextMenu name="ФИОКонтекстноеМеню" id="253"/>
+									<ExtendedTooltip name="ФИОExtendedTooltip" id="399"/>
+									<Events>
+										<Event name="OnChange">ФИОПриИзменении</Event>
+									</Events>
+								</InputField>
+								<Button name="Склонения" id="503">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.Склонения</CommandName>
+									<ExtendedTooltip name="СклоненияРасширеннаяПодсказка" id="504"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПолноеИмя" id="359">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа полное имя</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh to'liq ism</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПолноеИмяРасширеннаяПодсказка" id="403"/>
+							<ChildItems>
+								<LabelField name="Фамилия" id="255">
+									<DataPath>ФИОФизическихЛиц.Фамилия</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Width>14</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<BackColor>style:FormBackColor</BackColor>
+									<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<ContextMenu name="ФамилияКонтекстноеМеню" id="256"/>
+									<ExtendedTooltip name="ФамилияExtendedTooltip" id="404"/>
+								</LabelField>
+								<LabelField name="Имя" id="257">
+									<DataPath>ФИОФизическихЛиц.Имя</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<TitleLocation>Left</TitleLocation>
+									<Width>10</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<ContextMenu name="ИмяКонтекстноеМеню" id="258"/>
+									<ExtendedTooltip name="ИмяExtendedTooltip" id="405"/>
+								</LabelField>
+								<LabelField name="Отчество" id="259">
+									<DataPath>ФИОФизическихЛиц.Отчество</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<TitleLocation>Left</TitleLocation>
+									<Width>14</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Font ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<ContextMenu name="ОтчествоКонтекстноеМеню" id="260"/>
+									<ExtendedTooltip name="ОтчествоExtendedTooltip" id="406"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="КомандыФИО" id="261">
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="КомандыФИОExtendedTooltip" id="407"/>
+					<ChildItems>
+						<LabelDecoration name="СотрудникИзменилФИО" id="262">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Height>1</Height>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Изменить ФИО</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>FISHni o'zgartirish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Человек изменил ФИО</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Inson FISHni o'zgartirdi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Hyperlink>true</Hyperlink>
+							<VerticalAlign>Top</VerticalAlign>
+							<ContextMenu name="СотрудникИзменилФИОКонтекстноеМеню" id="263"/>
+							<ExtendedTooltip name="СотрудникИзменилФИОExtendedTooltip" id="408"/>
+							<Events>
+								<Event name="Click">СотрудникИзменилФИОНажатие</Event>
+							</Events>
+						</LabelDecoration>
+						<Button name="ФИОФизическихЛицИстория" id="264">
+							<Type>Hyperlink</Type>
+							<CommandName>Form.Command.ФИОФизическихЛицИстория</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>История ФИО</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>FISH tarixi</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="ФИОФизическихЛицИсторияExtendedTooltip" id="409"/>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="Код" id="265">
+					<DataPath>ФизическоеЛицо.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="266"/>
+					<ExtendedTooltip name="КодExtendedTooltip" id="410"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="489">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Саҳифалар</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>true</HorizontalStretch>
+			<VerticalStretch>true</VerticalStretch>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="490"/>
+			<ChildItems>
+				<Page name="ГруппаЛичныеДанныеГоризонтальная" id="378">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Главное</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Asosiy</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаЛичныеДанныеГоризонтальнаяExtendedTooltip" id="415"/>
+					<ChildItems>
+						<UsualGroup name="ОсновныеДанныеПраваяКолонка" id="380">
+							<Width>50</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ОсновныеДанныеПраваяКолонкаExtendedTooltip" id="416"/>
+							<ChildItems>
+								<InputField name="ГруппаДоступа" id="318">
+									<DataPath>ФизическоеЛицо.ГруппаДоступа</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>В программе ограничивается доступ к данным сотрудников. Должна быть указана группа доступа.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Dasturda xodimlar ma'lumotlariga kirish cheklanadi. Kirish guruhi ko'rsatilishi kerak.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<MaxWidth>35</MaxWidth>
+									<Font bold="true" kind="AutoFont"/>
+									<ContextMenu name="ГруппаДоступаКонтекстноеМеню" id="319"/>
+									<ExtendedTooltip name="ГруппаДоступаExtendedTooltip" id="414"/>
+								</InputField>
+								<UsualGroup name="ОсновныеЛичныеДанныеГруппа" id="495">
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>Use</ThroughAlign>
+									<ExtendedTooltip name="ОсновныеЛичныеДанныеГруппаРасширеннаяПодсказка" id="496"/>
+									<ChildItems>
+										<UsualGroup name="ДатаРожденияПолНациональностьГруппа" id="497">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата рождения пол национальность группа</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tug'ilgan sanasi jins millati guruh</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Дата рождения пол национальность группа</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tug'ilgan sanasi jins millati guruh</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ДатаРожденияПолНациональностьГруппаРасширеннаяПодсказка" id="498"/>
+											<ChildItems>
+												<InputField name="ФизлицоДатаРождения" id="185">
+													<DataPath>ФизическоеЛицо.ДатаРождения</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Дата рождения</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Tug'ilgan sanasi</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Туғилган сана</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<Width>8</Width>
+													<ChoiceButton>false</ChoiceButton>
+													<ContextMenu name="ФизлицоДатаРожденияКонтекстноеМеню" id="186"/>
+													<ExtendedTooltip name="ФизлицоДатаРожденияExtendedTooltip" id="419"/>
+													<Events>
+														<Event name="OnChange">ФизлицоДатаРожденияПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ФизлицоПол" id="187">
+													<DataPath>ФизическоеЛицо.Пол</DataPath>
+													<Width>8</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ФизлицоПолКонтекстноеМеню" id="188"/>
+													<ExtendedTooltip name="ФизлицоПолExtendedTooltip" id="420"/>
+												</InputField>
+												<InputField name="ФизлицоНациональность" id="657">
+													<DataPath>ФизическоеЛицо.Национальность</DataPath>
+													<ContextMenu name="ФизлицоНациональностьКонтекстноеМеню" id="658"/>
+													<ExtendedTooltip name="ФизлицоНациональностьРасширеннаяПодсказка" id="659"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="РегистрационныеНомераВертикальная" id="271">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Регистрационные номера вертикальная</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Ro'yxatga olish raqamlari vertikal</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="РегистрационныеНомераВертикальнаяExtendedTooltip" id="435"/>
+											<ChildItems>
+												<InputField name="ФизлицоИНН" id="178">
+													<DataPath>ФизическоеЛицо.ИНН</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ИНН, присвоенный налоговым органом</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Soliq organi tomonidan berilgan STIR</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<Width>12</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ФизлицоИННКонтекстноеМеню" id="179"/>
+													<ExtendedTooltip name="ФизлицоИННExtendedTooltip" id="436"/>
+													<Events>
+														<Event name="OnChange">ФизлицоИННПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ФизлицоСтраховойНомерПФР" id="182">
+													<DataPath>ФизическоеЛицо.СтраховойНомерПФР</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ИНПС</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>ShJPH</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>SHJBPH</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Индивидуальный накопительный пенсионный счёт</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Yakka jamg‘arma pensiya hisobi</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<Width>12</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ФизлицоСтраховойНомерПФРКонтекстноеМеню" id="183"/>
+													<ExtendedTooltip name="ФизлицоСтраховойНомерПФРExtendedTooltip" id="437"/>
+													<Events>
+														<Event name="OnChange">ФизлицоСтраховойНомерПФРПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ФизлицоПИНФЛ" id="510">
+													<DataPath>ФизическоеЛицо.ПИНФЛ</DataPath>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<Width>12</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ФизлицоПИНФЛКонтекстноеМеню" id="511"/>
+													<ExtendedTooltip name="ФизлицоПИНФЛРасширеннаяПодсказка" id="512"/>
+													<Events>
+														<Event name="OnChange">ПИНФЛПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="ФизическоеЛицоМестоРождения" id="190">
+									<DataPath>ФизическоеЛицоМестоРождения</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Место рождения</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Tug'ilgan joyi</v8:content>
+										</v8:item>
+									</Title>
+									<Width>17</Width>
+									<MaxWidth>35</MaxWidth>
+									<HorizontalStretch>true</HorizontalStretch>
+									<ChoiceButton>true</ChoiceButton>
+									<TextEdit>false</TextEdit>
+									<BackColor>style:FormBackColor</BackColor>
+									<ContextMenu name="ФизическоеЛицоМестоРожденияКонтекстноеМеню" id="191"/>
+									<ExtendedTooltip name="ФизическоеЛицоМестоРожденияExtendedTooltip" id="425"/>
+									<Events>
+										<Event name="StartChoice">ФизическоеЛицоМестоРожденияНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<UsualGroup name="ГражданствоФизлиц" id="194">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Гражданство</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Fuqarolik</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ThroughAlign>DontUse</ThroughAlign>
+									<ExtendedTooltip name="ГражданствоФизлицExtendedTooltip" id="426"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаВидЗастрахованногоЛицаСтраховыеВзносы" id="343">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа вид застрахованного лица страховые взносы</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh sug'urta qilingan shaxs turi sug'urta badallari</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаВидЗастрахованногоЛицаСтраховыеВзносыExtendedTooltip" id="427"/>
+											<ChildItems>
+												<RadioButtonField name="ГражданствоФизическихЛицЛицоБезГражданства" id="376">
+													<DataPath>ГражданствоФизическихЛицЛицоБезГражданства</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<RadioButtonType>Auto</RadioButtonType>
+													<ColumnsCount>1</ColumnsCount>
+													<ChoiceList>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Гражданство страны:</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>uz</v8:lang>
+																		<v8:content>Mamlakat fuqaroligi:</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xs:decimal">0</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Лицо без гражданства</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>uz</v8:lang>
+																		<v8:content>Fuqaroligi bo'lmagan shaxs</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>уз</v8:lang>
+																		<v8:content>Лицо без гражданства</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xs:decimal">1</Value>
+															</xr:Value>
+														</xr:Item>
+													</ChoiceList>
+													<ContextMenu name="ГражданствоФизическихЛицЛицоБезГражданстваКонтекстноеМеню" id="377"/>
+													<ExtendedTooltip name="ГражданствоФизическихЛицЛицоБезГражданстваExtendedTooltip" id="428"/>
+													<Events>
+														<Event name="OnChange">ГражданствоФизическихЛицЛицоБезГражданстваПриИзменении</Event>
+													</Events>
+												</RadioButtonField>
+												<UsualGroup name="ГруппаСтранаЛицоБезГражданства" id="349">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа страна лицо без гражданства</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Guruh mamlakat fuqaroligi bo'lmagan shaxs</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Vertical</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаСтранаЛицоБезГражданстваExtendedTooltip" id="429"/>
+													<ChildItems>
+														<InputField name="ГражданствоФизическихЛицСтрана" id="350">
+															<DataPath>ГражданствоФизическихЛиц.Страна</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Страна</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>Mamlakat</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>уз</v8:lang>
+																	<v8:content>Давлат</v8:content>
+																</v8:item>
+															</Title>
+															<TitleLocation>None</TitleLocation>
+															<ContextMenu name="ГражданствоФизическихЛицСтранаКонтекстноеМеню" id="351"/>
+															<ExtendedTooltip name="ГражданствоФизическихЛицСтранаExtendedTooltip" id="430"/>
+															<Events>
+																<Event name="OnChange">ГражданствоФизическихЛицСтранаПриИзменении</Event>
+																<Event name="ChoiceProcessing">ГражданствоФизическихЛицСтранаОбработкаВыбора</Event>
+															</Events>
+														</InputField>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ГражданствоФизическихЛицИНН" id="507">
+											<DataPath>ГражданствоФизическихЛиц.ИНН</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ИНН в стране гражданства</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Fuqarolik mamlakati STIRi</v8:content>
+												</v8:item>
+											</Title>
+											<Width>12</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="ГражданствоФизическихЛицИННКонтекстноеМеню" id="508"/>
+											<ExtendedTooltip name="ГражданствоФизическихЛицИННРасширеннаяПодсказка" id="509"/>
+											<Events>
+												<Event name="OnChange">ГражданствоФизическихЛицИННПриИзменении</Event>
+											</Events>
+										</InputField>
+										<CheckBoxField name="ГражданствоФизическихЛицНеУдерживатьИНПС" id="623">
+											<DataPath>ГражданствоФизическихЛиц.НеУдерживатьИНПС</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ГражданствоФизическихЛицНеУдерживатьИНПСКонтекстноеМеню" id="624"/>
+											<ExtendedTooltip name="ГражданствоФизическихЛицНеУдерживатьИНПСРасширеннаяПодсказка" id="625"/>
+										</CheckBoxField>
+										<InputField name="ГражданствоФизическихЛицПериод" id="203">
+											<DataPath>ГражданствоФизическихЛицПериод</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сведения о гражданстве действуют с</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Fuqarolik toʻgʻrisidagi maʼlumotlar amal qiladi dan</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<ContextMenu name="ГражданствоФизическихЛицПериодКонтекстноеМеню" id="204"/>
+											<ExtendedTooltip name="ГражданствоФизическихЛицПериодExtendedTooltip" id="431"/>
+											<Events>
+												<Event name="OnChange">ГражданствоФизическихЛицПериодПриИзменении</Event>
+											</Events>
+										</InputField>
+										<Button name="ГражданствоФизическихЛицИстория" id="352">
+											<Type>Hyperlink</Type>
+											<CommandName>Form.Command.ГражданствоФизическихЛицИстория</CommandName>
+											<ExtendedTooltip name="ГражданствоФизическихЛицИсторияExtendedTooltip" id="432"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПредставление" id="368">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Представление физического лица в отчетах и документах</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Jismoniy shaxsning hisobotlar va hujjatlardagi ko‘rinishi</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="ГруппаПредставлениеExtendedTooltip" id="468"/>
+									<ChildItems>
+										<LabelField name="СотрудникНаименование" id="371">
+											<DataPath>ФизическоеЛицо.Description</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Физическое лицо будет представлено в отчетах и документах как</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Jismoniy shaxs hisobotlar va hujjatlarda quyidagicha ko'rsatiladi:</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="СотрудникНаименованиеКонтекстноеМеню" id="372"/>
+											<ExtendedTooltip name="СотрудникНаименованиеExtendedTooltip" id="469"/>
+										</LabelField>
+										<UsualGroup name="ГруппаЗначФИО" id="373">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа знач ФИО</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh ahamiyat FISH</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаЗначФИОExtendedTooltip" id="470"/>
+											<ChildItems>
+												<CheckBoxField name="ДополнитьПредставление" id="374">
+													<DataPath>ДополнятьПредставление</DataPath>
+													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ДополнитьПредставлениеКонтекстноеМеню" id="375"/>
+													<ExtendedTooltip name="ДополнитьПредставлениеExtendedTooltip" id="471"/>
+													<Events>
+														<Event name="OnChange">ДополнитьПредставлениеПриИзменении</Event>
+													</Events>
+												</CheckBoxField>
+												<InputField name="УточнениеНаименования" id="365">
+													<DataPath>ФизическоеЛицо.УточнениеНаименования</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Используйте дополнительное уточнение для однофамильцев, чтобы различать их в отчетах и документах</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Hisobotlar va hujjatlarda ularni farqlash uchun ismsharifdoshlar uchun qo‘shimcha aniqlikdan foydalaning</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="УточнениеНаименованияКонтекстноеМеню" id="366"/>
+													<ExtendedTooltip name="УточнениеНаименованияExtendedTooltip" id="472"/>
+													<Events>
+														<Event name="OnChange">УточнениеНаименованияПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаЛичныеДанныеВертикальная" id="551">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа личные данные вертикальная</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh shaxsiy ma'lumotlar vertikal</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа личные данные вертикальная</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh shaxsiy ma'lumotlar vertikal</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЛичныеДанныеВертикальнаяРасширеннаяПодсказка" id="552"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКартинки" id="635">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Фото и подписи</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Foto va imzolar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа картинки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh rasmlar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Behavior>Collapsible</Behavior>
+									<ControlRepresentation>Picture</ControlRepresentation>
+									<ExtendedTooltip name="ГруппаКартинкиРасширеннаяПодсказка" id="636"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаКартинка" id="631">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа картинка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh rasm</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа картинка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh rasm</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>None</ToolTipRepresentation>
+											<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+											<Group>Vertical</Group>
+											<HorizontalAlign>Center</HorizontalAlign>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаКартинкаРасширеннаяПодсказка" id="632"/>
+											<ChildItems>
+												<PictureField name="КартинкаФизЛицо" id="626">
+													<DataPath>КартинкаФизЛицо</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>КартинкаФизЛицо</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>RasmJismoniyShaxs</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>None</TitleLocation>
+													<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+													<Width>10</Width>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Height>5</Height>
+													<AutoMaxHeight>false</AutoMaxHeight>
+													<HorizontalStretch>false</HorizontalStretch>
+													<VerticalStretch>false</VerticalStretch>
+													<PictureSize>AutoSize</PictureSize>
+													<BorderColor>style:ReportLineColor</BorderColor>
+													<FileDragMode>AsFile</FileDragMode>
+													<ContextMenu name="КартинкаФизЛицоКонтекстноеМеню" id="627"/>
+													<ExtendedTooltip name="КартинкаФизЛицоРасширеннаяПодсказка" id="628"/>
+													<Events>
+														<Event name="Click">КартинкаФизЛицоНажатие</Event>
+													</Events>
+												</PictureField>
+												<Button name="ДобавитьКартинку" id="629">
+													<Type>Hyperlink</Type>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<AutoMaxHeight>false</AutoMaxHeight>
+													<CommandName>Form.Command.ДобавитьКартинку</CommandName>
+													<Font ref="style:NormalTextFont" kind="StyleItem"/>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Добавить фото</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Foto qo‘shish</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="ДобавитьКартинкуРасширеннаяПодсказка" id="630"/>
+												</Button>
+												<Button name="ОчиститьФото" id="646">
+													<Type>Hyperlink</Type>
+													<Representation>Text</Representation>
+													<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+													<GroupVerticalAlign>Center</GroupVerticalAlign>
+													<CommandName>Form.Command.ОчиститьФото</CommandName>
+													<ExtendedTooltip name="ОчиститьФотоРасширеннаяПодсказка" id="647"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПодпись" id="637">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа картинка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh rasm</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа картинка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh rasm</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>None</ToolTipRepresentation>
+											<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+											<Group>Vertical</Group>
+											<HorizontalAlign>Center</HorizontalAlign>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаПодписьРасширеннаяПодсказка" id="638"/>
+											<ChildItems>
+												<PictureField name="КартинкаПодпись" id="639">
+													<DataPath>КартинкаПодпись</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+													<Width>10</Width>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Height>5</Height>
+													<AutoMaxHeight>false</AutoMaxHeight>
+													<HorizontalStretch>false</HorizontalStretch>
+													<VerticalStretch>false</VerticalStretch>
+													<PictureSize>AutoSize</PictureSize>
+													<BorderColor>style:ReportLineColor</BorderColor>
+													<FileDragMode>AsFile</FileDragMode>
+													<ContextMenu name="КартинкаПодписьКонтекстноеМеню" id="640"/>
+													<ExtendedTooltip name="КартинкаПодписьРасширеннаяПодсказка" id="641"/>
+												</PictureField>
+												<Button name="ДобавитьПодпись" id="642">
+													<Type>Hyperlink</Type>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<AutoMaxHeight>false</AutoMaxHeight>
+													<CommandName>Form.Command.ДобавитьПодпись</CommandName>
+													<Font ref="style:NormalTextFont" kind="StyleItem"/>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Добавить подпись</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Imzo qo‘shish</v8:content>
+														</v8:item>
+													</Title>
+													<ExtendedTooltip name="ДобавитьПодписьРасширеннаяПодсказка" id="643"/>
+												</Button>
+												<Button name="ОчиститьПодпись" id="648">
+													<Type>Hyperlink</Type>
+													<Representation>Text</Representation>
+													<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+													<GroupVerticalAlign>Center</GroupVerticalAlign>
+													<CommandName>Form.Command.ОчиститьПодпись</CommandName>
+													<ExtendedTooltip name="ОчиститьПодписьРасширеннаяПодсказка" id="649"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаУдостоверениеЛичности" id="226">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Документ, удостоверяющий личность</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Shaxsni tasdiqlovchi hujjat</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Шахсни тасдиқловчи ҳужжат</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="style:NormalTextFont" kind="StyleItem"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ГруппаУдостоверениеЛичности</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>GuruhShaxsniTasdiqlovchiHujjat</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="ГруппаУдостоверениеЛичностиРасширеннаяПодсказка" id="445"/>
+									<ChildItems>
+										<InputField name="ДокументыФизическихЛицВидДокумента" id="232">
+											<DataPath>ДокументыФизическихЛиц.ВидДокумента</DataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<OpenButton>false</OpenButton>
+											<AutoMarkIncomplete>false</AutoMarkIncomplete>
+											<ContextMenu name="ДокументыФизическихЛицВидДокументаКонтекстноеМеню" id="233"/>
+											<ExtendedTooltip name="ДокументыФизическихЛицВидДокументаExtendedTooltip" id="446"/>
+											<Events>
+												<Event name="OnChange">ДокументыФизическихЛицВидДокументаПриИзменении</Event>
+												<Event name="StartChoice">ДокументыФизическихЛицВидДокументаНачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="СерияНомер" id="493">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Серия номер</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Seriya raqam</v8:content>
+												</v8:item>
+											</Title>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СерияНомерРасширеннаяПодсказка" id="494"/>
+											<ChildItems>
+												<InputField name="ДокументыФизическихЛицСерия" id="228">
+													<DataPath>ДокументыФизическихЛиц.Серия</DataPath>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<Width>10</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ДокументыФизическихЛицСерияКонтекстноеМеню" id="229"/>
+													<ExtendedTooltip name="ДокументыФизическихЛицСерияExtendedTooltip" id="448"/>
+													<Events>
+														<Event name="OnChange">ДокументыФизическихЛицСерияПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ДокументыФизическихЛицНомер" id="230">
+													<DataPath>ДокументыФизическихЛиц.Номер</DataPath>
+													<ToolTipRepresentation>Button</ToolTipRepresentation>
+													<Width>10</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ДокументыФизическихЛицНомерКонтекстноеМеню" id="231"/>
+													<ExtendedTooltip name="ДокументыФизическихЛицНомерExtendedTooltip" id="452"/>
+													<Events>
+														<Event name="OnChange">ДокументыФизическихЛицНомерПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ДокументыФизическихЛицКемВыдан" id="238">
+											<DataPath>ДокументыФизическихЛиц.КемВыдан</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Кем выдан</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Kim tomonidan berilgan</v8:content>
+												</v8:item>
+											</Title>
+											<Width>1</Width>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ContextMenu name="ДокументыФизическихЛицКемВыданКонтекстноеМеню" id="239"/>
+											<ExtendedTooltip name="ДокументыФизическихЛицКемВыданExtendedTooltip" id="455"/>
+											<Events>
+												<Event name="OnChange">ДокументыФизическихЛицКемВыданПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="ГруппаДокументыФизическихЛицДатаВыдачиСрокДействия" id="362">
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаДокументыФизическихЛицДатаВыдачиСрокДействияExtendedTooltip" id="456"/>
+											<ChildItems>
+												<InputField name="ДокументыФизическихЛицДатаВыдачи" id="234">
+													<DataPath>ДокументыФизическихЛиц.ДатаВыдачи</DataPath>
+													<ContextMenu name="ДокументыФизическихЛицДатаВыдачиКонтекстноеМеню" id="235"/>
+													<ExtendedTooltip name="ДокументыФизическихЛицДатаВыдачиExtendedTooltip" id="457"/>
+													<Events>
+														<Event name="OnChange">ДокументыФизическихЛицДатаВыдачиПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ДокументыФизическихЛицКодПодразделения" id="240">
+													<DataPath>ДокументыФизическихЛиц.КодПодразделения</DataPath>
+													<Visible>false</Visible>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Код подразд.</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>TIF kodi</v8:content>
+														</v8:item>
+													</Title>
+													<Width>9</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="ДокументыФизическихЛицКодПодразделенияКонтекстноеМеню" id="241"/>
+													<ExtendedTooltip name="ДокументыФизическихЛицКодПодразделенияExtendedTooltip" id="458"/>
+													<Events>
+														<Event name="OnChange">ДокументыФизическихЛицКодПодразделенияПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ДокументыФизическихЛицСрокДействия" id="360">
+											<DataPath>ДокументыФизическихЛиц.СрокДействия</DataPath>
+											<ContextMenu name="ДокументыФизическихЛицСрокДействияКонтекстноеМеню" id="361"/>
+											<ExtendedTooltip name="ДокументыФизическихЛицСрокДействияExtendedTooltip" id="459"/>
+											<Events>
+												<Event name="OnChange">ДокументыФизическихЛицСрокДействияПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="Сроки" id="394">
+											<Group>Vertical</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="СрокиExtendedTooltip" id="460"/>
+											<ChildItems>
+												<InputField name="ДокументыФизическихЛицПериод" id="236">
+													<DataPath>ДокументыФизическихЛиц.Period</DataPath>
+													<ContextMenu name="ДокументыФизическихЛицПериодКонтекстноеМеню" id="237"/>
+													<ExtendedTooltip name="ДокументыФизическихЛицПериодExtendedTooltip" id="461"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаИсторияДокументовВсеДокументы" id="364">
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаИсторияДокументовВсеДокументыExtendedTooltip" id="462"/>
+											<ChildItems>
+												<Button name="УдостоверениеИстория" id="242">
+													<Type>Hyperlink</Type>
+													<Height>1</Height>
+													<CommandName>Form.Command.ДокументыФизическихЛицИстория</CommandName>
+													<ExtendedTooltip name="УдостоверениеИсторияExtendedTooltip" id="463"/>
+												</Button>
+												<Button name="ВсеДокументыЭтогоЧеловека" id="363">
+													<Type>Hyperlink</Type>
+													<Height>1</Height>
+													<CommandName>Form.Command.ВсеДокументыЭтогоЧеловека</CommandName>
+													<ExtendedTooltip name="ВсеДокументыЭтогоЧеловекаExtendedTooltip" id="464"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаВоинскийУчет" id="553">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа воинский учет</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh harbiy hisob</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа воинский учет</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh harbiy hisob</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаВоинскийУчетРасширеннаяПодсказка" id="554"/>
+									<ChildItems>
+										<InputField name="ВоинскийУчет" id="548">
+											<DataPath>ВоинскийУчет</DataPath>
+											<ChoiceButton>true</ChoiceButton>
+											<ContextMenu name="ВоинскийУчетКонтекстноеМеню" id="549"/>
+											<ExtendedTooltip name="ВоинскийУчетРасширеннаяПодсказка" id="550"/>
+											<Events>
+												<Event name="StartChoice">ВоинскийУчетНачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<Button name="ВоинскийУчетИстория" id="555">
+											<Type>Hyperlink</Type>
+											<CommandName>Form.Command.ВоинскийУчетИстория</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>История</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tarix</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Тарих</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="ВоинскийУчетИсторияРасширеннаяПодсказка" id="556"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПодписи" id="644">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подписи</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Imzolar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Имзолар</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа подписи</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh imzo</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Имзо гуруҳи</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<Representation>None</Representation>
+							<ShowLeftMargin>false</ShowLeftMargin>
+							<ExtendedTooltip name="ГруппаПодписиРасширеннаяПодсказка" id="645"/>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаКонтактнаяИнформация" id="155">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Адреса, телефоны</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Manzillar, telefonlar</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>style:ПоясняющийТекст</TitleTextColor>
+					<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<ExtendedTooltip name="ГруппаКонтактнаяИнформацияExtendedTooltip" id="467"/>
+				</Page>
+				<Page name="ГруппаДополнительныеРеквизиты" id="154">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные данные</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qo'shimcha ma'lumotlar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Қўшимча маълумотлар</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>style:ПоясняющийТекст</TitleTextColor>
+					<TitleFont ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<ExtendedTooltip name="ГруппаДополнительныеРеквизитыExtendedTooltip" id="476"/>
+				</Page>
+				<Page name="ГруппаТрудоваяДеятельность" id="513">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Трудовая деятельность</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Mehnat faoliyati</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа трудовая деятельность</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh mehnat faoliyati</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаТрудоваяДеятельностьРасширеннаяПодсказка" id="514"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСтажа" id="546">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Стажи общего характера</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Umumiy xarakterdagi stajlar</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа стажа</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Staj guruhi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаСтажаРасширеннаяПодсказка" id="547"/>
+							<ChildItems>
+								<Table name="Стажи" id="515">
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>ФизическоеЛицо.Стажи</DataPath>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="СтажиКонтекстноеМеню" id="516"/>
+									<AutoCommandBar name="СтажиКоманднаяПанель" id="517"/>
+									<ExtendedTooltip name="СтажиРасширеннаяПодсказка" id="518"/>
+									<SearchStringAddition name="СтажиСтрокаПоиска" id="519">
+										<AdditionSource>
+											<Item>Стажи</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СтажиСтрокаПоискаКонтекстноеМеню" id="520"/>
+										<ExtendedTooltip name="СтажиСтрокаПоискаРасширеннаяПодсказка" id="521"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="СтажиСостояниеПросмотра" id="522">
+										<AdditionSource>
+											<Item>Стажи</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СтажиСостояниеПросмотраКонтекстноеМеню" id="523"/>
+										<ExtendedTooltip name="СтажиСостояниеПросмотраРасширеннаяПодсказка" id="524"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="СтажиУправлениеПоиском" id="525">
+										<AdditionSource>
+											<Item>Стажи</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="СтажиУправлениеПоискомКонтекстноеМеню" id="526"/>
+										<ExtendedTooltip name="СтажиУправлениеПоискомРасширеннаяПодсказка" id="527"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<LabelField name="СтажиНомерСтроки" id="528">
+											<DataPath>ФизическоеЛицо.Стажи.LineNumber</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтажиНомерСтрокиКонтекстноеМеню" id="529"/>
+											<ExtendedTooltip name="СтажиНомерСтрокиРасширеннаяПодсказка" id="530"/>
+										</LabelField>
+										<InputField name="СтажиВидСтажа" id="531">
+											<DataPath>ФизическоеЛицо.Стажи.ВидСтажа</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтажиВидСтажаКонтекстноеМеню" id="532"/>
+											<ExtendedTooltip name="СтажиВидСтажаРасширеннаяПодсказка" id="533"/>
+										</InputField>
+										<InputField name="СтажиДатаОтсчета" id="534">
+											<DataPath>ФизическоеЛицо.Стажи.ДатаОтсчета</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтажиДатаОтсчетаКонтекстноеМеню" id="535"/>
+											<ExtendedTooltip name="СтажиДатаОтсчетаРасширеннаяПодсказка" id="536"/>
+										</InputField>
+										<InputField name="СтажиРазмерЛет" id="537">
+											<DataPath>ФизическоеЛицо.Стажи.РазмерЛет</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтажиРазмерЛетКонтекстноеМеню" id="538"/>
+											<ExtendedTooltip name="СтажиРазмерЛетРасширеннаяПодсказка" id="539"/>
+										</InputField>
+										<InputField name="СтажиРазмерМесяцев" id="540">
+											<DataPath>ФизическоеЛицо.Стажи.РазмерМесяцев</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтажиРазмерМесяцевКонтекстноеМеню" id="541"/>
+											<ExtendedTooltip name="СтажиРазмерМесяцевРасширеннаяПодсказка" id="542"/>
+										</InputField>
+										<InputField name="СтажиРазмерДней" id="543">
+											<DataPath>ФизическоеЛицо.Стажи.РазмерДней</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтажиРазмерДнейКонтекстноеМеню" id="544"/>
+											<ExtendedTooltip name="СтажиРазмерДнейРасширеннаяПодсказка" id="545"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСоставСемьи" id="557">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состав семьи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oila tarkibi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа состав семьи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh oila tarkibi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСоставСемьиРасширеннаяПодсказка" id="558"/>
+					<ChildItems>
+						<Table name="СоставСемьи" id="559">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ФизическоеЛицо.СоставСемьи</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СоставСемьиКонтекстноеМеню" id="560"/>
+							<AutoCommandBar name="СоставСемьиКоманднаяПанель" id="561"/>
+							<ExtendedTooltip name="СоставСемьиРасширеннаяПодсказка" id="562"/>
+							<SearchStringAddition name="СоставСемьиСтрокаПоиска" id="563">
+								<AdditionSource>
+									<Item>СоставСемьи</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СоставСемьиСтрокаПоискаКонтекстноеМеню" id="564"/>
+								<ExtendedTooltip name="СоставСемьиСтрокаПоискаРасширеннаяПодсказка" id="565"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СоставСемьиСостояниеПросмотра" id="566">
+								<AdditionSource>
+									<Item>СоставСемьи</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СоставСемьиСостояниеПросмотраКонтекстноеМеню" id="567"/>
+								<ExtendedTooltip name="СоставСемьиСостояниеПросмотраРасширеннаяПодсказка" id="568"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СоставСемьиУправлениеПоиском" id="569">
+								<AdditionSource>
+									<Item>СоставСемьи</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СоставСемьиУправлениеПоискомКонтекстноеМеню" id="570"/>
+								<ExtendedTooltip name="СоставСемьиУправлениеПоискомРасширеннаяПодсказка" id="571"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СоставСемьиНомерСтроки" id="572">
+									<DataPath>ФизическоеЛицо.СоставСемьи.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоставСемьиНомерСтрокиКонтекстноеМеню" id="573"/>
+									<ExtendedTooltip name="СоставСемьиНомерСтрокиРасширеннаяПодсказка" id="574"/>
+								</LabelField>
+								<InputField name="СоставСемьиСтепеньРодства" id="575">
+									<DataPath>ФизическоеЛицо.СоставСемьи.СтепеньРодства</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоставСемьиСтепеньРодстваКонтекстноеМеню" id="576"/>
+									<ExtendedTooltip name="СоставСемьиСтепеньРодстваРасширеннаяПодсказка" id="577"/>
+								</InputField>
+								<InputField name="СоставСемьиИмя" id="578">
+									<DataPath>ФизическоеЛицо.СоставСемьи.Имя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоставСемьиИмяКонтекстноеМеню" id="579"/>
+									<ExtendedTooltip name="СоставСемьиИмяРасширеннаяПодсказка" id="580"/>
+								</InputField>
+								<InputField name="СоставСемьиДатаРождения" id="581">
+									<DataPath>ФизическоеЛицо.СоставСемьи.ДатаРождения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоставСемьиДатаРожденияКонтекстноеМеню" id="582"/>
+									<ExtendedTooltip name="СоставСемьиДатаРожденияРасширеннаяПодсказка" id="583"/>
+								</InputField>
+								<CheckBoxField name="СоставСемьиОбучается" id="584">
+									<DataPath>ФизическоеЛицо.СоставСемьи.Обучается</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СоставСемьиОбучаетсяКонтекстноеМеню" id="585"/>
+									<ExtendedTooltip name="СоставСемьиОбучаетсяРасширеннаяПодсказка" id="586"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+						<InputField name="СемейноеПоложение" id="660">
+							<DataPath>СемейноеПоложение</DataPath>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="СемейноеПоложениеКонтекстноеМеню" id="661"/>
+							<ExtendedTooltip name="СемейноеПоложениеРасширеннаяПодсказка" id="662"/>
+							<Events>
+								<Event name="StartChoice">СемейноеПоложениеНачалоВыбора</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаОбразование" id="587">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Образование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ta'lim</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа образование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh ta'lim</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаОбразованиеРасширеннаяПодсказка" id="588"/>
+					<ChildItems>
+						<Table name="Образование" id="589">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ФизическоеЛицо.Образование</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОбразованиеКонтекстноеМеню" id="590"/>
+							<AutoCommandBar name="ОбразованиеКоманднаяПанель" id="591"/>
+							<ExtendedTooltip name="ОбразованиеРасширеннаяПодсказка" id="592"/>
+							<SearchStringAddition name="ОбразованиеСтрокаПоиска" id="593">
+								<AdditionSource>
+									<Item>Образование</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбразованиеСтрокаПоискаКонтекстноеМеню" id="594"/>
+								<ExtendedTooltip name="ОбразованиеСтрокаПоискаРасширеннаяПодсказка" id="595"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОбразованиеСостояниеПросмотра" id="596">
+								<AdditionSource>
+									<Item>Образование</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбразованиеСостояниеПросмотраКонтекстноеМеню" id="597"/>
+								<ExtendedTooltip name="ОбразованиеСостояниеПросмотраРасширеннаяПодсказка" id="598"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОбразованиеУправлениеПоиском" id="599">
+								<AdditionSource>
+									<Item>Образование</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбразованиеУправлениеПоискомКонтекстноеМеню" id="600"/>
+								<ExtendedTooltip name="ОбразованиеУправлениеПоискомРасширеннаяПодсказка" id="601"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОбразованиеНомерСтроки" id="602">
+									<DataPath>ФизическоеЛицо.Образование.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеНомерСтрокиКонтекстноеМеню" id="603"/>
+									<ExtendedTooltip name="ОбразованиеНомерСтрокиРасширеннаяПодсказка" id="604"/>
+								</LabelField>
+								<InputField name="ОбразованиеВидОбразования" id="605">
+									<DataPath>ФизическоеЛицо.Образование.ВидОбразования</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеВидОбразованияКонтекстноеМеню" id="606"/>
+									<ExtendedTooltip name="ОбразованиеВидОбразованияРасширеннаяПодсказка" id="607"/>
+								</InputField>
+								<InputField name="ОбразованиеУчебноеЗаведение" id="608">
+									<DataPath>ФизическоеЛицо.Образование.УчебноеЗаведение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеУчебноеЗаведениеКонтекстноеМеню" id="609"/>
+									<ExtendedTooltip name="ОбразованиеУчебноеЗаведениеРасширеннаяПодсказка" id="610"/>
+								</InputField>
+								<InputField name="ОбразованиеСпециальность" id="611">
+									<DataPath>ФизическоеЛицо.Образование.Специальность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеСпециальностьКонтекстноеМеню" id="612"/>
+									<ExtendedTooltip name="ОбразованиеСпециальностьРасширеннаяПодсказка" id="613"/>
+								</InputField>
+								<InputField name="ОбразованиеДиплом" id="614">
+									<DataPath>ФизическоеЛицо.Образование.Диплом</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеДипломКонтекстноеМеню" id="615"/>
+									<ExtendedTooltip name="ОбразованиеДипломРасширеннаяПодсказка" id="616"/>
+								</InputField>
+								<InputField name="ОбразованиеГодОкончания" id="617">
+									<DataPath>ФизическоеЛицо.Образование.ГодОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеГодОкончанияКонтекстноеМеню" id="618"/>
+									<ExtendedTooltip name="ОбразованиеГодОкончанияРасширеннаяПодсказка" id="619"/>
+								</InputField>
+								<InputField name="ОбразованиеКвалификация" id="620">
+									<DataPath>ФизическоеЛицо.Образование.Квалификация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбразованиеКвалификацияКонтекстноеМеню" id="621"/>
+									<ExtendedTooltip name="ОбразованиеКвалификацияРасширеннаяПодсказка" id="622"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Комментарий" id="650">
+			<DataPath>ФизическоеЛицо.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="651"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="652"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ФизическоеЛицо" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Физическое лицо</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Жисмоний шахс</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogObject.ФизическиеЛица</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛиц" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гражданство физических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning fuqaroligi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ГражданствоФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхБухгалтерии">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхБухгалтерииБезДоступаПросмотровРазделов">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+				<Item>FunctionalOption.ИспользоватьКадровыйУчет</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛицНоваяЗапись" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гражданство физических лиц новая запись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar fuqaroligi yangi yozuv</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛицПрежняя" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гражданство физических лиц прежняя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar fuqaroligi avvalgi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ФизическоеЛицоМестоРождения" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Место рождения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tug'ilgan joyi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>240</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ФИОФизическихЛиц" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФИОФизических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning FISH</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ФИОФизическихЛиц</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ФИОФизическихЛицНоваяЗапись" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФИОФизических лиц новая запись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar FISH yangi yozuv</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФИОФизическихЛицПрежняя" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФИОФизических лиц прежняя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar FISH avvalgi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ДокументыФизическихЛиц" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы физических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar hujjatlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ДокументыФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ДокументыФизическихЛицНоваяЗапись" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы физических лиц новая запись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs hujjatlari yangi yozuv</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДокументыФизическихЛицПрежняя" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы физических лиц прежняя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar hujjatlari avvalgi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ФизическоеЛицоСсылка" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Физическое лицо ссылка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs havola</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЦветСтиляЦветТекстаПоля" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цвет стиля цвет текста поля</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Stil rangi maydon matni rangi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЦветСтиляПоясняющийОшибкуТекст" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цвет стиля поясняющий ошибку текст</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xatoni tushuntiruvchi matn uslubi rangi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛицЛицоБезГражданства" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Лицо без гражданства</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fuqaroligi bo'lmagan shaxs</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Лицо без гражданства</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхСотрудников">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+				<Item>FunctionalOption.ИспользоватьКадровыйУчет</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ЦветСтиляПоясняющийТекст" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цвет стиля поясняющий текст</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Uslub rangi izohlovchi matn</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыполненаКомандаСменыФИО" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнена команда смены ФИО</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>FISH o'zgartirish buyrug'i bajarildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛицНаборЗаписей" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гражданство физических лиц набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning fuqaroligi yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.ГражданствоФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛицНаборЗаписейПрочитан" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гражданство физических лиц набор записей прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar fuqaroligi yozuvlar to'plami o'qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФИОФизическихЛицНаборЗаписей" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФИОФизических лиц набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar FISH yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.ФИОФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ФИОФизическихЛицНаборЗаписейПрочитан" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ФИОФизических лиц набор записей прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning FISH yozuvlar to'plami o'qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДокументыФизическихЛицНаборЗаписей" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы физических лиц набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar hujjatlari yozuvlar toʻplami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.ДокументыФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ДокументыФизическихЛицНаборЗаписейПрочитан" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документы физических лиц набор записей прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar hujjatlari yozuvlar to'plami o'qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДоступенПросмотрДанныхФизическихЛиц" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступен просмотр данных физических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar ma'lumotlarini ko‘rish mumkin</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДополнятьПредставление" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнять представление</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko‘rinishni toʻldirish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ИзмененПол" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменен пол</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jinsi o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзмененаДатаРождения" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменена дата рождения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tugʻilgan sana o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзмененоМестоРождения" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменено место рождения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tug'ilgan joyi o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзмененаГруппаДоступа" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменена группа доступа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kirish guruhi o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзмененоУточнениеНаименования" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменено уточнение наименования</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Nomi aniqligini o'zgartirish kerak</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзмененыЛичныеДанные" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменены личные данные</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shaxsiy ma'lumotlar o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННУказанПравильно" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННУказан правильно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>STIRToʻgʻri ko'rsatilgan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СНИЛСУказанПравильно" id="58">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СНИЛСУказан правильно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>ShHVSR Toʻgʻri ko'rsatilgan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИННИзменен" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ИННИзменен</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>STIR O'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СНИЛСИзменен" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СНИЛСИзменен</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>ShHVSR O'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзмененаДатаРегистрации" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменена дата регистрации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ro'yxatga olish sanasi o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СозданиеНового" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создание нового</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangi yaratish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ГражданствоФизическихЛицПериод" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Гражданство физических лиц период</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar fuqaroligi davr</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+			<Edit>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+				<Item>FunctionalOption.ИспользоватьКадровыйУчет</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="НаборЗаписейВременноПребывающиеПринятыеПоДолгосрочнымДоговорам" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор записей временно пребывающие принятые по долгосрочным договорам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Uzoq muddatli shartnomalar bo'yicha qabul qilingan vaqtincha boʻlganlar yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.ВременноПребывающиеПринятыеПоДолгосрочнымДоговорам</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Columns>
+				<AdditionalColumns table="НаборЗаписейВременноПребывающиеПринятыеПоДолгосрочнымДоговорам">
+					<Column name="ПериодСтрокой" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Период строкой</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Qator davri</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>15</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ДействуетДоСтрокой" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Действует до строкой</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Qator uchun amal qiladi</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>15</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="НаборЗаписейВременноПребывающиеПринятыеПоДолгосрочнымДоговорамПрочитан" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор записей временно пребывающие принятые по долгосрочным договорам прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Uzoq muddatli shartnomalar bo'yicha qabul qilingan vaqtincha bo‘lganlar yozuvlari to‘plami o‘qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СведенияОбИнвалидностиФизическихЛиц" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения об инвалидности физических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning nogironlik toʻgʻrisidagi maʼlumotlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.СведенияОбИнвалидностиФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхСотрудников">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СведенияОбИнвалидностиФизическихЛицНаборЗаписей" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения об инвалидности физических лиц набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning nogironligi to'g'risida ma'lumotlar yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.СведенияОбИнвалидностиФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="СведенияОбИнвалидностиФизическихЛицНаборЗаписейПрочитан" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения об инвалидности физических лиц набор записей прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning nogironligi toʻgʻrisidagi maʼlumotlar yozuvlar to'plami o'qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СведенияОбИнвалидностиФизическихЛицНоваяЗапись" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения об инвалидности физических лиц новая запись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning nogironligi toʻgʻrisida maʼlumot yangi yozuv</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СведенияОбИнвалидностиФизическихЛицПрежняя" id="56">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сведения об инвалидности физических лиц прежняя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning nogironligi toʻgʻrisida maʼlumotlar avvalgi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СтатусыЗастрахованныхФизическихЛиц" id="57">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы застрахованных физических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sug'urta qilingan jismoniy shaxslar statuslari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.СтатусыЗастрахованныхФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СтатусыЗастрахованныхФизическихЛицНаборЗаписей" id="59">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы застрахованных физических лиц набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sugʻurta qilingan jismoniy shaxslar statuslari yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.СтатусыЗастрахованныхФизическихЛиц</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="СтатусыЗастрахованныхФизическихЛицНаборЗаписейПрочитан" id="60">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы застрахованных физических лиц набор записей прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sug'urtalangan jismoniy shaxslar statuslari yozuvlar to'plami o'qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусыЗастрахованныхФизическихЛицНоваяЗапись" id="61">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы застрахованных физических лиц новая запись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sug‘urta qilingan jismoniy shaxslar statuslari yangi yozuv</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СтатусыЗастрахованныхФизическихЛицПрежняя" id="62">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы застрахованных физических лиц прежняя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sug'urta qilingan jismoniy shaxslar statusi avvalgi</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ПрочитанныеДанныеФорм" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитанные данные форм</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Oʻqilgan forma maʼlumotlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ДоступноДобавлениеИзменениеДанныхФизическихЛиц" id="64">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступно добавление изменение данных физических лиц</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslar ma'lumotlarini qo‘shish o'zgartirish mavjud</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверяютсяОднофамильцы" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверяются однофамильцы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Familiyadoshlar teksharilmoqda</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НаборЗаписейСтатусФизическихЛицКакНалогоплательщиковНДФЛПрочитан" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор записей статус физических лиц как налогоплательщиков НДФЛПрочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning JSHDS soliq toʻlovchi sifatida status yozuvlari to'plami O‘qilgan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НаборЗаписейСтатусФизическихЛицКакНалогоплательщиковНДФЛ" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор записей статус физических лиц как налогоплательщиков НДФЛ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxslarning JSHDS soliq toʻlovchi sifatida status yozuvlari to‘plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.СтатусФизическихЛицКакНалогоплательщиковНДФЛ</v8:Type>
+			</Type>
+			<View>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеНалоговИВзносов">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеНалоговИВзносов">true</xr:Value>
+			</View>
+			<Edit>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеНалоговИВзносов">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+			</Edit>
+		</Attribute>
+		<Attribute name="НаборЗаписейРеквизитыУведомленияИФНСНаЗачетАвансовыхПлатежей" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор записей реквизиты уведомления ИФНСНа зачет авансовых платежей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozuvlar to'plami soliq xabarnomasi rekvizitlari avans to'lovlarini hisobga olish uchun</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.РеквизитыУведомленияИФНСНаЗачетАвансовыхПлатежей</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="НаборЗаписейРеквизитыУведомленияИФНСНаЗачетАвансовыхПлатежейПрочитан" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор записей реквизиты уведомления ИФНСНа зачет авансовых платежей прочитан</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozuvlar to'plami soliqlar bo'yicha damashna avans toʻlovlarini hisobga olish uchun xabar rekvizitlari o'qildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрыПодключаемыхКоманд" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры подключаемых команд</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ulanadigan buyruqlar parametrlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Уланадиган буйруқ параметрлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ФизическоеЛицоЗаблокированоВДругойФорме" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Физическое лицо заблокировано в другой форме</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs boshqa formadа bloklangan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФизическоеЛицоЗаблокировано" id="69">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Физическое лицо заблокировано</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs bloklangan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФизическоеЛицоВерсияДанных" id="70">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Физическое лицо версия данных</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs ma'lumotlar versiyasi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПИНФЛУказанПравильно" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>СНИЛСУказан правильно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>ShHVSR Toʻgʻri ko'rsatilgan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПИНФЛИзменен" id="72">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ПИНФЛИзменен</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JSHSHIR o'zgartirildi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВоинскийУчет" id="73">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Воинский учет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harbiy hisob</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВоинскийУчетНаборЗаписей" id="74">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Воинский учет набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harbiy hisob yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.ВоинскийУчет</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КартинкаФизЛицо" id="75">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Картинка физ лицо</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm jismoniy shaxs</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КартинкаПодпись" id="18">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НомерСчета" id="76">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер счета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob raqami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>34</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Банк" id="77">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Банк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bank</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Банки</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаписатьБанковскийСчет" id="78">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать банковский счет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bank hisob raqamini yozish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СемейноеПоложение" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Семейное положение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Oilaviy holati</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СемейноеПоложениеНаборЗаписей" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Семейное положение набор записей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Oilaviy ahvoli yozuvlar to'plami</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordSet.СемейноеПоложениеФизическихЛиц</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ФИОФизическихЛицИстория" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История изменения имени физического лица</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs ismining o'zgarishi tarixi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История изменения имени физического лица</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jismoniy shaxs ismining o'zgarishi tarixi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</Use>
+			<Action>ФИОФизическихЛицИстория</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДокументыФизическихЛицИстория" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предыдущие удостоверения личности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Oldingi shaxsni tasdiqlovchi guvohnomalar</v8:content>
+				</v8:item>
+			</Title>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</Use>
+			<Action>ДокументыФизическихЛицИстория</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ГражданствоФизическихЛицИстория" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>История изменения гражданства</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fuqarolik o'zgarishi tarixi</v8:content>
+				</v8:item>
+			</Title>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</Use>
+			<Action>ГражданствоФизическихЛицИстория</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВсеДокументыЭтогоЧеловека" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все документы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Barcha hujjatlar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Все документы этого человека</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ushbu insonning barcha hujjatlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВсеДокументыЭтогоЧеловека</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Страхование" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Инвалидность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Nogironlik</v8:content>
+				</v8:item>
+			</Title>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеНалоговИВзносов">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ЧтениеНалоговИВзносов">true</xr:Value>
+			</Use>
+			<Action>Страхование</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьНачислениеПоТрудовымДоговорамВФормеСотрудника</Item>
+				<Item>FunctionalOption.ИспользоватьКадровыйУчет</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаЗаписать" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish</v8:content>
+				</v8:item>
+			</Title>
+			<Shortcut>Ctrl+S</Shortcut>
+			<Picture>
+				<xr:Ref>StdPicture.Write</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаЗаписать</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаЗаписатьИЗакрыть" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>StdPicture.WriteAndClose</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаЗаписатьИЗакрыть</Action>
+			<Representation>Text</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Работа" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ish</v8:content>
+				</v8:item>
+			</Title>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхСотрудников">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхСотрудников">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+			</Use>
+			<Action>Работа</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьКадровыйУчет</Item>
+				<Item>FunctionalOption.ИспользоватьНачислениеЗарплаты</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НалогНаДоходы" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Налог на доходы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Daromad soligʻi</v8:content>
+				</v8:item>
+			</Title>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.ДобавлениеИзменениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ДобавлениеИзменениеНалоговИВзносов">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеДанныхФизическихЛицЗарплатаКадры">true</xr:Value>
+				<xr:Value name="Role.ЧтениеНалоговИВзносов">true</xr:Value>
+			</Use>
+			<Action>НалогНаДоходы</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Склонения" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склонения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kelishiklar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склонения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kelishiklar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Склонения</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВоинскийУчетИстория" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Воинский учет история</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harbiy hisob tarixi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Воинский учет история</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harbiy hisob tarixi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВоинскийУчетИстория</Action>
+		</Command>
+		<Command name="ДобавитьКартинку" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить картинку</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm qo‘shish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить картинку</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm qo‘shish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьКартинку</Action>
+		</Command>
+		<Command name="ДобавитьПодпись" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить подпись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Imzo qo‘shish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить картинку</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rasm qo‘shish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьПодпись</Action>
+		</Command>
+		<Command name="ОчиститьПодпись" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить подпись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Imzoni tozalash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить подпись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Imzoni tozalash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьПодпись</Action>
+		</Command>
+		<Command name="ОчиститьФото" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить фото</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fotoni tozalash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить фото</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fotoni tozalash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьФото</Action>
+		</Command>
+		<Command name="ЗаполнитьРеквизитыПоПИНФЛ" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по ПИНФЛ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JSHSHIR bo'yicha to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить реквизиты по ПИНФЛ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JSHSHIR bo'yicha rekvizitlarni to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьРеквизитыПоПИНФЛ</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="АктивнаяСтраница">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>30</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+	</Parameters>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.ДокументыФизическихЛиц.Command.ДокументыФизическогоЛица</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0:85bb78fc-9314-442d-8196-1f7ec5eaf389</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormNavigationPanelImportant</CommandGroup>
+				<Index>1</Index>
+			</Item>
+			<Item>
+				<Command>0:fb64cdfc-caff-4685-9289-760e9d327434</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormNavigationPanelImportant</CommandGroup>
+			</Item>
+			<Item>
+				<Command>InformationRegister.ЛицевыеСчетаСотрудниковПоЗарплатнымПроектам.StandardCommand.OpenByValue.ФизическоеЛицо</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>InformationRegister.ОтложенноеОткрытиеЛицевыхСчетовСотрудников.StandardCommand.OpenByValue.ФизическоеЛицо</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>CommonCommand.ПрисоединенныеФайлы</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>CommonCommand.ИсторияИзменений</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+		<CommandBar>
+			<Item>
+				<Command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0:17a50950-6091-4306-9f15-2a621a29c1a0</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>CommonCommand.ДополнительныеСведенияКоманднаяПанель</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

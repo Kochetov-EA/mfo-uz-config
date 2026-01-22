@@ -1,0 +1,549 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОтчетОрганизационныеСтруктурыРегламентаОрганизационнаяСтруктураДиаграмма" id="47">
+				<Type>CommandBarButton</Type>
+				<CommandName>0:91bb9807-28be-4b1a-a116-157cbe05cec9</CommandName>
+				<DataPath>Items.Список.CurrentData.ВерсияОрганизационнойСтруктуры</DataPath>
+				<ExtendedTooltip name="ФормаОтчетОрганизационныеСтруктурыРегламентаОрганизационнаяСтруктураДиаграммаРасширеннаяПодсказка" id="48"/>
+			</Button>
+			<Button name="ФормаУправлениеПроцессом" id="20">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.УправлениеПроцессом</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Управление процессом</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Jarayonni boshqarish</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаУправлениеПроцессомExtendedTooltip" id="28"/>
+			</Button>
+			<Button name="ФормаУправлениеПериодами" id="49">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.УправлениеПериодами</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Управление границей закрытия периода</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Davr yopilish chegarasini boshqarish</v8:content>
+					</v8:item>
+				</Title>
+				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаУправлениеПериодамиРасширеннаяПодсказка" id="50"/>
+			</Button>
+			<Button name="ФормаОткрытьСледующийПериод" id="9">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьСледующийПериод</CommandName>
+				<ExtendedTooltip name="ФормаОткрытьСледующийПериодExtendedTooltip" id="29"/>
+			</Button>
+			<Button name="ФормаСценарииИПериоды" id="69">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.МатрицаОтчетныхПериодов</CommandName>
+				<ExtendedTooltip name="ФормаСценарииИПериодыРасширеннаяПодсказка" id="70"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Список" id="1">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.ЗапускатьПроцесс</RowPictureDataPath>
+			<RowsPicture>
+				<xr:Ref>CommonPicture.ПроцессЗапущен</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</RowsPicture>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокExtendedTooltip" id="30"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="38">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="40"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="41">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="42"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="43"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="44">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="45"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<PictureField name="ПериодЗакрыт" id="18">
+					<DataPath>Список.ПериодЗакрыт</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</Title>
+					<Width>3</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>3</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.ПериодОткрытЗакрыт</xr:Ref>
+						<xr:LoadTransparent>false</xr:LoadTransparent>
+					</ValuesPicture>
+					<FileDragMode>AsFile</FileDragMode>
+					<ContextMenu name="ПериодЗакрытКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="ПериодЗакрытExtendedTooltip" id="31"/>
+				</PictureField>
+				<LabelField name="Сценарий" id="12">
+					<DataPath>Список.Сценарий</DataPath>
+					<ContextMenu name="СценарийКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="СценарийExtendedTooltip" id="35"/>
+				</LabelField>
+				<LabelField name="ПредставлениеПериода" id="71">
+					<DataPath>Список.Ссылка</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Представление</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ko'rinish</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПредставлениеПериодаКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ПредставлениеПериодаРасширеннаяПодсказка" id="73"/>
+				</LabelField>
+				<LabelField name="Дата" id="4">
+					<DataPath>~Список.Date</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаExtendedTooltip" id="32"/>
+				</LabelField>
+				<LabelField name="Номер" id="6">
+					<DataPath>~Список.Number</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="НомерExtendedTooltip" id="33"/>
+				</LabelField>
+				<LabelField name="ПериодичностьСценария" id="66">
+					<DataPath>Список.Периодичность</DataPath>
+					<ContextMenu name="ПериодичностьСценарияКонтекстноеМеню" id="67"/>
+					<ExtendedTooltip name="ПериодичностьСценарияРасширеннаяПодсказка" id="68"/>
+				</LabelField>
+				<LabelField name="ПериодСценария" id="10">
+					<DataPath>Список.ПериодСценария</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период начала</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Boshlanish davri</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПериодСценарияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПериодСценарияExtendedTooltip" id="34"/>
+				</LabelField>
+				<LabelField name="ПериодСценарияОкончание" id="51">
+					<DataPath>Список.ПериодСценарияОкончание</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период окончания</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tugash davri</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПериодСценарияОкончаниеКонтекстноеМеню" id="52"/>
+					<ExtendedTooltip name="ПериодСценарияОкончаниеРасширеннаяПодсказка" id="53"/>
+				</LabelField>
+				<LabelField name="ВерсияОрганизационнойСтруктуры" id="63">
+					<DataPath>Список.ВерсияОрганизационнойСтруктуры</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Регламент</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Reglament</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВерсияОрганизационнойСтруктурыКонтекстноеМеню" id="64"/>
+					<ExtendedTooltip name="ВерсияОрганизационнойСтруктурыРасширеннаяПодсказка" id="65"/>
+				</LabelField>
+				<CheckBoxField name="ПервоеПрименение" id="22">
+					<DataPath>Список.ПервоеПрименение</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПервоеПрименениеКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ПервоеПрименениеExtendedTooltip" id="37"/>
+				</CheckBoxField>
+				<CheckBoxField name="РасширеннаяНастройка" id="57">
+					<DataPath>Список.РасширеннаяНастройка</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="РасширеннаяНастройкаКонтекстноеМеню" id="58"/>
+					<ExtendedTooltip name="РасширеннаяНастройкаРасширеннаяПодсказка" id="59"/>
+				</CheckBoxField>
+				<LabelField name="Ссылка" id="60">
+					<DataPath>~Список.Ref</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="62"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>~Список.Ref</Field>
+				<Field>Список.ВерсияОрганизационнойСтруктуры</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ДокументУправлениеПериодомСценария.Ссылка КАК Ссылка,
+	ДокументУправлениеПериодомСценария.ПометкаУдаления КАК ПометкаУдаления,
+	ДокументУправлениеПериодомСценария.Номер КАК Номер,
+	ДокументУправлениеПериодомСценария.Дата КАК Дата,
+	ДокументУправлениеПериодомСценария.Проведен КАК Проведен,
+	ДокументУправлениеПериодомСценария.Сценарий КАК Сценарий,
+	ДокументУправлениеПериодомСценария.ПериодСценария КАК ПериодСценария,
+	ДокументУправлениеПериодомСценария.ПериодСценарияОкончание КАК ПериодСценарияОкончание,
+	ВЫБОР
+		КОГДА ДокументУправлениеПериодомСценария.ЗапускатьПроцесс = ИСТИНА
+			ТОГДА 1
+		ИНАЧЕ 0
+	КОНЕЦ + ВЫБОР
+		КОГДА ДокументУправлениеПериодомСценария.ПометкаУдаления
+			ТОГДА 2
+		ИНАЧЕ 0
+	КОНЕЦ КАК ЗапускатьПроцесс,
+	ВерсииОрганизационнойСтруктуры.ШаблонПроцесса КАК ШаблонПроцесса,
+	ДокументУправлениеПериодомСценария.ДатаНачалаПроцесса КАК ДатаНачалаПроцесса,
+	ДокументУправлениеПериодомСценария.ПериодЗакрыт КАК ПериодЗакрыт,
+	ДокументУправлениеПериодомСценария.Пользователь КАК Пользователь,
+	ДокументУправлениеПериодомСценария.Комментарий КАК Комментарий,
+	ДокументУправлениеПериодомСценария.ВерсияОрганизационнойСтруктуры КАК ВерсияОрганизационнойСтруктуры,
+	ДокументУправлениеПериодомСценария.МоментВремени КАК МоментВремени,
+	ДокументУправлениеПериодомСценария.ПервоеПрименение КАК ПервоеПрименение,
+	ДокументУправлениеПериодомСценария.ЭкземплярПроцесса КАК ЭкземплярПроцесса,
+	ДокументУправлениеПериодомСценария.РасширеннаяНастройка КАК РасширеннаяНастройка,
+	ДокументУправлениеПериодомСценария.ТекущаяПериодичность КАК Периодичность,
+	ДокументУправлениеПериодомСценария.Ссылка КАК ПредставлениеПериода
+ИЗ
+	Документ.УправлениеПериодомСценария КАК ДокументУправлениеПериодомСценария
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ВерсииРегламентовПодготовкиОтчетности КАК ВерсииОрганизационнойСтруктуры
+		ПО (ВерсииОрганизационнойСтруктуры.Ссылка = ДокументУправлениеПериодомСценария.ВерсияОрганизационнойСтруктуры)</QueryText>
+				<MainTable>Document.УправлениеПериодомСценария</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>Список</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Список.ПериодЗакрыт</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#999999</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ОткрытьСледующийПериод" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть следующий период</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Keyingi davrni ochish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть следующий период</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Keyingi davrni ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Сформировать</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ОткрытьСледующийПериод</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УправлениеПроцессом" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление данными периода</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Davr ma'lumotlarini boshqarish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление процессом</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jarayonni boshqarish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Заполнение</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="12" y="12"/>
+			</Picture>
+			<Action>УправлениеПроцессом</Action>
+			<FunctionalOptions>
+				<Item>79046298-8620-438d-83c0-a8bb840c8126</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="УправлениеПериодами" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление периодами</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Davrlarni boshqarish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Управление периодами</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Davrlarni boshqarish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Периоды</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>УправлениеПериодами</Action>
+			<FunctionalOptions>
+				<Item>79046298-8620-438d-83c0-a8bb840c8126</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="МатрицаОтчетныхПериодов" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Матрица отчетных периодов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot davrlari matrisi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Матрица отчетных периодов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot davrlari matrisi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СценарииИПериоды</Action>
+			<FunctionalOptions>
+				<Item>79046298-8620-438d-83c0-a8bb840c8126</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<CommandBar>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormCommandBarImportant</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>InformationRegister.ОбъектыХранимыхФайлов.Command.СвязанныеФайлыИмпорта</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormCommandBarImportant</CommandGroup>
+				<Index>1</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormCommandBarImportant</CommandGroup>
+				<Index>2</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<Index>1</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<Index>2</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0:1d3cba0d-8887-4564-a9a2-6df75e80e775</Command>
+				<Type>Auto</Type>
+				<Index>3</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<Index>4</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+			<Item>
+				<Command>0</Command>
+				<Type>Auto</Type>
+				<Index>5</Index>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>

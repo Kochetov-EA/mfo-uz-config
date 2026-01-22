@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройка проверок перед записью контрагентов</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Kontragentlarni yozishdan oldin tekshiruvlarni sozlash</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CheckBoxField name="ПоискДублейПередЗаписьюКонтрагента" id="1">
+			<DataPath>ПоискДублейПередЗаписьюКонтрагента</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнять поиск дублей перед записью нового контрагента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangi kontragentni yozishdan oldin dublikatlarni qidirishni bajarish</v8:content>
+				</v8:item>
+			</Title>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоискДублейПередЗаписьюКонтрагентаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПоискДублейПередЗаписьюКонтрагентаРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">ПоискДублейПередЗаписьюКонтрагентаПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<CheckBoxField name="ЗапретитьСохранениеДублейКонтрагентов" id="4">
+			<DataPath>ЗапретитьСохранениеДублейКонтрагентов</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запретить сохранение дублей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Dublikatlarni saqlashni taqiqlash</v8:content>
+				</v8:item>
+			</Title>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ЗапретитьСохранениеДублейКонтрагентовКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ЗапретитьСохранениеДублейКонтрагентовРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="OnChange">ЗапретитьСохранениеДублейКонтрагентовПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<CheckBoxField name="ПроверятьИННнаКорректность" id="7">
+			<DataPath>ПроверятьИННнаКорректность</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для контрагентов со страной регистрации Узбекистан допускается длина ИНН 9 цифр без букв и других символов. 
+Не заполненное значение допускается.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроверятьИННнаКорректностьКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ПроверятьИННнаКорректностьРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ПроверятьИННнаКорректностьПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<CheckBoxField name="ПроверятьПИНФЛнаКорректность" id="10">
+			<DataPath>ПроверятьПИНФЛнаКорректность</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для контрагентов со страной регистрации Узбекистан допускается длина ПИНФЛ 14 цифр без букв и других символов. 
+Не заполненное значение допускается.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроверятьПИНФЛнаКорректностьКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ПроверятьПИНФЛнаКорректностьРасширеннаяПодсказка" id="12"/>
+			<Events>
+				<Event name="OnChange">ПроверятьПИНФЛнаКорректностьПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<CheckBoxField name="ПроверятьРегистрационныйКодПлательщикаНДСнаКорректность" id="13">
+			<DataPath>ПроверятьРегистрационныйКодПлательщикаНДСнаКорректность</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Для контрагентов со страной регистрации Узбекистан допускается использовать только цифры.
+Не заполненное  поле допускается.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>Button</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроверятьРегистрационныйКодПлательщикаНДСнаКорректностьКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПроверятьРегистрационныйКодПлательщикаНДСнаКорректностьРасширеннаяПодсказка" id="15"/>
+			<Events>
+				<Event name="OnChange">ПроверятьРегистрационныйКодПлательщикаНДСнаКорректностьПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанельАдминистрированияБП</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПоискДублейПередЗаписьюКонтрагента" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка проверок перед записью контрагентов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragentlarni yozishdan oldin tekshiruvlarni sozlash</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗапретитьСохранениеДублейКонтрагентов" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запретить сохранение дублей контрагентов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragent dublikatlarini saqlashni taqiqlash</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверятьИННнаКорректность" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять ИНН на корректность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>STIRni toʻgʻriligini tekshirish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверятьПИНФЛнаКорректность" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять ПИНФЛ на корректность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JSHSHIRni toʻgʻriligini tekshirish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверятьРегистрационныйКодПлательщикаНДСнаКорректность" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять регистрационный код плательщика НДС на корректность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>QQS to'lovchining ro'yxatga olish kodini to'g'riligini tekshirish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

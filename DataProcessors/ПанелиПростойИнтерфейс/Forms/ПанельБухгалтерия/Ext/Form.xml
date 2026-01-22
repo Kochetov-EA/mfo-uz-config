@@ -1,0 +1,916 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Бухгалтерия</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Buxgalteriya</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>Бухгалтерия</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<Group>Horizontal</Group>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаЛеваяКолонка" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Левая колонка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Chap ustun</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Чап устун</v8:content>
+				</v8:item>
+			</Title>
+			<Width>26</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаЛеваяКолонкаРасширеннаяПодсказка" id="50"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаБухгалтерскийУчет" id="22">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бухгалтерский учет</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Buxgalteriya hisobi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Бухгалтерия ҳисоби</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ГруппаБухгалтерскийУчетРасширеннаяПодсказка" id="23"/>
+					<ChildItems>
+						<LabelDecoration name="ЖурналОпераций" id="1">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/ЖурналДокументов.ЖурналОпераций&gt;Журнал операций&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Amaliyotlar jurnali</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЖурналОперацийКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="ЖурналОперацийРасширеннаяПодсказка" id="3"/>
+						</LabelDecoration>
+						<LabelDecoration name="ОперацииВведенныеВручную" id="4">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Документ.ОперацияБух&gt;Операции, введенные вручную&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Qo'lda kiritilgan amallar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Операциялар қўлда киритилади</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОперацииВведенныеВручнуюКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ОперацииВведенныеВручнуюРасширеннаяПодсказка" id="6"/>
+						</LabelDecoration>
+						<LabelDecoration name="ТиповыеОперации" id="7">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.ТиповыеОперации&gt;Типовые операции&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Tipovoy amallar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Оддий операциялар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ТиповыеОперацииКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ТиповыеОперацииРасширеннаяПодсказка" id="9"/>
+						</LabelDecoration>
+						<LabelDecoration name="ПланСчетов" id="13">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/ПланСчетов.Хозрасчетный&gt;План счетов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Schyotlar rejasi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисобварақлар режаси</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПланСчетовКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ПланСчетовРасширеннаяПодсказка" id="15"/>
+						</LabelDecoration>
+						<LabelDecoration name="ЖурналПроводок" id="10">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/РегистрБухгалтерии.Хозрасчетный&gt;Журнал проводок&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+O‘tkazmalar jurnali</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Журнални жойлаштириш</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЖурналПроводокКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ЖурналПроводокРасширеннаяПодсказка" id="12"/>
+						</LabelDecoration>
+						<LabelDecoration name="КорреспонденцииСчетов" id="16">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/РегистрСведений.КорреспонденцииСчетов&gt;Корреспонденции счетов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Schyotlar korrespondensiyasi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисобварақлар корреспонденсияси</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="КорреспонденцииСчетовКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="КорреспонденцииСчетовРасширеннаяПодсказка" id="18"/>
+						</LabelDecoration>
+						<LabelDecoration name="АктыИнвентаризацииРасчетов" id="19">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Документ.ИнвентаризацияРасчетовСКонтрагентами&gt;Акты инвентаризации расчетов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Hisob-kitoblar inventarizatsiyasi dalolatnomalari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоб-китобларни инвентаризация қилиш далолатномалари</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="АктыИнвентаризацииРасчетовКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="АктыИнвентаризацииРасчетовРасширеннаяПодсказка" id="21"/>
+						</LabelDecoration>
+						<LabelDecoration name="ЭкспрессПроверка" id="127">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/app/Отчет.ЭкспрессПроверкаВеденияУчета&gt;Экспресс-проверка&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Ekspress-tekshiruv</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Тезкор текшириш</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЭкспрессПроверкаКонтекстноеМеню" id="128"/>
+							<ExtendedTooltip name="ЭкспрессПроверкаРасширеннаяПодсказка" id="129"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаЗакрытиеПериода" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закрытие периода</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Davrni yopish</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Якунлаш даври</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ГруппаЗакрытиеПериодаРасширеннаяПодсказка" id="34"/>
+					<ChildItems>
+						<LabelDecoration name="ЗакрытиеМесяца" id="24">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/app/Обработка.ЗакрытиеМесяца&gt;Закрытие месяца&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Oyni yopish</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ойни ёпиш</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЗакрытиеМесяцаКонтекстноеМеню" id="25"/>
+							<ExtendedTooltip name="ЗакрытиеМесяцаРасширеннаяПодсказка" id="26"/>
+						</LabelDecoration>
+						<LabelDecoration name="РегламентныеОперации" id="27">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Документ.РегламентнаяОперация&gt;Регламентные операции&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Reglament amaliyotlari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Режалаштирилган операциялар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="РегламентныеОперацииКонтекстноеМеню" id="28"/>
+							<ExtendedTooltip name="РегламентныеОперацииРасширеннаяПодсказка" id="29"/>
+						</LabelDecoration>
+						<LabelDecoration name="СправкиРасчеты" id="30">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link СправкиРасчеты&gt;Справки-расчеты&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Hisob-kitob ma'lumotnomalari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Маълумотнома - ҳисоб-китоблар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СправкиРасчетыКонтекстноеМеню" id="31"/>
+							<ExtendedTooltip name="СправкиРасчетыРасширеннаяПодсказка" id="32"/>
+							<Events>
+								<Event name="URLProcessing">СправкиРасчетыОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаДоходыИРасходы" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Доходы и расходы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Daromadlar va xarajatlar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Даромадлар ва ҳаражатлар</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ГруппаДоходыИРасходыРасширеннаяПодсказка" id="36"/>
+					<ChildItems>
+						<LabelDecoration name="НоменклатурныеГруппы" id="130">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.НоменклатурныеГруппы&gt;Номенклатурные группы&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Nomenklatura guruhlari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Номенклатура гуруҳлари</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НоменклатурныеГруппыКонтекстноеМеню" id="131"/>
+							<ExtendedTooltip name="НоменклатурныеГруппыРасширеннаяПодсказка" id="132"/>
+						</LabelDecoration>
+						<LabelDecoration name="СтатьиЗатрат" id="46">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.СтатьиЗатрат&gt;Статьи затрат&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Xarajatlar moddasi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Харажатлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СтатьиЗатратКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="СтатьиЗатратРасширеннаяПодсказка" id="48"/>
+						</LabelDecoration>
+						<LabelDecoration name="ПрочиеДоходыИРасходы" id="40">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.ПрочиеДоходыИРасходы&gt;Прочие доходы и расходы&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Boshqa daromadlar va xarajatlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Бошқа даромадлар ва харажатлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПрочиеДоходыИРасходыКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ПрочиеДоходыИРасходыРасширеннаяПодсказка" id="42"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДоходыБудущихПериодов" id="43">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.ДоходыБудущихПериодов&gt;Доходы будущих периодов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+kelgusi davrlarning daromadlari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>келгуси даврларнинг даромадлари</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДоходыБудущихПериодовКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="ДоходыБудущихПериодовРасширеннаяПодсказка" id="45"/>
+						</LabelDecoration>
+						<LabelDecoration name="РасходыБудущихПериодов" id="37">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.РасходыБудущихПериодов&gt;Расходы будущих периодов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Kelajakdagi xarajatlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Келажакдаги харажатлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="РасходыБудущихПериодовКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="РасходыБудущихПериодовРасширеннаяПодсказка" id="39"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСредняяКолонка" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Правая колонка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>O'ng ustun</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ўнг устун</v8:content>
+				</v8:item>
+			</Title>
+			<Width>34</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСредняяКолонкаРасширеннаяПодсказка" id="52"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаОтчеты" id="53">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отчеты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisobotlar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисоботлар</v8:content>
+						</v8:item>
+					</Title>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ГруппаОтчетыРасширеннаяПодсказка" id="54"/>
+					<ChildItems>
+						<LabelDecoration name="ОборотноСальдоваяВедомость" id="55">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОборотноСальдоваяВедомость&gt;Оборотно-сальдовая ведомость&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОборотноСальдоваяВедомостьКонтекстноеМеню" id="56"/>
+							<ExtendedTooltip name="ОборотноСальдоваяВедомостьРасширеннаяПодсказка" id="57"/>
+						</LabelDecoration>
+						<LabelDecoration name="ОборотноСальдоваяВедомостьПоСчету" id="58">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОборотноСальдоваяВедомостьПоСчету&gt;Оборотно-сальдовая ведомость по счету&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОборотноСальдоваяВедомостьПоСчету&gt;&lt;u&gt;Schyot bo'yicha aylanma qoldiq &lt;/&gt;qaydnomasi&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОборотноСальдоваяВедомостьПоСчетуКонтекстноеМеню" id="59"/>
+							<ExtendedTooltip name="ОборотноСальдоваяВедомостьПоСчетуРасширеннаяПодсказка" id="60"/>
+						</LabelDecoration>
+						<LabelDecoration name="АнализСчета" id="61">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.АнализСчета&gt;Анализ счета&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Schyot tahlili</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисобни таҳлил қилиш</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="АнализСчетаКонтекстноеМеню" id="62"/>
+							<ExtendedTooltip name="АнализСчетаРасширеннаяПодсказка" id="63"/>
+						</LabelDecoration>
+						<LabelDecoration name="КарточкаСчета" id="64">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.КарточкаСчета&gt;Карточка счета&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Schyot kartochkasi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоб картаси</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="КарточкаСчетаКонтекстноеМеню" id="65"/>
+							<ExtendedTooltip name="КарточкаСчетаРасширеннаяПодсказка" id="66"/>
+						</LabelDecoration>
+						<LabelDecoration name="ОборотыСчета" id="67">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОборотыСчета&gt;Обороты счета&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Schyot aylanishlari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоб айланмаси</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОборотыСчетаКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ОборотыСчетаРасширеннаяПодсказка" id="69"/>
+						</LabelDecoration>
+						<LabelDecoration name="АнализСубконто" id="70">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.АнализСубконто&gt;Анализ субконто&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Subkonto tahlili</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="АнализСубконтоКонтекстноеМеню" id="71"/>
+							<ExtendedTooltip name="АнализСубконтоРасширеннаяПодсказка" id="72"/>
+						</LabelDecoration>
+						<LabelDecoration name="КарточкаСубконто" id="73">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.КарточкаСубконто&gt;Карточка субконто&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Subkonto kartochkasi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Субконто картаси</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="КарточкаСубконтоКонтекстноеМеню" id="74"/>
+							<ExtendedTooltip name="КарточкаСубконтоРасширеннаяПодсказка" id="75"/>
+						</LabelDecoration>
+						<LabelDecoration name="ОборотыМеждуСубконто" id="76">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОборотыМеждуСубконто&gt;Обороты между субконто&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Subkonto o'rtasidagi aylanma</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОборотыМеждуСубконтоКонтекстноеМеню" id="77"/>
+							<ExtendedTooltip name="ОборотыМеждуСубконтоРасширеннаяПодсказка" id="78"/>
+						</LabelDecoration>
+						<LabelDecoration name="СводныеПроводки" id="79">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.СводныеПроводки&gt;Сводные проводки&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Yakuniy o'tkazmalar</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СводныеПроводкиКонтекстноеМеню" id="80"/>
+							<ExtendedTooltip name="СводныеПроводкиРасширеннаяПодсказка" id="81"/>
+						</LabelDecoration>
+						<LabelDecoration name="ОтчетПоПроводкам" id="82">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОтчетПоПроводкам&gt;Отчет по проводкам&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОтчетПоПроводкамКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="ОтчетПоПроводкамРасширеннаяПодсказка" id="84"/>
+						</LabelDecoration>
+						<LabelDecoration name="ГлавнаяКнига" id="85">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ГлавнаяКнига&gt;Главная книга&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+asosiy kitob</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>асосий китоб</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ГлавнаяКнигаКонтекстноеМеню" id="86"/>
+							<ExtendedTooltip name="ГлавнаяКнигаРасширеннаяПодсказка" id="87"/>
+						</LabelDecoration>
+						<LabelDecoration name="ШахматнаяВедомость" id="88">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ШахматнаяВедомость&gt;Шахматная ведомость&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Shaxmat jadvali</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ШахматнаяВедомостьКонтекстноеМеню" id="89"/>
+							<ExtendedTooltip name="ШахматнаяВедомостьРасширеннаяПодсказка" id="90"/>
+						</LabelDecoration>
+						<LabelDecoration name="УниверсальныйОтчет" id="91">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.УниверсальныйОтчет&gt;Универсальный отчет&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Universал hisobot</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Универсал ҳисобот</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="УниверсальныйОтчетКонтекстноеМеню" id="92"/>
+							<ExtendedTooltip name="УниверсальныйОтчетРасширеннаяПодсказка" id="93"/>
+						</LabelDecoration>
+						<LabelDecoration name="РегистрыУчетаМалыхПредприятий" id="94">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link РегистрыУчетаМалыхПредприятий&gt;Регистры учета малых предприятий&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Kichik korxonalarni hisobga olish registrlari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Кичик бизнес регистрлари</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="РегистрыУчетаМалыхПредприятийКонтекстноеМеню" id="95"/>
+							<ExtendedTooltip name="РегистрыУчетаМалыхПредприятийРасширеннаяПодсказка" id="96"/>
+							<Events>
+								<Event name="URLProcessing">РегистрыУчетаМалыхПредприятийОбработкаНавигационнойСсылки</Event>
+							</Events>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаУСН" id="97">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>УСН</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SST</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>соддалаштирилган солиққа тортиш тизими</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ExtendedTooltip name="ГруппаУСНРасширеннаяПодсказка" id="98"/>
+					<ChildItems>
+						<LabelDecoration name="ЗаписиКнигиДоходовИРасходовУСН" id="99">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Документ.ЗаписьКУДиР&gt;Записи книги доходов и расходов УСН&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+SST daromadlar va xarajatlar kitobi yozuvlari</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЗаписиКнигиДоходовИРасходовУСНКонтекстноеМеню" id="100"/>
+							<ExtendedTooltip name="ЗаписиКнигиДоходовИРасходовУСНРасширеннаяПодсказка" id="101"/>
+						</LabelDecoration>
+						<LabelDecoration name="РегистрацияСуммыУбыткаУСН" id="102">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Документ.РегистрацияСуммыУбыткаУСН&gt;Регистрация суммы убытка УСН&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+SST zarari miqdorini ro'yxatga olish</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Соддалаштирилган солиқ тизимини йўқотиш суммасини рўйхатдан ўтказиш</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="РегистрацияСуммыУбыткаУСНКонтекстноеМеню" id="103"/>
+							<ExtendedTooltip name="РегистрацияСуммыУбыткаУСНРасширеннаяПодсказка" id="104"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПраваяКолонка" id="105">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Правая колонка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>O'ng ustun</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ўнг устун</v8:content>
+				</v8:item>
+			</Title>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПраваяКолонкаРасширеннаяПодсказка" id="106"/>
+			<ChildItems>
+				<UsualGroup name="Группа1СОтчетность" id="107">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1С-Отчетность</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>1C-Hisobot</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>1C-ҳисобот</v8:content>
+						</v8:item>
+					</Title>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="Группа1СОтчетностьРасширеннаяПодсказка" id="108"/>
+					<ChildItems>
+						<LabelDecoration name="РегламентированныеОтчеты" id="109">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаОтчетах&gt;Регламентированные отчеты&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Reglamentlangan hisobotlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Тартибга солинган ҳисоботлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="РегламентированныеОтчетыКонтекстноеМеню" id="110"/>
+							<ExtendedTooltip name="РегламентированныеОтчетыРасширеннаяПодсказка" id="111"/>
+						</LabelDecoration>
+						<LabelDecoration name="УведомленияСообщенияИЗаявления" id="112">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаУведомлениях&gt;Уведомления, сообщения и заявления&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Bildirgilar, xabarlar va arizalar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Билдиришномалар, хабарлар ва қайдномалар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="УведомленияСообщенияИЗаявленияКонтекстноеМеню" id="113"/>
+							<ExtendedTooltip name="УведомленияСообщенияИЗаявленияРасширеннаяПодсказка" id="114"/>
+						</LabelDecoration>
+						<LabelDecoration name="Письма" id="115">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаПисьмах&gt;Письма&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Maktublar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Хатлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПисьмаКонтекстноеМеню" id="116"/>
+							<ExtendedTooltip name="ПисьмаРасширеннаяПодсказка" id="117"/>
+						</LabelDecoration>
+						<LabelDecoration name="Сверки" id="118">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаСверках&gt;Сверки&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Taqqoslashlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Текширувлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СверкиКонтекстноеМеню" id="119"/>
+							<ExtendedTooltip name="СверкиРасширеннаяПодсказка" id="120"/>
+						</LabelDecoration>
+						<LabelDecoration name="ЛичныеКабинеты" id="121">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаСервисах&gt;Личные кабинеты&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+Shaxsiy kabinetlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Шахсий кабинетлар</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЛичныеКабинетыКонтекстноеМеню" id="122"/>
+							<ExtendedTooltip name="ЛичныеКабинетыРасширеннаяПодсказка" id="123"/>
+						</LabelDecoration>
+						<LabelDecoration name="ЕГРЮЛ" id="124">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаЕГРЮЛ&gt;ЕГРЮЛ&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+YDYSHR</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ЙСҲЙДР</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЕГРЮЛКонтекстноеМеню" id="125"/>
+							<ExtendedTooltip name="ЕГРЮЛРасширеннаяПодсказка" id="126"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанелиПростойИнтерфейс</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>DataProcessor.ПанелиПростойИнтерфейс.Command.СписокЗадач</Command>
+				<Type>Added</Type>
+				<CommandGroup>FormNavigationPanelImportant</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

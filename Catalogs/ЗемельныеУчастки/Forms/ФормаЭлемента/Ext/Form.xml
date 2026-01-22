@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКодИНаименование" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код и наименование</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kod va nomi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код и наименование</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kod va nomi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаКодИНаименованиеРасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Организация" id="32">
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="33"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="34"/>
+		</InputField>
+		<InputField name="МесторасположениеУчастка" id="7">
+			<DataPath>Объект.МесторасположениеУчастка</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoMarkIncomplete>true</AutoMarkIncomplete>
+			<ContextMenu name="МесторасположениеУчасткаКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="МесторасположениеУчасткаРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<UsualGroup name="ГруппаРасположениеУчастка" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа расположение участка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh uchastka joylashuvi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа расположение участка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh uchastka joylashuvi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаРасположениеУчасткаРасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<InputField name="ТипРасположенияУчастка" id="13">
+					<DataPath>Объект.ТипРасположенияУчастка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипРасположенияУчасткаКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ТипРасположенияУчасткаРасширеннаяПодсказка" id="15"/>
+					<Events>
+						<Event name="OnChange">ТипРасположенияУчасткаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="КодРегиона" id="22">
+					<DataPath>Объект.КодРегиона</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ChoiceButton>true</ChoiceButton>
+					<ContextMenu name="КодРегионаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="КодРегионаРасширеннаяПодсказка" id="24"/>
+					<Events>
+						<Event name="StartChoice">КодРегионаНачалоВыбора</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ВидЗемельногоУчастка" id="10">
+			<DataPath>Объект.ВидЗемельногоУчастка</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидЗемельногоУчасткаКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидЗемельногоУчасткаРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Площадь" id="16">
+			<DataPath>Объект.Площадь</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПлощадьКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПлощадьРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<UsualGroup name="ГруппаЛьготы" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа льготы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh imtiyozlar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа льготы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh imtiyozlar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ThroughAlign>Use</ThroughAlign>
+			<ExtendedTooltip name="ГруппаЛьготыРасширеннаяПодсказка" id="31"/>
+			<ChildItems>
+				<CheckBoxField name="НеоблагаемаяПлощадь" id="19">
+					<DataPath>Объект.НеоблагаемаяПлощадь</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеоблагаемаяПлощадьКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="НеоблагаемаяПлощадьРасширеннаяПодсказка" id="21"/>
+					<Events>
+						<Event name="OnChange">НеоблагаемаяПлощадьПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<InputField name="Льгота" id="27">
+					<DataPath>Объект.Льгота</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<ChoiceButton>true</ChoiceButton>
+					<ContextMenu name="ЛьготаКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ЛьготаРасширеннаяПодсказка" id="29"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ЗемельныеУчастки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,514 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаЗаголовок" id="104">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаЗаголовокExtendedTooltip" id="105"/>
+			<ChildItems>
+				<LabelDecoration name="ОписаниеРаздела" id="26">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки параметров ведения учета в программе.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Dasturda hisobni yuritish parametrlari sozlamalari.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОписаниеРазделаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ОписаниеРазделаРасширеннаяПодсказка" id="28"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаНастройки" id="102">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="103"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛевая" id="98">
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛеваяРасширеннаяПодсказка" id="99"/>
+					<ChildItems>
+						<LabelDecoration name="НастройкаПланаСчетов" id="77">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.НастройкаПланаСчетов&gt;Настройка плана счетов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/ОбщаяКоманда.НастройкаПланаСчетов&gt;Schyotlar rejasini sozlash&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоблар жадвалини созлаш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НастройкаПланаСчетовКонтекстноеМеню" id="78"/>
+							<ExtendedTooltip name="НастройкаПланаСчетовРасширеннаяПодсказка" id="79">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка состава субконто на счетах бухгалтерского учета.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Buxgalteriya schyotlarida subkonto tarkibini sozlash.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="СрокиОплатыПокупателями" id="74">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.СрокиОплатыПокупателями&gt;Сроки оплаты покупателями&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/ОбщаяКоманда.СрокиОплатыПокупателями&gt;Xaridorlar tomonidan to'lash muddati&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Харидор тўлов муддатлари</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="СрокиОплатыПокупателямиКонтекстноеМеню" id="75"/>
+							<ExtendedTooltip name="СрокиОплатыПокупателямиРасширеннаяПодсказка" id="76">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка сроков, после которых задолженность покупателей считается просроченной.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Xaridorlar qarzi kechiktirilgan deb hisoblanadigan muddatlarni sozlash.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="НастройкиЗарплаты" id="83">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.НастройкиЗарплаты&gt;Настройки зарплаты&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/ОбщаяКоманда.НастройкиЗарплаты&gt;Ish haqi sozlamalari&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Иш ҳақини созлаш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НастройкиЗарплатыКонтекстноеМеню" id="84"/>
+							<ExtendedTooltip name="НастройкиЗарплатыРасширеннаяПодсказка" id="85">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройки учета заработной платы, учета НДФЛ и страховых взносов, а также кадрового учета.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Mehnat haqi hisobini, JShDS va sugʻurta badallari hisobini hamda kadrlar hisobini sozlamalari.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="ЗаполнениеЦенПродажи" id="106">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.ФормаНастройкиЦеныПродажи/&gt;Заполнение цен продажи&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.ФормаНастройкиЦеныПродажи/&gt;Sotuv narxlarini to'ldirish&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="ЗаполнениеЦенПродажиКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="ЗаполнениеЦенПродажиРасширеннаяПодсказка" id="108">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка заполнения цены продажи в документах (счетах, актах, накладных).</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hujjatlarda (hisob-varaqlar, dalolatnomalar, yuk xatlar) sotuv narxini to'ldirish sozlamasi.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="УстановитьТочностьКоличество" id="117">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.УстановитьТочностьКоличество/&gt;Настройка точности округления количества&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.УстановитьТочностьКоличество/&gt;Miqdor aylantirish aniqligini sozlash&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="УстановитьТочностьКоличествоКонтекстноеМеню" id="118"/>
+							<ExtendedTooltip name="УстановитьТочностьКоличествоРасширеннаяПодсказка" id="119">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка установки точности дробной части количества в документах и отчетах</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hujjatlar va hisobotlarda miqdor kasr qismi aniqligini oʻrnatishni sozlash</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="НастройкиАкциза" id="123">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.НастройкаАкцизногоНалога/&gt;Настройка акцизного налога&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.НастройкаАкцизногоНалога/&gt;Aksiz soligʻi sozlamalari&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НастройкиАкцизаКонтекстноеМеню" id="124"/>
+							<ExtendedTooltip name="НастройкиАкцизаРасширеннаяПодсказка" id="125">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка функционала акцизного налога</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Aksiz soligʻi funksionalligini sozlash</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="ИспользоватьПредоплатуВДокументеОказаниеУслуг1" id="129">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.НастройкаФункционалаПоискаДублейКонтрагентовПередЗаписью/&gt;Проверка перед записью контрагента&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>&lt;font Arial&gt;&lt;fontsize 11&gt;&lt;bgcolor #ffffff&gt;&lt;color #000000&gt;Проверка перед записью контрагента&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.НастройкаФункционалаПоискаДублейКонтрагентовПередЗаписью/&gt;Kontragentni yozib olishdan oldin tekshirish&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="ИспользоватьПредоплатуВДокументеОказаниеУслуг1КонтекстноеМеню" id="130"/>
+							<ExtendedTooltip name="ИспользоватьПредоплатуВДокументеОказаниеУслуг1РасширеннаяПодсказка" id="131">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка функционала проверки контрагентов перед записью</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Настройка функционала НДС</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Yozishdan oldin kontragentlarni tekshirish funksionalligi sozlamasi</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<Button name="ОбработкаПанельАдминистрированияБПНастройкиНалоговогоУчетаУз" id="135">
+							<Type>Hyperlink</Type>
+							<CommandName>DataProcessor.ПанельАдминистрированияБП.Command.НастройкиНалоговогоУчетаУз</CommandName>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="ОбработкаПанельАдминистрированияБПНастройкиНалоговогоУчетаУзРасширеннаяПодсказка" id="136">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройки особенностей налогового учета</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Soliq hisobining xususiyatlari sozlamalari</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</Button>
+						<Button name="НастройкиМаркировки" id="137">
+							<Type>Hyperlink</Type>
+							<CommandName>DataProcessor.РаботаСМаркировкой.Command.НастройкиМаркировки</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки маркировки</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Markirovka sozlamalari</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="НастройкиМаркировкиРасширеннаяПодсказка" id="138">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройки функционала маркировки</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Markirovka funksiyasi sozlamalari</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПравая" id="100">
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПраваяРасширеннаяПодсказка" id="101"/>
+					<ChildItems>
+						<LabelDecoration name="ПечатьАртикулов" id="95">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/Обработка.ПанельАдминистрированияБП.Команда.ПечатьАртикулов&gt;Печать артикулов&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/Обработка.ПанельАдминистрированияБП.Команда.ПечатьАртикулов&gt;Artikullarni chop etish&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Мақола чоп етиш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="ПечатьАртикуловКонтекстноеМеню" id="96"/>
+							<ExtendedTooltip name="ПечатьАртикуловРасширеннаяПодсказка" id="97">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Вывод артикулов номенклатуры в печатных формах.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Nomenklatura artikullarini bosma shakllarda chiqarish.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="СрокОплатыПоставщикам" id="80">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.СрокОплатыПоставщикам&gt;Срок оплаты поставщикам&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/ОбщаяКоманда.СрокОплатыПоставщикам&gt;Ta'minotchilarga to'lov muddati&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Йетказиб берувчилар учун тўлов муддати</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="СрокОплатыПоставщикамКонтекстноеМеню" id="81"/>
+							<ExtendedTooltip name="СрокОплатыПоставщикамРасширеннаяПодсказка" id="82">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка срока, после которого задолженность поставщикам считается просроченной.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Ta'minotchilar oldidagi qarz kechikkan deb hisoblanadigan muddatni sozlash.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="ТипПлановыхЦен" id="90">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/ОбщаяКоманда.ТипПлановыхЦен&gt;Производство&lt;/&gt; </v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/ОбщаяКоманда.ТипПлановыхЦен&gt;Ishlab chiqarish&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="ТипПлановыхЦенКонтекстноеМеню" id="91"/>
+							<ExtendedTooltip name="ТипПлановыхЦенРасширеннаяПодсказка" id="92">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка плановых цен, используемых в производственных документах.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Ishlab chiqarish hujjatlarida foydalaniladigan rejalashtirilgan narxlarni sozlash.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<Button name="РасчетыСКонтрагентами" id="115">
+							<Type>Hyperlink</Type>
+							<CommandName>DataProcessor.ПанельАдминистрированияБП.Command.РасчетыСКонтрагентами</CommandName>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ExtendedTooltip name="РасчетыСКонтрагентамиРасширеннаяПодсказка" id="116">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка функционала зачета аванса
+
+</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</Button>
+						<LabelDecoration name="НастройкаНДС" id="120">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/Обработка.ПанельАдминистрированияБП.Команда.НастройкаНДС&gt;НДС&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>&lt;link v8config://e0666db2-45d6-49b4-a200-061c6ba7d569/e1cib/command/Обработка.ПанельАдминистрированияБП.Команда.НастройкаНДС&gt;НДС&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/Обработка.ПанельАдминистрированияБП.Команда.НастройкаНДС&gt;QQS&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ҚҚС</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НастройкаНДСКонтекстноеМеню" id="121"/>
+							<ExtendedTooltip name="НастройкаНДСРасширеннаяПодсказка" id="122">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка функционала НДС</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Настройка функционала НДС</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>QQS funksionalligi sozlamalari</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="ИспользоватьПредоплатуВДокументеОказаниеУслуг" id="126">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.ИспользоватьПредоплатуВДокументеОказаниеУслуг/&gt;Настройка заполнения предоплаты в документе "Оказание услуг"&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.ИспользоватьПредоплатуВДокументеОказаниеУслуг/&gt;"Xizmatlar ko'rsatish" hujjatida oldindan to'lovni to'ldirishni sozlash&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="ИспользоватьПредоплатуВДокументеОказаниеУслугКонтекстноеМеню" id="127"/>
+							<ExtendedTooltip name="ИспользоватьПредоплатуВДокументеОказаниеУслугРасширеннаяПодсказка" id="128">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка заполнения документа "Оказание услуг" с дополнительным полем "Предоплата"</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>Настройка функционала НДС</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>"Xizmat koʻrsatish" hujjatini "Oldindan to'lov" qo'shimcha maydoni bilan to'ldirish sozlamalari</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="ПоказыватьПродажуНижеСебестоимости" id="132">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.ПоказыватьПродажуНижеСебестоимости/&gt;Показывать продажу ниже себестоимости и таможенной стоимости&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/data/Обработка.ПанельАдминистрированияБП.Форма.ПоказыватьПродажуНижеСебестоимости/&gt;Tannarx va bojxona qiymatidan past narxda sotishni ko‘rsatish&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="ПоказыватьПродажуНижеСебестоимостиКонтекстноеМеню" id="133"/>
+							<ExtendedTooltip name="ПоказыватьПродажуНижеСебестоимостиРасширеннаяПодсказка" id="134">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Настройка отображение прожади ниже себестоимости и таможенной стоимости</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Sotishni tannarxdan va bojxona qiymatidan past ko‘rsatish sozlamalari</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+</Form>

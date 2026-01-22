@@ -1,0 +1,1392 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Шапка" id="450">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="451"/>
+			<ChildItems>
+				<UsualGroup name="ШапкаЛево" id="452">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ШапкаЛевоРасширеннаяПодсказка" id="453"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаВидОперации" id="587">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<BackColor>style:БыстрыеОтборыФонГруппы</BackColor>
+							<ExtendedTooltip name="ГруппаВидОперацииРасширеннаяПодсказка" id="588"/>
+							<ChildItems>
+								<InputField name="ВидОперации" id="7">
+									<DataPath>Объект.ВидОперации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОперацийВосстановлениеРезервов.EnumValue.ОбесценениеДебиторскойЗадолженности</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОперацийВосстановлениеРезервов.EnumValue.ОбесценениеОС</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОперацийВосстановлениеРезервов.EnumValue.ОбесценениеНМА</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">Enum.ВидыОперацийВосстановлениеРезервов.EnumValue.ОбесценениеЗапасов</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="ВидОперацииКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="9"/>
+									<Events>
+										<Event name="OnChange">ВидОперацииПриИзменении</Event>
+										<Event name="StartChoice">ВидОперацииНачалоВыбора</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНомерИДата" id="456">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер и дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam va sana</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер и дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam va sana</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерИДатаРасширеннаяПодсказка" id="457"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+								</InputField>
+								<PictureField name="СостояниеДокумента" id="472">
+									<DataPath>СостояниеДокумента</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<Width>2</Width>
+									<Height>1</Height>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.СостоянияДокумента</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<Border width="1">
+										<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+									</Border>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="СостояниеДокументаКонтекстноеМеню" id="473">
+										<Autofill>false</Autofill>
+									</ContextMenu>
+									<ExtendedTooltip name="СостояниеДокументаРасширеннаяПодсказка" id="474"/>
+								</PictureField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ШапкаПраво" id="454">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ШапкаПравоРасширеннаяПодсказка" id="455"/>
+					<ChildItems>
+						<InputField name="Организация" id="25">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="ПодразделениеОрганизации" id="464">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="465"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="466"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="35"/>
+			<ChildItems>
+				<Page name="СтраницаОбесценениеДебиторскойЗадолженности" id="78">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение дебиторской задолженности</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Debitorlik qarzining qadrsizlanishi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница обесценение дебиторской задолженности</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa debitorlik qarzining qadrsizlanishi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>Объект.ОбесценениеДебиторскойЗадолженности.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="СтраницаОбесценениеДебиторскойЗадолженностиРасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<Table name="ОбесценениеДебиторскойЗадолженности" id="80">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОбесценениеДебиторскойЗадолженности</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОбесценениеДебиторскойЗадолженностиКонтекстноеМеню" id="81"/>
+							<AutoCommandBar name="ОбесценениеДебиторскойЗадолженностиКоманднаяПанель" id="82">
+								<ChildItems>
+									<Button name="ОбесценениеДебиторскойЗадолженностиЗаполнить" id="470">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.Заполнить</CommandName>
+										<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиЗаполнитьРасширеннаяПодсказка" id="471"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиРасширеннаяПодсказка" id="83"/>
+							<SearchStringAddition name="ОбесценениеДебиторскойЗадолженностиСтрокаПоиска" id="84">
+								<AdditionSource>
+									<Item>ОбесценениеДебиторскойЗадолженности</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеДебиторскойЗадолженностиСтрокаПоискаКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиСтрокаПоискаРасширеннаяПодсказка" id="86"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОбесценениеДебиторскойЗадолженностиСостояниеПросмотра" id="87">
+								<AdditionSource>
+									<Item>ОбесценениеДебиторскойЗадолженности</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеДебиторскойЗадолженностиСостояниеПросмотраКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиСостояниеПросмотраРасширеннаяПодсказка" id="89"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОбесценениеДебиторскойЗадолженностиУправлениеПоиском" id="90">
+								<AdditionSource>
+									<Item>ОбесценениеДебиторскойЗадолженности</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеДебиторскойЗадолженностиУправлениеПоискомКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиУправлениеПоискомРасширеннаяПодсказка" id="92"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОбесценениеДебиторскойЗадолженностиНомерСтроки" id="93">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиНомерСтрокиКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиНомерСтрокиРасширеннаяПодсказка" id="95"/>
+								</LabelField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиКонтрагент" id="96">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиКонтрагентКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиКонтрагентРасширеннаяПодсказка" id="98"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеДебиторскойЗадолженностиКонтрагентПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиДоговор" id="99">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.Договор</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиДоговорКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиДоговорРасширеннаяПодсказка" id="101"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеДебиторскойЗадолженностиДоговорПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиСуммаНакопленногоРезерваВал" id="111">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.СуммаНакопленногоРезерваВал</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиСуммаНакопленногоРезерваВалКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиСуммаНакопленногоРезерваВалРасширеннаяПодсказка" id="113"/>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиСуммаНакопленногоРезерва" id="114">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.СуммаНакопленногоРезерва</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиСуммаНакопленногоРезерваКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиСуммаНакопленногоРезерваРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиВал" id="117">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.СуммаКорректировкиВал</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиВалКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиВалРасширеннаяПодсказка" id="119"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиВалПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиСуммаКорректировки" id="120">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.СуммаКорректировки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиРасширеннаяПодсказка" id="122"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеДебиторскойЗадолженностиСуммаКорректировкиПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиВалюта" id="102">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.Валюта</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиВалютаКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиВалютаРасширеннаяПодсказка" id="104"/>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиКурс" id="105">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.Курс</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиКурсКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиКурсРасширеннаяПодсказка" id="107"/>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиКратность" id="108">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.Кратность</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиКратностьКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиКратностьРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="ОбесценениеДебиторскойЗадолженностиПустаяКолонка" id="589">
+									<DataPath>Объект.ОбесценениеДебиторскойЗадолженности.ПустаяКолонка</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеДебиторскойЗадолженностиПустаяКолонкаКонтекстноеМеню" id="590"/>
+									<ExtendedTooltip name="ОбесценениеДебиторскойЗадолженностиПустаяКолонкаРасширеннаяПодсказка" id="591"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОбесценениеОС" id="529">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение ОС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>AV qadrsizlanishi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение ОС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>AV qadrsizlanishi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>Объект.ОбесценениеОС.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="СтраницаОбесценениеОСРасширеннаяПодсказка" id="530"/>
+					<ChildItems>
+						<Table name="ОбесценениеОС" id="531">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОбесценениеОС</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОбесценениеОСКонтекстноеМеню" id="532"/>
+							<AutoCommandBar name="ОбесценениеОСКоманднаяПанель" id="533">
+								<ChildItems>
+									<Popup name="ОбесценениеОСГруппаЗаполнить" id="577">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ОбесценениеОСГруппаЗаполнитьРасширеннаяПодсказка" id="578"/>
+										<ChildItems>
+											<Button name="ОбесценениеОСОбесценениеОС_ЗаполнитьПоВсем" id="579">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОбесценениеОС_ЗаполнитьПоВсем</CommandName>
+												<ExtendedTooltip name="ОбесценениеОСОбесценениеОС_ЗаполнитьПоВсемРасширеннаяПодсказка" id="580"/>
+											</Button>
+											<Button name="ОбесценениеОСОбесценениеОС_ЗаполнитьПоГруппе" id="581">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОбесценениеОС_ЗаполнитьПоГруппе</CommandName>
+												<ExtendedTooltip name="ОбесценениеОСОбесценениеОС_ЗаполнитьПоГруппеРасширеннаяПодсказка" id="582"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОбесценениеОСРасширеннаяПодсказка" id="534"/>
+							<SearchStringAddition name="ОбесценениеОССтрокаПоиска" id="535">
+								<AdditionSource>
+									<Item>ОбесценениеОС</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеОССтрокаПоискаКонтекстноеМеню" id="536"/>
+								<ExtendedTooltip name="ОбесценениеОССтрокаПоискаРасширеннаяПодсказка" id="537"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОбесценениеОССостояниеПросмотра" id="538">
+								<AdditionSource>
+									<Item>ОбесценениеОС</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеОССостояниеПросмотраКонтекстноеМеню" id="539"/>
+								<ExtendedTooltip name="ОбесценениеОССостояниеПросмотраРасширеннаяПодсказка" id="540"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОбесценениеОСУправлениеПоиском" id="541">
+								<AdditionSource>
+									<Item>ОбесценениеОС</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеОСУправлениеПоискомКонтекстноеМеню" id="542"/>
+								<ExtendedTooltip name="ОбесценениеОСУправлениеПоискомРасширеннаяПодсказка" id="543"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОбесценениеОСНомерСтроки" id="544">
+									<DataPath>Объект.ОбесценениеОС.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОСНомерСтрокиКонтекстноеМеню" id="545"/>
+									<ExtendedTooltip name="ОбесценениеОСНомерСтрокиРасширеннаяПодсказка" id="546"/>
+								</LabelField>
+								<InputField name="ОбесценениеОСОсновныеСредства" id="547">
+									<DataPath>Объект.ОбесценениеОС.ОсновныеСредства</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОСОсновныеСредстваКонтекстноеМеню" id="548"/>
+									<ExtendedTooltip name="ОбесценениеОСОсновныеСредстваРасширеннаяПодсказка" id="549"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеОСОсновныеСредстваПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеОССуммаНакопленногоРезерва" id="559">
+									<DataPath>Объект.ОбесценениеОС.СуммаНакопленногоРезерва</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОССуммаНакопленногоРезерваКонтекстноеМеню" id="560"/>
+									<ExtendedTooltip name="ОбесценениеОССуммаНакопленногоРезерваРасширеннаяПодсказка" id="561"/>
+								</InputField>
+								<InputField name="ОбесценениеОССуммаКорректировки" id="562">
+									<DataPath>Объект.ОбесценениеОС.СуммаКорректировки</DataPath>
+									<TitleBackColor>#FFFF99</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<BackColor>#FFFF99</BackColor>
+									<ContextMenu name="ОбесценениеОССуммаКорректировкиКонтекстноеМеню" id="563"/>
+									<ExtendedTooltip name="ОбесценениеОССуммаКорректировкиРасширеннаяПодсказка" id="564"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеОССуммаКорректировкиПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеОССчетДт" id="565">
+									<DataPath>Объект.ОбесценениеОС.СчетДт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОССчетДтКонтекстноеМеню" id="566"/>
+									<ExtendedTooltip name="ОбесценениеОССчетДтРасширеннаяПодсказка" id="567"/>
+								</InputField>
+								<InputField name="ОбесценениеОССубконтоДт" id="568">
+									<DataPath>Объект.ОбесценениеОС.СубконтоДт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОССубконтоДтКонтекстноеМеню" id="569"/>
+									<ExtendedTooltip name="ОбесценениеОССубконтоДтРасширеннаяПодсказка" id="570"/>
+								</InputField>
+								<InputField name="ОбесценениеОССчетКт" id="571">
+									<DataPath>Объект.ОбесценениеОС.СчетКт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОССчетКтКонтекстноеМеню" id="572"/>
+									<ExtendedTooltip name="ОбесценениеОССчетКтРасширеннаяПодсказка" id="573"/>
+								</InputField>
+								<InputField name="ОбесценениеОССубконтоКт" id="574">
+									<DataPath>Объект.ОбесценениеОС.СубконтоКт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОССубконтоКтКонтекстноеМеню" id="575"/>
+									<ExtendedTooltip name="ОбесценениеОССубконтоКтРасширеннаяПодсказка" id="576"/>
+								</InputField>
+								<InputField name="ОбесценениеОСВалюта" id="550">
+									<DataPath>Объект.ОбесценениеОС.Валюта</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОСВалютаКонтекстноеМеню" id="551"/>
+									<ExtendedTooltip name="ОбесценениеОСВалютаРасширеннаяПодсказка" id="552"/>
+								</InputField>
+								<InputField name="ОбесценениеОСКурс" id="553">
+									<DataPath>Объект.ОбесценениеОС.Курс</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОСКурсКонтекстноеМеню" id="554"/>
+									<ExtendedTooltip name="ОбесценениеОСКурсРасширеннаяПодсказка" id="555"/>
+								</InputField>
+								<InputField name="ОбесценениеОСКратность" id="556">
+									<DataPath>Объект.ОбесценениеОС.Кратность</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОСКратностьКонтекстноеМеню" id="557"/>
+									<ExtendedTooltip name="ОбесценениеОСКратностьРасширеннаяПодсказка" id="558"/>
+								</InputField>
+								<InputField name="ОбесценениеОСПустаяКолонка" id="592">
+									<DataPath>Объект.ОбесценениеОС.ПустаяКолонка</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеОСПустаяКолонкаКонтекстноеМеню" id="593"/>
+									<ExtendedTooltip name="ОбесценениеОСПустаяКолонкаРасширеннаяПодсказка" id="594"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОбесценениеНМА" id="475">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение НМА</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>NMA qadrsizlanishi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение НМА</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>NMA qadrsizlanishi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>Объект.ОбесценениеНМА.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="СтраницаОбесценениеНМАРасширеннаяПодсказка" id="476"/>
+					<ChildItems>
+						<Table name="ОбесценениеНМА" id="477">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОбесценениеНМА</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОбесценениеНМАКонтекстноеМеню" id="478"/>
+							<AutoCommandBar name="ОбесценениеНМАКоманднаяПанель" id="479">
+								<ChildItems>
+									<Popup name="ОбесценениеНМАГруппаЗаполнить" id="523">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ОбесценениеНМАГруппаЗаполнитьРасширеннаяПодсказка" id="524"/>
+										<ChildItems>
+											<Button name="ОбесценениеНМАОбесценениеНМА_ЗаполнитьПоВсем" id="583">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОбесценениеНМА_ЗаполнитьПоВсем</CommandName>
+												<ExtendedTooltip name="ОбесценениеНМАОбесценениеНМА_ЗаполнитьПоВсемРасширеннаяПодсказка" id="584"/>
+											</Button>
+											<Button name="ОбесценениеНМАОбесценениеНМА_ЗаполнитьПоГруппе" id="585">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОбесценениеНМА_ЗаполнитьПоГруппе</CommandName>
+												<ExtendedTooltip name="ОбесценениеНМАОбесценениеНМА_ЗаполнитьПоГруппеРасширеннаяПодсказка" id="586"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОбесценениеНМАРасширеннаяПодсказка" id="480"/>
+							<SearchStringAddition name="ОбесценениеНМАСтрокаПоиска" id="481">
+								<AdditionSource>
+									<Item>ОбесценениеНМА</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеНМАСтрокаПоискаКонтекстноеМеню" id="482"/>
+								<ExtendedTooltip name="ОбесценениеНМАСтрокаПоискаРасширеннаяПодсказка" id="483"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОбесценениеНМАСостояниеПросмотра" id="484">
+								<AdditionSource>
+									<Item>ОбесценениеНМА</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеНМАСостояниеПросмотраКонтекстноеМеню" id="485"/>
+								<ExtendedTooltip name="ОбесценениеНМАСостояниеПросмотраРасширеннаяПодсказка" id="486"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОбесценениеНМАУправлениеПоиском" id="487">
+								<AdditionSource>
+									<Item>ОбесценениеНМА</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеНМАУправлениеПоискомКонтекстноеМеню" id="488"/>
+								<ExtendedTooltip name="ОбесценениеНМАУправлениеПоискомРасширеннаяПодсказка" id="489"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОбесценениеНМАНомерСтроки" id="490">
+									<DataPath>Объект.ОбесценениеНМА.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАНомерСтрокиКонтекстноеМеню" id="491"/>
+									<ExtendedTooltip name="ОбесценениеНМАНомерСтрокиРасширеннаяПодсказка" id="492"/>
+								</LabelField>
+								<InputField name="ОбесценениеНМАНематериальныеАктивы" id="493">
+									<DataPath>Объект.ОбесценениеНМА.НематериальныеАктивы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАНематериальныеАктивыКонтекстноеМеню" id="494"/>
+									<ExtendedTooltip name="ОбесценениеНМАНематериальныеАктивыРасширеннаяПодсказка" id="495"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеНМАНематериальныеАктивыПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеНМАСуммаНакопленногоРезерва" id="505">
+									<DataPath>Объект.ОбесценениеНМА.СуммаНакопленногоРезерва</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАСуммаНакопленногоРезерваКонтекстноеМеню" id="506"/>
+									<ExtendedTooltip name="ОбесценениеНМАСуммаНакопленногоРезерваРасширеннаяПодсказка" id="507"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАСуммаКорректировки" id="508">
+									<DataPath>Объект.ОбесценениеНМА.СуммаКорректировки</DataPath>
+									<TitleBackColor>#FFFF99</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<BackColor>#FFFF99</BackColor>
+									<ContextMenu name="ОбесценениеНМАСуммаКорректировкиКонтекстноеМеню" id="509"/>
+									<ExtendedTooltip name="ОбесценениеНМАСуммаКорректировкиРасширеннаяПодсказка" id="510"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеНМАСуммаКорректировкиПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеНМАСчетДт" id="511">
+									<DataPath>Объект.ОбесценениеНМА.СчетДт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАСчетДтКонтекстноеМеню" id="512"/>
+									<ExtendedTooltip name="ОбесценениеНМАСчетДтРасширеннаяПодсказка" id="513"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАСубконтоДт" id="514">
+									<DataPath>Объект.ОбесценениеНМА.СубконтоДт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАСубконтоДтКонтекстноеМеню" id="515"/>
+									<ExtendedTooltip name="ОбесценениеНМАСубконтоДтРасширеннаяПодсказка" id="516"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАСчетКт" id="517">
+									<DataPath>Объект.ОбесценениеНМА.СчетКт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАСчетКтКонтекстноеМеню" id="518"/>
+									<ExtendedTooltip name="ОбесценениеНМАСчетКтРасширеннаяПодсказка" id="519"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАСубконтоКт" id="520">
+									<DataPath>Объект.ОбесценениеНМА.СубконтоКт</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАСубконтоКтКонтекстноеМеню" id="521"/>
+									<ExtendedTooltip name="ОбесценениеНМАСубконтоКтРасширеннаяПодсказка" id="522"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАВалюта" id="496">
+									<DataPath>Объект.ОбесценениеНМА.Валюта</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАВалютаКонтекстноеМеню" id="497"/>
+									<ExtendedTooltip name="ОбесценениеНМАВалютаРасширеннаяПодсказка" id="498"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАКурс" id="499">
+									<DataPath>Объект.ОбесценениеНМА.Курс</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАКурсКонтекстноеМеню" id="500"/>
+									<ExtendedTooltip name="ОбесценениеНМАКурсРасширеннаяПодсказка" id="501"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАКратность" id="502">
+									<DataPath>Объект.ОбесценениеНМА.Кратность</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАКратностьКонтекстноеМеню" id="503"/>
+									<ExtendedTooltip name="ОбесценениеНМАКратностьРасширеннаяПодсказка" id="504"/>
+								</InputField>
+								<InputField name="ОбесценениеНМАПустаяКолонка" id="595">
+									<DataPath>Объект.ОбесценениеНМА.ПустаяКолонка</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеНМАПустаяКолонкаКонтекстноеМеню" id="596"/>
+									<ExtendedTooltip name="ОбесценениеНМАПустаяКолонкаРасширеннаяПодсказка" id="597"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОбесценениеЗапасов" id="598">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение запасов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Zaxiralarning qadrsizlanishi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обесценение запасов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Zaxiralarning qadrsizlanishi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<TitleDataPath>Объект.ОбесценениеЗапасов.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="СтраницаОбесценениеЗапасовРасширеннаяПодсказка" id="599"/>
+					<ChildItems>
+						<Table name="ОбесценениеЗапасов" id="600">
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>Объект.ОбесценениеЗапасов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОбесценениеЗапасовКонтекстноеМеню" id="601"/>
+							<AutoCommandBar name="ОбесценениеЗапасовКоманднаяПанель" id="602">
+								<ChildItems>
+									<Popup name="ОбесценениеЗапасовГруппаЗаполнить" id="637">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ОбесценениеЗапасовГруппаЗаполнитьРасширеннаяПодсказка" id="638"/>
+										<ChildItems>
+											<Button name="ОбесценениеЗапасовОбесценениеЗапасов_ЗаполнитьПоВсем" id="639">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОбесценениеЗапасов_ЗаполнитьПоВсем</CommandName>
+												<ExtendedTooltip name="ОбесценениеЗапасовОбесценениеЗапасов_ЗаполнитьПоВсемРасширеннаяПодсказка" id="640"/>
+											</Button>
+											<Button name="ОбесценениеЗапасовОбесценениеЗапасов_ЗаполнитьПоГруппе" id="641">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОбесценениеЗапасов_ЗаполнитьПоГруппе</CommandName>
+												<ExtendedTooltip name="ОбесценениеЗапасовОбесценениеЗапасов_ЗаполнитьПоГруппеРасширеннаяПодсказка" id="642"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОбесценениеЗапасовРасширеннаяПодсказка" id="603"/>
+							<SearchStringAddition name="ОбесценениеЗапасовСтрокаПоиска" id="604">
+								<AdditionSource>
+									<Item>ОбесценениеЗапасов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеЗапасовСтрокаПоискаКонтекстноеМеню" id="605"/>
+								<ExtendedTooltip name="ОбесценениеЗапасовСтрокаПоискаРасширеннаяПодсказка" id="606"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОбесценениеЗапасовСостояниеПросмотра" id="607">
+								<AdditionSource>
+									<Item>ОбесценениеЗапасов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеЗапасовСостояниеПросмотраКонтекстноеМеню" id="608"/>
+								<ExtendedTooltip name="ОбесценениеЗапасовСостояниеПросмотраРасширеннаяПодсказка" id="609"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОбесценениеЗапасовУправлениеПоиском" id="610">
+								<AdditionSource>
+									<Item>ОбесценениеЗапасов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОбесценениеЗапасовУправлениеПоискомКонтекстноеМеню" id="611"/>
+								<ExtendedTooltip name="ОбесценениеЗапасовУправлениеПоискомРасширеннаяПодсказка" id="612"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОбесценениеЗапасовНомерСтроки" id="613">
+									<DataPath>Объект.ОбесценениеЗапасов.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеЗапасовНомерСтрокиКонтекстноеМеню" id="614"/>
+									<ExtendedTooltip name="ОбесценениеЗапасовНомерСтрокиРасширеннаяПодсказка" id="615"/>
+								</LabelField>
+								<InputField name="ОбесценениеЗапасовНоменклатура" id="616">
+									<DataPath>Объект.ОбесценениеЗапасов.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеЗапасовНоменклатураКонтекстноеМеню" id="617"/>
+									<ExtendedTooltip name="ОбесценениеЗапасовНоменклатураРасширеннаяПодсказка" id="618"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеЗапасовНоменклатураПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеЗапасовСтоимость" id="619">
+									<DataPath>Объект.ОбесценениеЗапасов.Стоимость</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеЗапасовСтоимостьКонтекстноеМеню" id="620"/>
+									<ExtendedTooltip name="ОбесценениеЗапасовСтоимостьРасширеннаяПодсказка" id="621"/>
+								</InputField>
+								<InputField name="ОбесценениеЗапасовСуммаНакопленногоРезерва" id="622">
+									<DataPath>Объект.ОбесценениеЗапасов.СуммаНакопленногоРезерва</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеЗапасовСуммаНакопленногоРезерваКонтекстноеМеню" id="623"/>
+									<ExtendedTooltip name="ОбесценениеЗапасовСуммаНакопленногоРезерваРасширеннаяПодсказка" id="624"/>
+								</InputField>
+								<InputField name="ОбесценениеЗапасовСуммаКорректировки" id="625">
+									<DataPath>Объект.ОбесценениеЗапасов.СуммаКорректировки</DataPath>
+									<TitleBackColor>#FFFF99</TitleBackColor>
+									<EditMode>EnterOnInput</EditMode>
+									<BackColor>#FFFF99</BackColor>
+									<ContextMenu name="ОбесценениеЗапасовСуммаКорректировкиКонтекстноеМеню" id="626"/>
+									<ExtendedTooltip name="ОбесценениеЗапасовСуммаКорректировкиРасширеннаяПодсказка" id="627"/>
+									<Events>
+										<Event name="OnChange">ОбесценениеЗапасовСуммаКорректировкиПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОбесценениеЗапасовКратность" id="634">
+									<DataPath>Объект.ОбесценениеЗапасов.Кратность</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОбесценениеЗапасовКратностьКонтекстноеМеню" id="635"/>
+									<ExtendedTooltip name="ОбесценениеЗапасовКратностьРасширеннаяПодсказка" id="636"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаСчетаУчета" id="458">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счета учета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob schyotlari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница счета учета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Schyotlar hisob sahifasi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<ExtendedTooltip name="СтраницаСчетаУчетаРасширеннаяПодсказка" id="459"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДт" id="460">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh dt</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh dt</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДтРасширеннаяПодсказка" id="461"/>
+							<ChildItems>
+								<InputField name="СчетДт" id="10">
+									<DataPath>Объект.СчетДт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетДтКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="СчетДтРасширеннаяПодсказка" id="12"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКт" id="462">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh dt</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh dt</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКтРасширеннаяПодсказка" id="463"/>
+							<ChildItems>
+								<InputField name="СчетКт" id="13">
+									<DataPath>Объект.СчетКт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетКтКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="СчетКтРасширеннаяПодсказка" id="15"/>
+									<Events>
+										<Event name="OnChange">СчетКтПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ПодразделениеКт" id="467">
+									<DataPath>Объект.ПодразделениеКт</DataPath>
+									<ContextMenu name="ПодразделениеКтКонтекстноеМеню" id="468"/>
+									<ExtendedTooltip name="ПодразделениеКтРасширеннаяПодсказка" id="469"/>
+								</InputField>
+								<InputField name="Субконто1" id="16">
+									<DataPath>Объект.Субконто1</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="Субконто1КонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="Субконто1РасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<InputField name="Субконто2" id="19">
+									<DataPath>Объект.Субконто2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="Субконто2КонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="Субконто2РасширеннаяПодсказка" id="21"/>
+								</InputField>
+								<InputField name="Субконто3" id="22">
+									<DataPath>Объект.Субконто3</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="Субконто3КонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="Субконто3РасширеннаяПодсказка" id="24"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Комментарий" id="28">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="Ответственный" id="31">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="33"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВосстановлениеРезервов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.ОбесценениеДебиторскойЗадолженности">
+					<Column name="ПустаяКолонка" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Объект.ОбесценениеНМА">
+					<Column name="ПустаяКолонка" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Объект.ОбесценениеОС">
+					<Column name="ПустаяКолонка" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="СостояниеДокумента" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat holati</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳужжат ҳолати</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетДт_РезервОС" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет Дт (резерв ОС)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyot Dt (AV zaxirasi)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетДт_РезервНМА" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет Дт (резерв НМА)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyot Dt (NMA zaxirasi)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетКт_Прибыль" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет Кт (прибыль от восстановления резерва)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyot Kt (zahira tiklanishidan foyda)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидОперацииДоИзменения" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид операции до изменения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>O‘zgartirishgacha amaliyot turi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыОперацийВосстановлениеРезервов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетДт_РезервЗапасы" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет Дт (запасы)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyot Dt (zahiralar)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Заполнить</Action>
+		</Command>
+		<Command name="ОбесценениеНМА_ЗаполнитьПоВсем" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по всем НМА</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>barcha NMA bo'yicha</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по всем НМА</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Barcha NMA bo'yicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбесценениеНМА_ЗаполнитьПоВсем</Action>
+		</Command>
+		<Command name="ОбесценениеНМА_ЗаполнитьПоГруппе" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по группе НМА...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>NMA guruhi boʻyicha...</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по группе НМА</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>NMA guruhi boʻyicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбесценениеНМА_ЗаполнитьПоГруппе</Action>
+		</Command>
+		<Command name="ОбесценениеОС_ЗаполнитьПоВсем" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по всем ОС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>barcha AV bo'yicha</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по всем ОС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Barcha АV boʻyicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбесценениеОС_ЗаполнитьПоВсем</Action>
+		</Command>
+		<Command name="ОбесценениеОС_ЗаполнитьПоГруппе" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по группе ОС...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV guruhi boʻyicha...</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по группе ОС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV guruhi boʻyicha toʻldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбесценениеОС_ЗаполнитьПоГруппе</Action>
+		</Command>
+		<Command name="ОбесценениеЗапасов_ЗаполнитьПоВсем" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по всем запасам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>barcha zaxiralar bo'yicha</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по всем запасам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Barcha zaxiralar boʻyicha toʻldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбесценениеЗапасов_ЗаполнитьПоВсем</Action>
+		</Command>
+		<Command name="ОбесценениеЗапасов_ЗаполнитьПоГруппе" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>по группе номенклатуры...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content> nomenklatura guruhi boʻyicha...</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по группе номенклатуры</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Nomenklatura guruhi boʻyicha toʻldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбесценениеЗапасов_ЗаполнитьПоГруппе</Action>
+		</Command>
+	</Commands>
+</Form>

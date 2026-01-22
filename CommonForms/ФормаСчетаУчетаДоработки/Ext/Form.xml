@@ -1,0 +1,1280 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Счета учета</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ShowTitle>false</ShowTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаОК" id="7">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОК</CommandName>
+				<BackColor>style:ВыборСтандартногоПериодаФонКнопки</BackColor>
+				<BorderColor>#AA9628</BorderColor>
+				<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+				<ExtendedTooltip name="ФормаОКРасширеннаяПодсказка" id="8"/>
+			</Button>
+			<Button name="ФормаОтмена" id="9">
+				<Type>CommandBarButton</Type>
+				<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+				<CommandName>Form.Command.Отмена</CommandName>
+				<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="10"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаСчетаУчетаРасчетовСКонтрагентом" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета учета расчетов с контрагентом</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа счета учета расчетов с контрагентом</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаСчетаУчетаРасчетовСКонтрагентомРасширеннаяПодсказка" id="15"/>
+			<ChildItems>
+				<InputField name="СчетУчетаРасчетовСКонтрагентом" id="4">
+					<DataPath>СчетУчетаРасчетовСКонтрагентом</DataPath>
+					<Visible>false</Visible>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовСКонтрагентомКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовСКонтрагентомРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоАвансам" id="1">
+					<DataPath>СчетУчетаРасчетовПоАвансам</DataPath>
+					<Visible>false</Visible>
+					<ClearButton>true</ClearButton>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоАвансамКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоАвансамРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоВозвратам" id="11">
+					<DataPath>СчетУчетаРасчетовПоВозвратам</DataPath>
+					<Visible>false</Visible>
+					<ClearButton>true</ClearButton>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоВозвратамКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоВозвратамРасширеннаяПодсказка" id="13"/>
+				</InputField>
+				<InputField name="СчетаРезервовОДВознаграждения" id="301">
+					<DataPath>СчетаРезервовОДВознаграждения</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетаРезервовОДВознагражденияКонтекстноеМеню" id="302"/>
+					<ExtendedTooltip name="СчетаРезервовОДВознагражденияРасширеннаяПодсказка" id="303"/>
+				</InputField>
+				<InputField name="СчетРезервовПоПене" id="304">
+					<DataPath>СчетРезервовПоПене</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетРезервовПоПенеКонтекстноеМеню" id="305"/>
+					<ExtendedTooltip name="СчетРезервовПоПенеРасширеннаяПодсказка" id="306"/>
+				</InputField>
+				<InputField name="СчетРезервовПоГоспошилне" id="307">
+					<DataPath>СчетРезервовПоГоспошилне</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетРезервовПоГоспошилнеКонтекстноеМеню" id="308"/>
+					<ExtendedTooltip name="СчетРезервовПоГоспошилнеРасширеннаяПодсказка" id="309"/>
+				</InputField>
+				<InputField name="СчетРасходов" id="310">
+					<DataPath>СчетРасходов</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расходы ГП, Медиация</v8:content>
+						</v8:item>
+					</Title>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетРасходовКонтекстноеМеню" id="311"/>
+					<ExtendedTooltip name="СчетРасходовРасширеннаяПодсказка" id="312"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоОД" id="268">
+					<DataPath>СчетУчетаРасчетовПоОД</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоОДКонтекстноеМеню" id="269"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоОДРасширеннаяПодсказка" id="270"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоПросрочОД" id="342">
+					<DataPath>СчетУчетаРасчетовПоПросрочОД</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоПросрочОДКонтекстноеМеню" id="343"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоПросрочОДРасширеннаяПодсказка" id="344"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоВознаграждению" id="277">
+					<DataPath>СчетУчетаРасчетовПоВознаграждению</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоВознаграждениюКонтекстноеМеню" id="278"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоВознаграждениюРасширеннаяПодсказка" id="279"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоПросрочВознаграждению" id="345">
+					<DataPath>СчетУчетаРасчетовПоПросрочВознаграждению</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоПросрочВознаграждениюКонтекстноеМеню" id="346"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоПросрочВознаграждениюРасширеннаяПодсказка" id="347"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоПене" id="271">
+					<DataPath>СчетУчетаРасчетовПоПене</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоПенеКонтекстноеМеню" id="272"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоПенеРасширеннаяПодсказка" id="273"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоГоспошлине" id="274">
+					<DataPath>СчетУчетаРасчетовПоГоспошлине</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоГоспошлинеКонтекстноеМеню" id="275"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоГоспошлинеРасширеннаяПодсказка" id="276"/>
+				</InputField>
+				<InputField name="СчетУчетаРасчетовПоМедиации" id="351">
+					<DataPath>СчетУчетаРасчетовПоМедиации</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасчетовПоМедиацииКонтекстноеМеню" id="352"/>
+					<ExtendedTooltip name="СчетУчетаРасчетовПоМедиацииРасширеннаяПодсказка" id="353"/>
+				</InputField>
+				<InputField name="СчетУчетаДебиторскойЗадолженности" id="283">
+					<DataPath>СчетУчетаДебиторскойЗадолженности</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаДебиторскойЗадолженностиКонтекстноеМеню" id="284"/>
+					<ExtendedTooltip name="СчетУчетаДебиторскойЗадолженностиРасширеннаяПодсказка" id="285"/>
+				</InputField>
+				<InputField name="СчетУчетаКредиторскойЗадолженности" id="286">
+					<DataPath>СчетУчетаКредиторскойЗадолженности</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаКредиторскойЗадолженностиКонтекстноеМеню" id="287"/>
+					<ExtendedTooltip name="СчетУчетаКредиторскойЗадолженностиРасширеннаяПодсказка" id="288"/>
+				</InputField>
+				<InputField name="СчетУчетаРасходов" id="280">
+					<DataPath>СчетУчетаРасходов</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаРасходовКонтекстноеМеню" id="281"/>
+					<ExtendedTooltip name="СчетУчетаРасходовРасширеннаяПодсказка" id="282"/>
+				</InputField>
+				<InputField name="СчетРасходовОДВНПеня" id="363">
+					<DataPath>СчетРасходовОДВНПеня</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счет расходов ОД, ВН, Пеня</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетРасходовОДВНПеняКонтекстноеМеню" id="364"/>
+					<ExtendedTooltip name="СчетРасходовОДВНПеняРасширеннаяПодсказка" id="365"/>
+				</InputField>
+				<InputField name="СчетУчета" id="298">
+					<DataPath>СчетУчета</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаКонтекстноеМеню" id="299"/>
+					<ExtendedTooltip name="СчетУчетаРасширеннаяПодсказка" id="300"/>
+				</InputField>
+				<InputField name="СчетРасчетов" id="292">
+					<DataPath>СчетРасчетов</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетРасчетовКонтекстноеМеню" id="293"/>
+					<ExtendedTooltip name="СчетРасчетовРасширеннаяПодсказка" id="294"/>
+				</InputField>
+				<InputField name="СчетАмортизации" id="295">
+					<DataPath>СчетАмортизации</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетАмортизацииКонтекстноеМеню" id="296"/>
+					<ExtendedTooltip name="СчетАмортизацииРасширеннаяПодсказка" id="297"/>
+				</InputField>
+				<InputField name="СчетУчетаДоходов" id="289">
+					<DataPath>СчетУчетаДоходов</DataPath>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаДоходовКонтекстноеМеню" id="290"/>
+					<ExtendedTooltip name="СчетУчетаДоходовРасширеннаяПодсказка" id="291"/>
+				</InputField>
+				<InputField name="СчетСписанияОДПоМошенникам" id="313">
+					<DataPath>СчетСписанияОДПоМошенникам</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетСписанияОДПоМошенникамКонтекстноеМеню" id="314"/>
+					<ExtendedTooltip name="СчетСписанияОДПоМошенникамРасширеннаяПодсказка" id="315"/>
+				</InputField>
+				<InputField name="СчетДоходов" id="316">
+					<DataPath>СчетДоходов</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетДоходовКонтекстноеМеню" id="317"/>
+					<ExtendedTooltip name="СчетДоходовРасширеннаяПодсказка" id="318"/>
+				</InputField>
+				<InputField name="СчетУчетаАктивов" id="348">
+					<DataPath>СчетУчетаАктивов</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетУчетаАктивовКонтекстноеМеню" id="349"/>
+					<ExtendedTooltip name="СчетУчетаАктивовРасширеннаяПодсказка" id="350"/>
+				</InputField>
+				<InputField name="СчетДоходовПени" id="319">
+					<DataPath>СчетДоходовПени</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетДоходовПениКонтекстноеМеню" id="320"/>
+					<ExtendedTooltip name="СчетДоходовПениРасширеннаяПодсказка" id="321"/>
+				</InputField>
+				<InputField name="СчетРезервовПоМедиации" id="354">
+					<DataPath>СчетРезервовПоМедиации</DataPath>
+					<Visible>false</Visible>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СчетРезервовПоМедиацииКонтекстноеМеню" id="355"/>
+					<ExtendedTooltip name="СчетРезервовПоМедиацииРасширеннаяПодсказка" id="356"/>
+				</InputField>
+				<InputField name="СтатьяРасходовОДВНПеня" id="360">
+					<DataPath>СтатьяРасходовОДВНПеня</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статья расходов ОД, ВН, Пеня</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СтатьяРасходовОДВНПеняКонтекстноеМеню" id="361"/>
+					<ExtendedTooltip name="СтатьяРасходовОДВНПеняРасширеннаяПодсказка" id="362"/>
+				</InputField>
+				<InputField name="СтатьяРасходов" id="339">
+					<DataPath>СтатьяРасходов</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статья расходов ГП, Медиация</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<BackColor>#FFFFE9</BackColor>
+					<ContextMenu name="СтатьяРасходовКонтекстноеМеню" id="340"/>
+					<ExtendedTooltip name="СтатьяРасходовРасширеннаяПодсказка" id="341"/>
+				</InputField>
+				<UsualGroup name="ГруппаЗабалансовыеСчета" id="328">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Забалансовые счета</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа забалансовые счета</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="ГруппаЗабалансовыеСчетаРасширеннаяПодсказка" id="329"/>
+					<ChildItems>
+						<InputField name="СчетЗабалансаПоОД" id="330">
+							<DataPath>СчетЗабалансаПоОД</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>#FFFFE9</BackColor>
+							<ContextMenu name="СчетЗабалансаПоОДКонтекстноеМеню" id="331"/>
+							<ExtendedTooltip name="СчетЗабалансаПоОДРасширеннаяПодсказка" id="332"/>
+						</InputField>
+						<InputField name="СчетЗабалансаПоВН" id="333">
+							<DataPath>СчетЗабалансаПоВН</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>#FFFFE9</BackColor>
+							<ContextMenu name="СчетЗабалансаПоВНКонтекстноеМеню" id="334"/>
+							<ExtendedTooltip name="СчетЗабалансаПоВНРасширеннаяПодсказка" id="335"/>
+						</InputField>
+						<InputField name="СчетЗабалансаПоПене" id="336">
+							<DataPath>СчетЗабалансаПоПене</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>#FFFFE9</BackColor>
+							<ContextMenu name="СчетЗабалансаПоПенеКонтекстноеМеню" id="337"/>
+							<ExtendedTooltip name="СчетЗабалансаПоПенеРасширеннаяПодсказка" id="338"/>
+						</InputField>
+						<InputField name="СчетЗабалансаПоГоспошлине" id="325">
+							<DataPath>СчетЗабалансаПоГоспошлине</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>#FFFFE9</BackColor>
+							<ContextMenu name="СчетЗабалансаПоГоспошлинеКонтекстноеМеню" id="326"/>
+							<ExtendedTooltip name="СчетЗабалансаПоГоспошлинеРасширеннаяПодсказка" id="327"/>
+						</InputField>
+						<InputField name="СчетЗабалансаПоМедиации" id="357">
+							<DataPath>СчетЗабалансаПоМедиации</DataPath>
+							<Visible>false</Visible>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<BackColor>#FFFFE9</BackColor>
+							<ContextMenu name="СчетЗабалансаПоМедиацииКонтекстноеМеню" id="358"/>
+							<ExtendedTooltip name="СчетЗабалансаПоМедиацииРасширеннаяПодсказка" id="359"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРазницыСтоимостиТоваров" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Списание разницы стоимости возврата и фактической стоимости товаров</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа разницы стоимости товаров</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<ExtendedTooltip name="ГруппаРазницыСтоимостиТоваровРасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСписанияРазницыСебестоимостиБУ" id="18">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа списания разницы себестоимости БУ</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа списания разницы себестоимости БУ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>50</Width>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСписанияРазницыСебестоимостиБУРасширеннаяПодсказка" id="19"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСчетСписанияРазницыСебестоимостиБУ" id="90">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Счет списания (БУ)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа счет списания разницы себестоимости БУ</v8:content>
+								</v8:item>
+							</ToolTip>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ChildItemsWidth>LeftNarrow</ChildItemsWidth>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСчетСписанияРазницыСебестоимостиБУРасширеннаяПодсказка" id="91"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаСчетОтнесенияСебестоимостиБУ" id="96">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа счет отнесения себестоимости БУ</v8:content>
+										</v8:item>
+									</Title>
+									<Width>50</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСчетОтнесенияСебестоимостиБУРасширеннаяПодсказка" id="97"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияСчетОтнесенияСебестоимостиБУ" id="98">
+											<Width>18</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Счет списания разницы в себестоимости (БУ):</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияСчетОтнесенияСебестоимостиБУКонтекстноеМеню" id="99"/>
+											<ExtendedTooltip name="ДекорацияСчетОтнесенияСебестоимостиБУРасширеннаяПодсказка" id="100"/>
+										</LabelDecoration>
+										<InputField name="СчетОтнесенияСебестоимостиБУ" id="155">
+											<DataPath>СчетОтнесенияСебестоимостиБУ</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>18</MaxWidth>
+											<BackColor>#FFFFE9</BackColor>
+											<ContextMenu name="СчетОтнесенияСебестоимостиБУКонтекстноеМеню" id="156"/>
+											<ExtendedTooltip name="СчетОтнесенияСебестоимостиБУРасширеннаяПодсказка" id="157"/>
+											<Events>
+												<Event name="OnChange">СчетОтнесенияСебестоимостиБУПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаБУ1" id="264">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа б у1</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа б у1</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаБУ1РасширеннаяПодсказка" id="265"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаСубконтоОтнесенияСебестоимостиБУ1" id="104">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа субконто отнесения себестоимости б у1</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСубконтоОтнесенияСебестоимостиБУ1РасширеннаяПодсказка" id="105"/>
+											<ChildItems>
+												<LabelField name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ1" id="137">
+													<DataPath>ЗаголовокСубконтоОтнесенияСебестоимостиБУ1</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>18</MaxWidth>
+													<ContextMenu name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ1КонтекстноеМеню" id="138"/>
+													<ExtendedTooltip name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ1РасширеннаяПодсказка" id="139"/>
+												</LabelField>
+												<InputField name="СубконтоОтнесенияСебестоимостиБУ1" id="146">
+													<DataPath>СубконтоОтнесенияСебестоимостиБУ1</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>18</MaxWidth>
+													<ClearButton>true</ClearButton>
+													<BackColor>#FFFFE9</BackColor>
+													<TypeLink>
+														<xr:DataPath>СчетОтнесенияСебестоимостиБУ</xr:DataPath>
+														<xr:LinkItem>1</xr:LinkItem>
+													</TypeLink>
+													<ContextMenu name="СубконтоОтнесенияСебестоимостиБУ1КонтекстноеМеню" id="147"/>
+													<ExtendedTooltip name="СубконтоОтнесенияСебестоимостиБУ1РасширеннаяПодсказка" id="148"/>
+													<Events>
+														<Event name="OnChange">СубконтоОтнесенияСебестоимостиБУ1ПриИзменении</Event>
+														<Event name="StartChoice">СубконтоОтнесенияСебестоимостиБУ1НачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<LabelDecoration name="ДекорацияСубконтоОтнесенияСебестоимостиБУ1" id="112">
+													<Visible>false</Visible>
+													<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;из свойств номенклатуры&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияСубконтоОтнесенияСебестоимостиБУ1КонтекстноеМеню" id="113"/>
+													<ExtendedTooltip name="ДекорацияСубконтоОтнесенияСебестоимостиБУ1РасширеннаяПодсказка" id="114"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаСубконтоОтнесенияСебестоимостиБУ2" id="115">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа субконто отнесения себестоимости б у1</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСубконтоОтнесенияСебестоимостиБУ2РасширеннаяПодсказка" id="116"/>
+											<ChildItems>
+												<LabelField name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ2" id="140">
+													<DataPath>ЗаголовокСубконтоОтнесенияСебестоимостиБУ2</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>18</MaxWidth>
+													<ContextMenu name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ2КонтекстноеМеню" id="141"/>
+													<ExtendedTooltip name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ2РасширеннаяПодсказка" id="142"/>
+												</LabelField>
+												<InputField name="СубконтоОтнесенияСебестоимостиБУ2" id="149">
+													<DataPath>СубконтоОтнесенияСебестоимостиБУ2</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>18</MaxWidth>
+													<ClearButton>true</ClearButton>
+													<BackColor>#FFFFE9</BackColor>
+													<TypeLink>
+														<xr:DataPath>СчетОтнесенияСебестоимостиБУ</xr:DataPath>
+														<xr:LinkItem>2</xr:LinkItem>
+													</TypeLink>
+													<ContextMenu name="СубконтоОтнесенияСебестоимостиБУ2КонтекстноеМеню" id="150"/>
+													<ExtendedTooltip name="СубконтоОтнесенияСебестоимостиБУ2РасширеннаяПодсказка" id="151"/>
+													<Events>
+														<Event name="OnChange">СубконтоОтнесенияСебестоимостиБУ2ПриИзменении</Event>
+														<Event name="StartChoice">СубконтоОтнесенияСебестоимостиБУ2НачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<LabelDecoration name="ДекорацияСубконтоОтнесенияСебестоимостиБУ2" id="123">
+													<Visible>false</Visible>
+													<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;из свойств номенклатуры&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияСубконтоОтнесенияСебестоимостиБУ2КонтекстноеМеню" id="124"/>
+													<ExtendedTooltip name="ДекорацияСубконтоОтнесенияСебестоимостиБУ2РасширеннаяПодсказка" id="125"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаСубконтоОтнесенияСебестоимостиБУ3" id="126">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа субконто отнесения себестоимости б у1</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСубконтоОтнесенияСебестоимостиБУ3РасширеннаяПодсказка" id="127"/>
+											<ChildItems>
+												<LabelField name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ3" id="143">
+													<DataPath>ЗаголовокСубконтоОтнесенияСебестоимостиБУ3</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>18</MaxWidth>
+													<ContextMenu name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ3КонтекстноеМеню" id="144"/>
+													<ExtendedTooltip name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ3РасширеннаяПодсказка" id="145"/>
+												</LabelField>
+												<InputField name="СубконтоОтнесенияСебестоимостиБУ3" id="152">
+													<DataPath>СубконтоОтнесенияСебестоимостиБУ3</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>18</MaxWidth>
+													<ClearButton>true</ClearButton>
+													<BackColor>#FFFFE9</BackColor>
+													<TypeLink>
+														<xr:DataPath>СчетОтнесенияСебестоимостиБУ</xr:DataPath>
+														<xr:LinkItem>3</xr:LinkItem>
+													</TypeLink>
+													<ContextMenu name="СубконтоОтнесенияСебестоимостиБУ3КонтекстноеМеню" id="153"/>
+													<ExtendedTooltip name="СубконтоОтнесенияСебестоимостиБУ3РасширеннаяПодсказка" id="154"/>
+													<Events>
+														<Event name="OnChange">СубконтоОтнесенияСебестоимостиБУ3ПриИзменении</Event>
+														<Event name="StartChoice">СубконтоОтнесенияСебестоимостиБУ3НачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<LabelDecoration name="ДекорацияСубконтоОтнесенияСебестоимостиБУ3" id="134">
+													<Visible>false</Visible>
+													<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;из свойств номенклатуры&gt;</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияСубконтоОтнесенияСебестоимостиБУ3КонтекстноеМеню" id="135"/>
+													<ExtendedTooltip name="ДекорацияСубконтоОтнесенияСебестоимостиБУ3РасширеннаяПодсказка" id="136"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СчетУчетаРасчетовСКонтрагентом" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов с контрагентом</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоАвансам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по авансам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗначенияПриОткрытии" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения при открытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ЗначенияПриЗакрытии" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значения при закрытии</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоВозвратам" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по возвратам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетОтнесенияСебестоимостиНУ" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет отнесения себестоимости НУ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ЗаголовокСубконтоОтнесенияСебестоимостиНУ1" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок субконто отнесения себестоимости н у1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокСубконтоОтнесенияСебестоимостиНУ2" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок субконто отнесения себестоимости н у2</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокСубконтоОтнесенияСебестоимостиНУ3" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок субконто отнесения себестоимости н у3</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетОтнесенияСебестоимостиБУ" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет отнесения себестоимости БУ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ1" id="15">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ2" id="16">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокСубконтоОтнесенияСебестоимостиБУ3" id="17">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СубконтоОтнесенияСебестоимостиБУ1" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Субконто (БУ) 1</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.ВидыСубконтоХозрасчетные</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СубконтоОтнесенияСебестоимостиБУ2" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Субконто (БУ) 2</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.ВидыСубконтоХозрасчетные</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СубконтоОтнесенияСебестоимостиБУ3" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Субконто (БУ) 3</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.ВидыСубконтоХозрасчетные</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатьяДвиженияДенежныхСредствПрочее" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья движения денежных средств прочее</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтатьиДвиженияДенежныхСредств</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Организация" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтруктурноеПодразделениеОтправитель" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структурное подразделение отправитель</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоказыватьВДокументахСчетаУчета" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать в документах счета учета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидимостьНалоговогоУчета" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Видимость налогового учета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтруктурноеПодразделение" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Структурное подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоОД" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по ОД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоПене" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по пене</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоГоспошлине" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по госпошлине</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоВознаграждению" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по вознаграждению</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаДебиторскойЗадолженности" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета дебиторской задолженности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасходов" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расходов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаКредиторскойЗадолженности" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета кредиторской задолженности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаДоходов" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета доходов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетРасчетов" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет расчетов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетАмортизации" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет амортизации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчета" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетРасходов" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет расходов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетаРезервовОДВознаграждения" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счета резервов по ОД и Вознаграждению</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетРезервовПоПене" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет резервов по пене</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетРезервовПоГоспошилне" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет резервов по гос.пошлине</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетСписанияОДПоМошенникам" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет списания ОД по мошенникам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетДоходов" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет доходов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетДоходовПени" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет доходов пени</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетЗабалансаПоПене" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет забаланса по Пене</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетЗабалансаПоГоспошлине" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет забаланса по Госпошлине</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетЗабалансаПоОД" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет забаланса по ОД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетЗабалансаПоВН" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет забаланса по ВН</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СтатьяРасходов" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья расходов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтатьиЗатрат</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоПросрочОД" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по просроченному ОД</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоПросрочВознаграждению" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по просроченному вознаграждению</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаАктивов" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета активов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетУчетаРасчетовПоМедиации" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет учета расчетов по медиации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетРезервовПоМедиации" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет резервов по медиации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетЗабалансаПоМедиации" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет забаланса по медиации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+		<Attribute name="СчетРасходовОДВНПеня" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет расходов ОДВНПеня</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатьяРасходовОДВНПеня" id="56">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья расходов ОДВНПеня</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтатьиЗатрат</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОК" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОК</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Отмена" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отмена</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ТолькоПросмотр">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

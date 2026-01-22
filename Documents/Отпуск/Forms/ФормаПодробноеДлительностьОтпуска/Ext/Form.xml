@@ -1,0 +1,876 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Расчет продолжительности отпуска</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Ta'til davomiyligini hisoblash</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаOK" id="53">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.OK</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Записать</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Yozish</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаOKРасширеннаяПодсказка" id="54"/>
+			</Button>
+			<Button name="ФормаОтмена" id="55">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Отмена</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Закрыть</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Yopish</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="56"/>
+			</Button>
+			<Button name="ФормаОбщаяКомандаИсторияИзменений" id="70">
+				<Type>CommandBarButton</Type>
+				<CommandName>CommonCommand.ИсторияИзменений</CommandName>
+				<DataPath>Объект.Ref</DataPath>
+				<ExtendedTooltip name="ФормаОбщаяКомандаИсторияИзмененийРасширеннаяПодсказка" id="71"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаПериоды" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обрабатываемый период</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qayta ishlanayotgan davr</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа периоды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh davrlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Даврлар гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаПериодыРасширеннаяПодсказка" id="42"/>
+			<ChildItems>
+				<InputField name="ОбъектДатаНачалаОтработанногоПериода" id="35">
+					<DataPath>Объект.ДатаНачалаОтработанногоПериода</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>с</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>dan</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Билан</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОбъектДатаНачалаОтработанногоПериодаКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ОбъектДатаНачалаОтработанногоПериодаРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ОбъектДатаКонцаОтработанногоПериода" id="38">
+					<DataPath>Объект.ДатаКонцаОтработанногоПериода</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>по</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>bo'yicha</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>-</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОбъектДатаКонцаОтработанногоПериодаКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ОбъектДатаКонцаОтработанногоПериодаРасширеннаяПодсказка" id="40"/>
+					<Events>
+						<Event name="OnChange">ДатаНачалаОсновногоОтпускаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ОбъектКоличествоДнейОсновногоОтпуска" id="50">
+					<DataPath>Объект.КоличествоДнейОсновногоОтпуска</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Длительность отпуска</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ta'til davomiyligi</v8:content>
+						</v8:item>
+					</Title>
+					<EditFormat>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=0</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>ЧДЦ=0</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ЧДЦ=0</v8:content>
+						</v8:item>
+					</EditFormat>
+					<ContextMenu name="ОбъектКоличествоДнейОсновногоОтпускаКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ОбъектКоличествоДнейОсновногоОтпускаРасширеннаяПодсказка" id="52"/>
+					<Events>
+						<Event name="OnChange">ОбъектКоличествоДнейОсновногоОтпускаПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ОсновнойОтпуск" id="59">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основной отпуск</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Asosiy mehnat ta'tili</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОсновнойОтпускExtendedTooltip" id="60"/>
+			<ChildItems>
+				<InputField name="ДатаНачалаОсновногоОтпуска" id="61">
+					<DataPath>Объект.ДатаНачалаОсновногоОтпуска</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отпуск с</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ta'til dan</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаНачалаОсновногоОтпускаКонтекстноеМеню" id="62"/>
+					<ExtendedTooltip name="ДатаНачалаОсновногоОтпускаExtendedTooltip" id="63"/>
+					<Events>
+						<Event name="OnChange">ДатаНачалаОсновногоОтпускаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДатаОкончанияОсновногоОтпуска" id="64">
+					<DataPath>Объект.ДатаОкончанияОсновногоОтпуска</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>по</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>bo'yicha</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>-</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаОкончанияОсновногоОтпускаКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="ДатаОкончанияОсновногоОтпускаExtendedTooltip" id="66"/>
+					<Events>
+						<Event name="OnChange">ДатаОкончанияОсновногоОтпускаПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ОбъектОтпускаЗаПериод" id="1">
+			<Footer>true</Footer>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ОтпускаЗаПериод</DataPath>
+			<BehaviorOnHorizontalCompression>HideItemsByImportance</BehaviorOnHorizontalCompression>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ОбъектОтпускаЗаПериодКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ОбъектОтпускаЗаПериодКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ЗаполнитьПериоды" id="45">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ЗаполнитьПериоды</CommandName>
+						<ExtendedTooltip name="ЗаполнитьПериодыРасширеннаяПодсказка" id="46"/>
+					</Button>
+					<Button name="ОбъектОтпускаЗаПериодРаспределитьОтпуск" id="57">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.РаспределитьОтпуск</CommandName>
+						<ExtendedTooltip name="ОбъектОтпускаЗаПериодРаспределитьОтпускРасширеннаяПодсказка" id="58"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ОбъектОтпускаЗаПериодРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ОбъектОтпускаЗаПериодСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ОбъектОтпускаЗаПериод</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОбъектОтпускаЗаПериодСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ОбъектОтпускаЗаПериодСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОбъектОтпускаЗаПериодСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ОбъектОтпускаЗаПериод</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОбъектОтпускаЗаПериодСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ОбъектОтпускаЗаПериодСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОбъектОтпускаЗаПериодУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ОбъектОтпускаЗаПериод</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОбъектОтпускаЗаПериодУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ОбъектОтпускаЗаПериодУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">ОбъектОтпускаЗаПериодВыбор</Event>
+				<Event name="OnChange">ОбъектОтпускаЗаПериодПриИзменении</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ОбъектОтпускаЗаПериодНомерСтроки" id="14">
+					<DataPath>Объект.ОтпускаЗаПериод.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>3</Width>
+					<MaxWidth>3</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ОбъектОтпускаЗаПериодНомерСтрокиКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодНомерСтрокиРасширеннаяПодсказка" id="16"/>
+				</LabelField>
+				<ColumnGroup name="ОбъектОтпускаЗаПериодГруппа1" id="43">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отработанный период</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ishlangan davr</v8:content>
+						</v8:item>
+					</Title>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодГруппа1РасширеннаяПодсказка" id="44"/>
+					<ChildItems>
+						<InputField name="ОбъектОтпускаЗаПериодПериодНачало" id="17">
+							<DataPath>Объект.ОтпускаЗаПериод.ПериодНачало</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>с</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>dan</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Билан</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>8</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДФ=dd.MM.yyyy</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ДФ=дд.ММ.йййй</v8:content>
+								</v8:item>
+							</Format>
+							<EditFormat>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДФ=dd.MM.yyyy</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ДФ=дд.ММ.йййй</v8:content>
+								</v8:item>
+							</EditFormat>
+							<ContextMenu name="ОбъектОтпускаЗаПериодПериодНачалоКонтекстноеМеню" id="18"/>
+							<ExtendedTooltip name="ОбъектОтпускаЗаПериодПериодНачалоРасширеннаяПодсказка" id="19"/>
+						</InputField>
+						<InputField name="ОбъектОтпускаЗаПериодПериодКонец" id="20">
+							<DataPath>Объект.ОтпускаЗаПериод.ПериодКонец</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>по</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>bo'yicha</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>-</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>8</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДФ=dd.MM.yyyy</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ДФ=дд.ММ.йййй</v8:content>
+								</v8:item>
+							</Format>
+							<EditFormat>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДФ=dd.MM.yyyy</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ДФ=дд.ММ.йййй</v8:content>
+								</v8:item>
+							</EditFormat>
+							<ContextMenu name="ОбъектОтпускаЗаПериодПериодКонецКонтекстноеМеню" id="21"/>
+							<ExtendedTooltip name="ОбъектОтпускаЗаПериодПериодКонецРасширеннаяПодсказка" id="22"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ОбъектОтпускаЗаПериодГруппа2" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Норма отпуска</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Chiqarish me'yori</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодГруппа2РасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<InputField name="ОбъектОтпускаЗаПериодДнейОтпускаПоНорме" id="23">
+							<DataPath>Объект.ОтпускаЗаПериод.ДнейОтпускаПоНорме</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Норма отпуска</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Chiqarish me'yori</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ShowInHeader>false</ShowInHeader>
+							<FooterDataPath>Объект.ОтпускаЗаПериод.TotalДнейОтпускаПоНорме</FooterDataPath>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="ОбъектОтпускаЗаПериодДнейОтпускаПоНормеКонтекстноеМеню" id="24"/>
+							<ExtendedTooltip name="ОбъектОтпускаЗаПериодДнейОтпускаПоНормеРасширеннаяПодсказка" id="25"/>
+						</InputField>
+						<LabelField name="ОбъектОтпускаЗаПериодПодсказка" id="83">
+							<DataPath>Объект.ОтпускаЗаПериод.Подсказка</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CellHyperlink>true</CellHyperlink>
+							<ShowInHeader>false</ShowInHeader>
+							<ShowInFooter>false</ShowInFooter>
+							<Width>1</Width>
+							<TextColor>style:ГиперссылкаЦвет</TextColor>
+							<ContextMenu name="ОбъектОтпускаЗаПериодПодсказкаКонтекстноеМеню" id="84"/>
+							<ExtendedTooltip name="ОбъектОтпускаЗаПериодПодсказкаРасширеннаяПодсказка" id="85"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ОбъектОтпускаЗаПериодДнейДополнительногоОтпускаПоНорме" id="72">
+					<DataPath>Объект.ОтпускаЗаПериод.ДнейДопОтпускаПоНорме</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Норма доп отпуска</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qo'shimcha mehnat ta'tili normasi</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОбъектОтпускаЗаПериодДнейДополнительногоОтпускаПоНормеКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодДнейДополнительногоОтпускаПоНормеРасширеннаяПодсказка" id="74"/>
+				</InputField>
+				<InputField name="ОбъектОтпускаЗаПериодДнейОтпускаПредоставленныхРанее" id="26">
+					<DataPath>Объект.ОтпускаЗаПериод.ДнейОтпускаПредоставленныхРанее</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прошлые отпуска</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>O'tgan ta'tillar</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.ОтпускаЗаПериод.TotalДнейОтпускаПредоставленныхРанее</FooterDataPath>
+					<MaxWidth>3</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ОбъектОтпускаЗаПериодДнейОтпускаПредоставленныхРанееКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодДнейОтпускаПредоставленныхРанееРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ОбъектОтпускаЗаПериодДнейОтпускаПредоставляемые" id="29">
+					<DataPath>Объект.ОтпускаЗаПериод.ДнейОтпускаПредоставляемые</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отпуск в этом документе</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ushbu hujjatda ta'til</v8:content>
+						</v8:item>
+					</Title>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.ОтпускаЗаПериод.TotalДнейОтпускаПредоставляемые</FooterDataPath>
+					<Width>3</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>3</MaxWidth>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ОбъектОтпускаЗаПериодДнейОтпускаПредоставляемыеКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодДнейОтпускаПредоставляемыеРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ОбъектОтпускаЗаПериодДнейДопОтпускаПредоставляемые" id="75">
+					<DataPath>Объект.ОтпускаЗаПериод.ДнейДопОтпускаПредоставляемые</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>в т.ч. доп отпуска</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>sh.j. qoʻshimcha ta'tillar</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.ОтпускаЗаПериод.TotalДнейДопОтпускаПредоставляемые</FooterDataPath>
+					<ContextMenu name="ОбъектОтпускаЗаПериодДнейДопОтпускаПредоставляемыеКонтекстноеМеню" id="76"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодДнейДопОтпускаПредоставляемыеРасширеннаяПодсказка" id="77"/>
+				</InputField>
+				<InputField name="ОбъектОтпускаЗаПериодДнейПродленияПериода" id="32">
+					<DataPath>Объект.ОтпускаЗаПериод.ДнейПродленияПериода</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дней смещения периода</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Davr siljishi kunlari</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОбъектОтпускаЗаПериодДнейПродленияПериодаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодДнейПродленияПериодаРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ОбъектОтпускаЗаПериодПустаяКолонка" id="67">
+					<DataPath>Объект.ОтпускаЗаПериод.ПустаяКолонка</DataPath>
+					<Enabled>false</Enabled>
+					<ReadOnly>true</ReadOnly>
+					<TitleLocation>None</TitleLocation>
+					<ContextMenu name="ОбъектОтпускаЗаПериодПустаяКолонкаКонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="ОбъектОтпускаЗаПериодПустаяКолонкаРасширеннаяПодсказка" id="69"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объект</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ob'ekt</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Объект</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentObject.Отпуск</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.DeletionMark</Field>
+				<Field>Объект.Number</Field>
+				<Field>Объект.Posted</Field>
+				<Field>Объект.RegisterRecords</Field>
+				<Field>Объект.ДолжностьРуководителя</Field>
+				<Field>Объект.Комментарий</Field>
+				<Field>Объект.КонецПериодаЗаКоторыйПредоставляетсяОтпуск</Field>
+				<Field>Объект.НачалоПериодаЗаКоторыйПредоставляетсяОтпуск</Field>
+				<Field>Объект.Основание</Field>
+				<Field>Объект.Ответственный</Field>
+				<Field>Объект.Руководитель</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.Начисления">
+					<Column name="Отступ" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Отступ</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Otstup</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Чегирма</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Объект.ОтпускаЗаПериод">
+					<Column name="ПустаяКолонка" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Пустая колонка</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Bo'sh ustun</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="Подсказка" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подсказка</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Ko'rsatma</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="АдресВХранилище" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес в хранилище</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Saqlash joyidagi manzil</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сақлаш манзили</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторВладельца" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор владельца</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Egasi identifikatori</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Дата" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sana</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сана</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоКомпенсацияОтпуска" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это компенсация отпуска</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bu ta'til kompensatsiyasi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстОшибки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст ошибки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xato matni</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НеОкруглятьДниКомпенсацииЗаНеиспользованныйОтпуск" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не округлять дни компенсации за неиспользованный отпуск</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Foydalanilmagan ta'til uchun kompensatsiya kunlarini o'ramaslik</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СсылкаНаОбъект" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ссылка на объект</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Obyektga havola</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.Отпуск</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьПериоды" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить периоды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Davrlarni to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить периоды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Davrlarni to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПериоды</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="OK" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>OK</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>OK</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>OK</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>OK</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>OK</Action>
+		</Command>
+		<Command name="Отмена" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bekor qilish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бекор қилиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bekor qilish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бекор қилиш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отмена</Action>
+		</Command>
+		<Command name="РаспределитьОтпуск" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Распределить отпуск</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ta'tilni taqsimlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Распределить отпуск</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ta'tilni taqsimlash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаспределитьОтпуск</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+</Form>

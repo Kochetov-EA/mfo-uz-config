@@ -1,0 +1,516 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Организация" id="1">
+			<DataPath>Организация</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="ПериодОстатков" id="4">
+			<DataPath>ПериодОстатков</DataPath>
+			<ContextMenu name="ПериодОстатковКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ПериодОстатковРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ДокументПоступления" id="7">
+			<DataPath>ДокументПоступления</DataPath>
+			<ContextMenu name="ДокументПоступленияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДокументПоступленияРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ДокументПоступленияПриИзменении</Event>
+				<Event name="StartChoice">ДокументПоступленияНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<Pages name="ГруппаСтраницы" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<Page name="ГруппаНоменклатура" id="44">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаНоменклатураРасширеннаяПодсказка" id="45"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНоменклатураКоманды" id="54">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номенклатура команды</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номенклатура команды</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНоменклатураКомандыРасширеннаяПодсказка" id="55"/>
+							<ChildItems>
+								<Button name="Добавить" id="56">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.Add</CommandName>
+									<ExtendedTooltip name="ДобавитьРасширеннаяПодсказка" id="57"/>
+								</Button>
+								<Button name="Скопировать" id="58">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.Copy</CommandName>
+									<ExtendedTooltip name="СкопироватьРасширеннаяПодсказка" id="59"/>
+								</Button>
+								<Button name="Изменить" id="60">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.Change</CommandName>
+									<ExtendedTooltip name="ИзменитьРасширеннаяПодсказка" id="61"/>
+								</Button>
+								<Button name="Удалить" id="62">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.Delete</CommandName>
+									<ExtendedTooltip name="УдалитьРасширеннаяПодсказка" id="63"/>
+								</Button>
+								<Button name="ЗакончитьРедактирование" id="64">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.EndEdit</CommandName>
+									<ExtendedTooltip name="ЗакончитьРедактированиеРасширеннаяПодсказка" id="65"/>
+								</Button>
+								<Button name="ПереместитьВверх" id="66">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.MoveUp</CommandName>
+									<ExtendedTooltip name="ПереместитьВверхРасширеннаяПодсказка" id="67"/>
+								</Button>
+								<Button name="ПереместитьВниз" id="68">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.MoveDown</CommandName>
+									<ExtendedTooltip name="ПереместитьВнизРасширеннаяПодсказка" id="69"/>
+								</Button>
+								<Button name="СортироватьСписокПоВозрастанию" id="70">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.SortListAsc</CommandName>
+									<ExtendedTooltip name="СортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="71"/>
+								</Button>
+								<Button name="СортироватьСписокПоУбыванию" id="72">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.УдалитьНоменклатура.StandardCommand.SortListDesc</CommandName>
+									<ExtendedTooltip name="СортироватьСписокПоУбываниюРасширеннаяПодсказка" id="73"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ВыбраннаяНоменклатура" id="86">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ВыбраннаяНоменклатура</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВыбраннаяНоменклатураКонтекстноеМеню" id="87"/>
+							<AutoCommandBar name="ВыбраннаяНоменклатураКоманднаяПанель" id="88"/>
+							<ExtendedTooltip name="ВыбраннаяНоменклатураРасширеннаяПодсказка" id="89"/>
+							<SearchStringAddition name="ВыбраннаяНоменклатураСтрокаПоиска" id="90">
+								<AdditionSource>
+									<Item>ВыбраннаяНоменклатура</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВыбраннаяНоменклатураСтрокаПоискаКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="ВыбраннаяНоменклатураСтрокаПоискаРасширеннаяПодсказка" id="92"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВыбраннаяНоменклатураСостояниеПросмотра" id="93">
+								<AdditionSource>
+									<Item>ВыбраннаяНоменклатура</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВыбраннаяНоменклатураСостояниеПросмотраКонтекстноеМеню" id="94"/>
+								<ExtendedTooltip name="ВыбраннаяНоменклатураСостояниеПросмотраРасширеннаяПодсказка" id="95"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВыбраннаяНоменклатураУправлениеПоиском" id="96">
+								<AdditionSource>
+									<Item>ВыбраннаяНоменклатура</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВыбраннаяНоменклатураУправлениеПоискомКонтекстноеМеню" id="97"/>
+								<ExtendedTooltip name="ВыбраннаяНоменклатураУправлениеПоискомРасширеннаяПодсказка" id="98"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<CheckBoxField name="ВыбраннаяНоменклатураПометка" id="105">
+									<DataPath>ВыбраннаяНоменклатура.Пометка</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ВыбраннаяНоменклатураПометкаКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="ВыбраннаяНоменклатураПометкаРасширеннаяПодсказка" id="107"/>
+								</CheckBoxField>
+								<InputField name="ВыбраннаяНоменклатураНоменклатура" id="99">
+									<DataPath>ВыбраннаяНоменклатура.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВыбраннаяНоменклатураНоменклатураКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ВыбраннаяНоменклатураНоменклатураРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<InputField name="ВыбраннаяНоменклатураСерияНоменклатуры" id="102">
+									<DataPath>ВыбраннаяНоменклатура.СерияНоменклатуры</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВыбраннаяНоменклатураСерияНоменклатурыКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="ВыбраннаяНоменклатураСерияНоменклатурыРасширеннаяПодсказка" id="104"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<Table name="УдалитьНоменклатура" id="10">
+							<Representation>List</Representation>
+							<Visible>false</Visible>
+							<Header>false</Header>
+							<VerticalLines>false</VerticalLines>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>УдалитьНоменклатура</DataPath>
+							<RowPictureDataPath>УдалитьНоменклатура.Picture</RowPictureDataPath>
+							<ContextMenu name="УдалитьНоменклатураКонтекстноеМеню" id="11"/>
+							<AutoCommandBar name="УдалитьНоменклатураКоманднаяПанель" id="12">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="УдалитьНоменклатураРасширеннаяПодсказка" id="13"/>
+							<SearchStringAddition name="УдалитьНоменклатураСтрокаПоиска" id="14">
+								<AdditionSource>
+									<Item>УдалитьНоменклатура</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УдалитьНоменклатураСтрокаПоискаКонтекстноеМеню" id="15"/>
+								<ExtendedTooltip name="УдалитьНоменклатураСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="УдалитьНоменклатураСостояниеПросмотра" id="17">
+								<AdditionSource>
+									<Item>УдалитьНоменклатура</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УдалитьНоменклатураСостояниеПросмотраКонтекстноеМеню" id="18"/>
+								<ExtendedTooltip name="УдалитьНоменклатураСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="УдалитьНоменклатураУправлениеПоиском" id="20">
+								<AdditionSource>
+									<Item>УдалитьНоменклатура</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="УдалитьНоменклатураУправлениеПоискомКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="УдалитьНоменклатураУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="НоменклатураЗначение" id="23">
+									<DataPath>УдалитьНоменклатура.Value</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НоменклатураЗначениеКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="НоменклатураЗначениеРасширеннаяПодсказка" id="25"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСклады" id="46">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склады</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСкладыРасширеннаяПодсказка" id="47"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСкладыКоманды" id="52">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа склады команды</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа склады команды</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСкладыКомандыРасширеннаяПодсказка" id="53"/>
+							<ChildItems>
+								<Button name="УстановитьФлажки" id="48">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.Склады.StandardCommand.CheckAll</CommandName>
+									<ExtendedTooltip name="УстановитьФлажкиРасширеннаяПодсказка" id="49"/>
+								</Button>
+								<Button name="СнятьФлажки" id="50">
+									<Type>UsualButton</Type>
+									<Representation>Picture</Representation>
+									<CommandName>Form.Item.Склады.StandardCommand.UncheckAll</CommandName>
+									<ExtendedTooltip name="СнятьФлажкиРасширеннаяПодсказка" id="51"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="Склады" id="26">
+							<Representation>List</Representation>
+							<Header>false</Header>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Склады</DataPath>
+							<RowPictureDataPath>Склады.Picture</RowPictureDataPath>
+							<ContextMenu name="СкладыКонтекстноеМеню" id="27"/>
+							<AutoCommandBar name="СкладыКоманднаяПанель" id="28">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СкладыРасширеннаяПодсказка" id="29"/>
+							<SearchStringAddition name="СкладыСтрокаПоиска" id="30">
+								<AdditionSource>
+									<Item>Склады</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СкладыСтрокаПоискаКонтекстноеМеню" id="31"/>
+								<ExtendedTooltip name="СкладыСтрокаПоискаРасширеннаяПодсказка" id="32"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СкладыСостояниеПросмотра" id="33">
+								<AdditionSource>
+									<Item>Склады</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СкладыСостояниеПросмотраКонтекстноеМеню" id="34"/>
+								<ExtendedTooltip name="СкладыСостояниеПросмотраРасширеннаяПодсказка" id="35"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СкладыУправлениеПоиском" id="36">
+								<AdditionSource>
+									<Item>Склады</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СкладыУправлениеПоискомКонтекстноеМеню" id="37"/>
+								<ExtendedTooltip name="СкладыУправлениеПоискомРасширеннаяПодсказка" id="38"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<CheckBoxField name="СкладыПометка" id="74">
+									<DataPath>Склады.Check</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СкладыПометкаКонтекстноеМеню" id="75"/>
+									<ExtendedTooltip name="СкладыПометкаРасширеннаяПодсказка" id="76"/>
+								</CheckBoxField>
+								<InputField name="СкладыЗначение" id="39">
+									<DataPath>Склады.Value</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СкладыЗначениеКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="СкладыЗначениеРасширеннаяПодсказка" id="41"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаКоманды" id="77">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="78"/>
+			<ChildItems>
+				<LabelDecoration name="ПустаяДекорация" id="79">
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ПустаяДекорацияКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="ПустаяДекорацияРасширеннаяПодсказка" id="81"/>
+				</LabelDecoration>
+				<Button name="КомандаЗаполнить" id="82">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.КомандаЗаполнить</CommandName>
+					<ExtendedTooltip name="КомандаЗаполнитьРасширеннаяПодсказка" id="83"/>
+				</Button>
+				<Button name="КомандаЗакрыть" id="84">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.КомандаЗакрыть</CommandName>
+					<ExtendedTooltip name="КомандаЗакрытьРасширеннаяПодсказка" id="85"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Организация" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодОстатков" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период остатков</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДокументПоступления" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Документ поступления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ПоступлениеТоваровУслугДоп</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УдалитьНоменклатура" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Склады" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склады</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыбраннаяНоменклатура" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Номенклатура" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номенклатура</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СерияНоменклатуры" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Серия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СерииТоваров</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Пометка" id="3">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаЗаполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаЗаполнить</Action>
+		</Command>
+		<Command name="КомандаЗакрыть" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаЗакрыть</Action>
+		</Command>
+	</Commands>
+</Form>

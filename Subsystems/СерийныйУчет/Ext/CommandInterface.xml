@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandsVisibility>
+		<Command name="Report.ОстаткиТоваровСерийныйУчет.Command.ОстаткиТоваров">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DataProcessor.GTD_ЖурналТаможенныхДеклараций.Command.GTD_ЖурналТаможенныхДекларацийДоп">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+			</Visibility>
+		</Command>
+		<Command name="DataProcessor.GTD_ЖурналТаможенныхДеклараций.StandardCommand.Open">
+			<Visibility>
+				<xr:Common>false</xr:Common>
+			</Visibility>
+		</Command>
+	</CommandsVisibility>
+	<CommandsPlacement>
+		<Command name="Report.ОстаткиТоваровСерийныйУчет.Command.ОстаткиТоваров">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+		<Command name="DataProcessor.GTD_ЖурналТаможенныхДеклараций.Command.GTD_ЖурналТаможенныхДекларацийДоп">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+			<Placement>Auto</Placement>
+		</Command>
+	</CommandsPlacement>
+	<CommandsOrder>
+		<Command name="Report.МатериальныйОтчетСводныйДоп.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ОстаткиТоваровСерийныйУчет.Command.ОстаткиТоваров">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ОстаткиТоваровПоСрокамГодности.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ОтчетПоДвижениюТоваровСУчетомБронирования.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ПродажиПоМедПредставителям.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.СравнительныйАнализПродажБазоваяЦена.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.СравнительныйАнализПродажСебестоимость.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="Report.ПрайсЛист.StandardCommand.Open">
+			<CommandGroup>ActionsPanelReports</CommandGroup>
+		</Command>
+		<Command name="DataProcessor.GTD_ЖурналТаможенныхДеклараций.Command.GTD_ЖурналТаможенныхДекларацийДоп">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
+		<Command name="DataProcessor.GTD_ЖурналТаможенныхДеклараций.StandardCommand.Open">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
+		<Command name="100:40c21fb8-3287-43c0-8af5-cfb78ac4dd55">
+			<CommandGroup>ActionsPanelTools</CommandGroup>
+		</Command>
+	</CommandsOrder>
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.СерийныйУчет.Subsystem.Покупки</Subsystem>
+		<Subsystem>Subsystem.СерийныйУчет.Subsystem.Продажи</Subsystem>
+		<Subsystem>Subsystem.СерийныйУчет.Subsystem.Производство</Subsystem>
+		<Subsystem>Subsystem.СерийныйУчет.Subsystem.Склад</Subsystem>
+		<Subsystem>Subsystem.СерийныйУчет.Subsystem.НачальныеОстатки</Subsystem>
+	</SubsystemsOrder>
+	<GroupsOrder>
+		<Group>CommandGroup.НовостиСервис</Group>
+		<Group>ActionsPanelReports</Group>
+		<Group>ActionsPanelTools</Group>
+	</GroupsOrder>
+</CommandInterface>

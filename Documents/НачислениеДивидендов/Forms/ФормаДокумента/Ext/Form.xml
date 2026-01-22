@@ -1,0 +1,813 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Начисление дивидендов</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Dividendlar hisoblash</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>Дивидендларни ҳисоблаш</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа2" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа2</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh2</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа2</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh2</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="54"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаШапкаЛево" id="58">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаЛевоРасширеннаяПодсказка" id="59"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерИДата" id="47">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер и дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam va sana</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер и дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam va sana</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерИДатаРасширеннаяПодсказка" id="48"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<MaxWidth>21</MaxWidth>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>dan</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>sana</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСчетов" id="49">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа счетов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Schyotlar guruhi</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа счетов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Schyotlar guruhi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСчетовРасширеннаяПодсказка" id="50"/>
+							<ChildItems>
+								<InputField name="СчетаУчетаНалога" id="7">
+									<DataPath>Объект.СчетаУчетаНалога</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<DropListButton>true</DropListButton>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДС</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДСНалоговогоАгента</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.РасчетыСБюджетом</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.Акцизы</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НалогНаИмущество</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.ЗемельныйНалог</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.ПрочиеНалогиИСборы</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="СчетаУчетаНалогаКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="СчетаУчетаНалогаРасширеннаяПодсказка" id="9"/>
+								</InputField>
+								<InputField name="СчетРасчетовКонтрагентов" id="10">
+									<DataPath>Объект.СчетРасчетовКонтрагентов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="СчетРасчетовКонтрагентовКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="СчетРасчетовКонтрагентовРасширеннаяПодсказка" id="12"/>
+								</InputField>
+								<InputField name="СчетУчетаПрибыли" id="13">
+									<DataPath>Объект.СчетУчетаПрибыли</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+									<ContextMenu name="СчетУчетаПрибылиКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="СчетУчетаПрибылиРасширеннаяПодсказка" id="15"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="ОтразитьВРегламентированномОтчете" id="114">
+							<DataPath>Объект.ОтразитьВРегламентированномОтчете</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОтразитьВРегламентированномОтчетеКонтекстноеМеню" id="115"/>
+							<ExtendedTooltip name="ОтразитьВРегламентированномОтчетеРасширеннаяПодсказка" id="116"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаШапкаПраво" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка право</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka pravo</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаПравоРасширеннаяПодсказка" id="61"/>
+					<ChildItems>
+						<InputField name="ВидОперации" id="91">
+							<DataPath>Объект.ВидОперации</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ВидОперацииКонтекстноеМеню" id="92"/>
+							<ExtendedTooltip name="ВидОперацииРасширеннаяПодсказка" id="93"/>
+						</InputField>
+						<InputField name="Организация" id="62">
+							<DataPath>Объект.Организация</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Организация</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tashkilot</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ташкилот</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="63"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="64"/>
+						</InputField>
+						<InputField name="Валюта" id="19">
+							<DataPath>Объект.Валюта</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="ВалютаКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ВалютаРасширеннаяПодсказка" id="21"/>
+							<Events>
+								<Event name="OnChange">ВалютаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<LabelField name="ЦеныИВалюта" id="82">
+							<DataPath>ЦеныИВалюта</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Валюта</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Valyuta</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Валюта</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:FormBackColor</TitleTextColor>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Редактировать цены и валюту</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Narxlar va valyutani tahrirlash</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Нарх ва валютани таҳрирлаш</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Hiperlink>true</Hiperlink>
+							<ContextMenu name="ЦеныИВалютаКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="ЦеныИВалютаExtendedTooltip" id="84"/>
+							<Events>
+								<Event name="Click">ЦеныИВалютаНажатие</Event>
+							</Events>
+						</LabelField>
+						<LabelDecoration name="НадписьКурс" id="77">
+							<Visible>false</Visible>
+							<Enabled>false</Enabled>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Курс валюты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Valyuta kursi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Валюта курси</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НадписьКурсКонтекстноеМеню" id="78"/>
+							<ExtendedTooltip name="НадписьКурсРасширеннаяПодсказка" id="79"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="СписокУчредителей" id="22">
+			<Representation>List</Representation>
+			<TitleLocation>Auto</TitleLocation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.СписокУчредителей</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокУчредителейКонтекстноеМеню" id="23"/>
+			<AutoCommandBar name="СписокУчредителейКоманднаяПанель" id="24">
+				<ChildItems>
+					<Button name="ЗаполнитьПоГруппеКонтрагентов" id="80">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ЗаполнитьПоГруппеКонтрагентов</CommandName>
+						<ExtendedTooltip name="ЗаполнитьПоГруппеКонтрагентовРасширеннаяПодсказка" id="81"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокУчредителейРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="СписокУчредителейСтрокаПоиска" id="26">
+				<AdditionSource>
+					<Item>СписокУчредителей</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУчредителейСтрокаПоискаКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="СписокУчредителейСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокУчредителейСостояниеПросмотра" id="29">
+				<AdditionSource>
+					<Item>СписокУчредителей</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУчредителейСостояниеПросмотраКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="СписокУчредителейСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУчредителейУправлениеПоиском" id="32">
+				<AdditionSource>
+					<Item>СписокУчредителей</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУчредителейУправлениеПоискомКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="СписокУчредителейУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">СписокУчредителейВыбор</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="СписокУчредителейНомерСтроки" id="35">
+					<DataPath>Объект.СписокУчредителей.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокУчредителейНомерСтрокиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="СписокУчредителейНомерСтрокиРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<InputField name="СписокУчредителейУчредители" id="38">
+					<DataPath>Объект.СписокУчредителей.Учредитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокУчредителейУчредителиКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="СписокУчредителейУчредителиРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="СписокУчредителейЮридическоеФизическоеЛицо" id="88">
+					<DataPath>Объект.СписокУчредителей.ЮридическоеФизическоеЛицо</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокУчредителейЮридическоеФизическоеЛицоКонтекстноеМеню" id="89"/>
+					<ExtendedTooltip name="СписокУчредителейЮридическоеФизическоеЛицоРасширеннаяПодсказка" id="90"/>
+				</InputField>
+				<InputField name="СписокУчредителейСуммаДохода" id="41">
+					<DataPath>Объект.СписокУчредителей.СуммаДохода</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокУчредителейСуммаДоходаКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="СписокУчредителейСуммаДоходаРасширеннаяПодсказка" id="43"/>
+					<Events>
+						<Event name="OnChange">СписокУчредителейСуммаДоходаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="СписокУчредителейСуммаНалога" id="44">
+					<DataPath>Объект.СписокУчредителей.СуммаНалога</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокУчредителейСуммаНалогаКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="СписокУчредителейСуммаНалогаРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="СписокУчредителейСтавка" id="85">
+					<DataPath>Объект.СписокУчредителей.Ставка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СписокУчредителейСтавкаКонтекстноеМеню" id="86"/>
+					<ExtendedTooltip name="СписокУчредителейСтавкаРасширеннаяПодсказка" id="87"/>
+					<Events>
+						<Event name="OnChange">СписокУчредителейСтавкаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="СписокУчредителейСчетаУчетаНалога" id="94">
+					<DataPath>Объект.СписокУчредителей.СчетаУчетаНалога</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДС</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДСНалоговогоАгента</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДФЛОплатаТруда</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДФЛДивидендыИПроценты</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДФЛПрочее</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НДФЛ_ИП</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.РасчетыСБюджетом</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.Акцизы</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.НалогНаИмущество</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.ЗемельныйНалог</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation/>
+								<Value xsi:type="xr:DesignTimeRef">ChartOfAccounts.Хозрасчетный.ПрочиеНалогиИСборы</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="СписокУчредителейСчетаУчетаНалогаКонтекстноеМеню" id="95"/>
+					<ExtendedTooltip name="СписокУчредителейСчетаУчетаНалогаРасширеннаяПодсказка" id="96"/>
+					<Events>
+						<Event name="OnChange">СписокУчредителейСчетаУчетаНалогаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<ColumnGroup name="СписокУчредителейГруппаСубконто" id="106">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список учредителей группа субконто</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tashkilotchilar roʻyxati subkonto guruhi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список учредителей группа субконто</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tashkilotchilar roʻyxati subkonto guruhi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СписокУчредителейГруппаСубконтоРасширеннаяПодсказка" id="107"/>
+					<ChildItems>
+						<InputField name="СписокУчредителейСубконто1СчетаНалога" id="97">
+							<DataPath>Объект.СписокУчредителей.Субконто1СчетаНалога</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Субконто 1</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Subkonto 1</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Субҳисоб 1</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокУчредителейСубконто1СчетаНалогаКонтекстноеМеню" id="98"/>
+							<ExtendedTooltip name="СписокУчредителейСубконто1СчетаНалогаРасширеннаяПодсказка" id="99"/>
+						</InputField>
+						<InputField name="СписокУчредителейСубконто2СчетаНалога" id="100">
+							<DataPath>Объект.СписокУчредителей.Субконто2СчетаНалога</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Субконто 2</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Subkonto 2</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Субконто 2</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокУчредителейСубконто2СчетаНалогаКонтекстноеМеню" id="101"/>
+							<ExtendedTooltip name="СписокУчредителейСубконто2СчетаНалогаРасширеннаяПодсказка" id="102"/>
+						</InputField>
+						<InputField name="СписокУчредителейСубконто3СчетаНалога" id="103">
+							<DataPath>Объект.СписокУчредителей.Субконто3СчетаНалога</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Субконто 3</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Subkonto 3</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Субконто 3</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СписокУчредителейСубконто3СчетаНалогаКонтекстноеМеню" id="104"/>
+							<ExtendedTooltip name="СписокУчредителейСубконто3СчетаНалогаРасширеннаяПодсказка" id="105"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<LabelField name="СписокУчредителейНастройкиСубконто" id="111">
+					<DataPath>Объект.СписокУчредителей.НастройкиСубконто</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CellHyperlink>true</CellHyperlink>
+					<Hiperlink>true</Hiperlink>
+					<TextColor>style:ГиперссылкаЦвет</TextColor>
+					<ContextMenu name="СписокУчредителейНастройкиСубконтоКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="СписокУчредителейНастройкиСубконтоРасширеннаяПодсказка" id="113"/>
+					<Events>
+						<Event name="Click">СписокУчредителейНастройкиСубконтоНажатие</Event>
+					</Events>
+				</LabelField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаПодвал" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh podval</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh podval</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="66"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаОтветственныйИКомментарий" id="73">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ответственный и комментарий</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh mas'ul va izoh</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ответственный и комментарий</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh mas'ul va izoh</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОтветственныйИКомментарийРасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<InputField name="Ответственный" id="67">
+							<DataPath>Объект.Ответственный</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="69"/>
+						</InputField>
+						<InputField name="Комментарий" id="70">
+							<DataPath>Объект.Комментарий</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="КомментарийКонтекстноеМеню" id="71"/>
+							<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="72"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.НачислениеДивидендов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.СписокУчредителей">
+					<Column name="НастройкиСубконто" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Настройки субконто</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Subkonto sozlamalari</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ЦеныИВалюта" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цены и валюта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Narxlar va valyuta</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Нархлар ва валюта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьПоГруппеКонтрагентов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по группе контрагентов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragentlar guruhi boʻyicha to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить по группе контрагентов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragentlar guruhi boʻyicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоГруппеКонтрагентов</Action>
+		</Command>
+	</Commands>
+</Form>

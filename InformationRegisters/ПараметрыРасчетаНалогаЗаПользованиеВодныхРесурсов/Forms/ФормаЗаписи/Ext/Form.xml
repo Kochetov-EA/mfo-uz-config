@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Период" id="1">
+			<DataPath>Запись.Period</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Действует с</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Amalda dan</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="ВидВользователяВодныхРесурсов" id="7">
+			<DataPath>Запись.ВидПользователяВодныхРесурсов</DataPath>
+			<ContextMenu name="ВидВользователяВодныхРесурсовКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ВидВользователяВодныхРесурсовРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<UsualGroup name="ГруппаНоменклатура" id="36">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:БыстрыеОтборыФонГруппы</BackColor>
+			<ExtendedTooltip name="ГруппаНоменклатураРасширеннаяПодсказка" id="37"/>
+			<ChildItems>
+				<InputField name="Номенклатура" id="4">
+					<DataPath>Запись.Номенклатура</DataPath>
+					<ContextMenu name="НоменклатураКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="КодНалоговогоОргана" id="13">
+			<DataPath>Запись.КодНалоговогоОргана</DataPath>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="КодНалоговогоОрганаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КодНалоговогоОрганаРасширеннаяПодсказка" id="15"/>
+			<Events>
+				<Event name="StartChoice">КодНалоговогоОрганаНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаПоверхностныеВоды" id="42">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПоверхностныеВодыРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<InputField name="Процент_ПоверхностныеВоды" id="47">
+					<DataPath>Запись.Процент_ПоверхностныеВоды</DataPath>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="Процент_ПоверхностныеВодыКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="Процент_ПоверхностныеВодыРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="СтавкаНалога_ПоверхностныеВоды" id="19">
+					<DataPath>Запись.СтавкаНалога_ПоверхностныеВоды</DataPath>
+					<ChoiceButton>true</ChoiceButton>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="СтавкаНалога_ПоверхностныеВодыКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="СтавкаНалога_ПоверхностныеВодыРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПодземныеВоды" id="40">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодземныеВодыРасширеннаяПодсказка" id="41"/>
+			<ChildItems>
+				<InputField name="Процент_ПодземныеВоды" id="44">
+					<DataPath>Запись.Процент_ПодземныеВоды</DataPath>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="Процент_ПодземныеВодыКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="Процент_ПодземныеВодыРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="СтавкаНалога_ПодземныеВоды" id="16">
+					<DataPath>Запись.СтавкаНалога_ПодземныеВоды</DataPath>
+					<ChoiceButton>true</ChoiceButton>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="СтавкаНалога_ПодземныеВодыКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="СтавкаНалога_ПодземныеВодыРасширеннаяПодсказка" id="18"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЛьготы" id="38">
+			<Group>Vertical</Group>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаЛьготыРасширеннаяПодсказка" id="39"/>
+			<ChildItems>
+				<CheckBoxField name="ПрименяетсяЛьгота" id="10">
+					<DataPath>Запись.ПрименяетсяЛьгота</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПрименяетсяЛьготаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПрименяетсяЛьготаРасширеннаяПодсказка" id="12"/>
+					<Events>
+						<Event name="OnChange">ПрименяетсяЛьготаПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<InputField name="Льгота" id="22">
+					<DataPath>Запись.Льгота</DataPath>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="ЛьготаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ЛьготаРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<UsualGroup name="ГруппаПериодЛьготы" id="34">
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПериодЛьготыРасширеннаяПодсказка" id="35"/>
+					<ChildItems>
+						<InputField name="ПериодЛьготыС" id="25">
+							<DataPath>Запись.ПериодЛьготыС</DataPath>
+							<ClearButton>true</ClearButton>
+							<ContextMenu name="ПериодЛьготыСКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ПериодЛьготыСРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="ПериодЛьготыПо" id="28">
+							<DataPath>Запись.ПериодЛьготыПо</DataPath>
+							<ClearButton>true</ClearButton>
+							<ContextMenu name="ПериодЛьготыПоКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ПериодЛьготыПоРасширеннаяПодсказка" id="30"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ПараметрыРасчетаНалогаЗаПользованиеВодныхРесурсов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

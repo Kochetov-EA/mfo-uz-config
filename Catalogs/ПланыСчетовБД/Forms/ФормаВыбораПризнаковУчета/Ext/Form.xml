@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="ПризнакиУчета" id="1">
+			<Representation>List</Representation>
+			<Header>false</Header>
+			<HorizontalLines>false</HorizontalLines>
+			<VerticalLines>false</VerticalLines>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>ПризнакиУчета</DataPath>
+			<RowPictureDataPath>ПризнакиУчета.Picture</RowPictureDataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<ContextMenu name="ПризнакиУчетаКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ПризнакиУчетаКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<ButtonGroup name="ПризнакиУчетаГруппа1" id="16">
+						<ExtendedTooltip name="ПризнакиУчетаГруппа1ExtendedTooltip" id="17"/>
+						<ChildItems>
+							<Button name="ПризнакиУчетаОтправитьЗначениеВладельцу" id="15">
+								<Type>CommandBarButton</Type>
+								<DefaultButton>true</DefaultButton>
+								<CommandName>Form.Command.ОтправитьЗначениеВладельцу</CommandName>
+								<ExtendedTooltip name="ПризнакиУчетаОтправитьЗначениеВладельцуExtendedTooltip" id="18"/>
+							</Button>
+							<Button name="ПризнакиУчетаЗакрыть" id="14">
+								<Type>CommandBarButton</Type>
+								<Representation>PictureAndText</Representation>
+								<CommandName>Form.StandardCommand.Close</CommandName>
+								<ExtendedTooltip name="ПризнакиУчетаЗакрытьExtendedTooltip" id="19"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="ПризнакиУчетаУстановитьФлажки" id="12">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ПризнакиУчета.StandardCommand.CheckAll</CommandName>
+						<ExtendedTooltip name="ПризнакиУчетаУстановитьФлажкиExtendedTooltip" id="20"/>
+					</Button>
+					<Button name="ПризнакиУчетаСнятьФлажки" id="13">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ПризнакиУчета.StandardCommand.UncheckAll</CommandName>
+						<ExtendedTooltip name="ПризнакиУчетаСнятьФлажкиExtendedTooltip" id="21"/>
+					</Button>
+					<Button name="ПризнакиУчетаДобавить" id="7">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ПризнакиУчета.StandardCommand.Add</CommandName>
+						<ExtendedTooltip name="ПризнакиУчетаДобавитьExtendedTooltip" id="22"/>
+					</Button>
+					<Button name="ПризнакиУчетаИзменить" id="10">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ПризнакиУчета.StandardCommand.Change</CommandName>
+						<ExtendedTooltip name="ПризнакиУчетаИзменитьExtendedTooltip" id="23"/>
+					</Button>
+					<Button name="ПризнакиУчетаСкопировать" id="11">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ПризнакиУчета.StandardCommand.Copy</CommandName>
+						<ExtendedTooltip name="ПризнакиУчетаСкопироватьExtendedTooltip" id="24"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ПризнакиУчетаExtendedTooltip" id="25"/>
+			<SearchStringAddition name="ПризнакиУчетаСтрокаПоиска" id="28">
+				<AdditionSource>
+					<Item>ПризнакиУчета</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПризнакиУчетаСтрокаПоискаКонтекстноеМеню" id="29"/>
+				<ExtendedTooltip name="ПризнакиУчетаСтрокаПоискаРасширеннаяПодсказка" id="30"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПризнакиУчетаСостояниеПросмотра" id="31">
+				<AdditionSource>
+					<Item>ПризнакиУчета</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПризнакиУчетаСостояниеПросмотраКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="ПризнакиУчетаСостояниеПросмотраРасширеннаяПодсказка" id="33"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПризнакиУчетаУправлениеПоиском" id="34">
+				<AdditionSource>
+					<Item>ПризнакиУчета</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПризнакиУчетаУправлениеПоискомКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="ПризнакиУчетаУправлениеПоискомРасширеннаяПодсказка" id="36"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<CheckBoxField name="ПризнакиУчетаПометка" id="8">
+					<DataPath>ПризнакиУчета.Check</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПризнакиУчетаПометкаКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ПризнакиУчетаПометкаExtendedTooltip" id="26"/>
+				</CheckBoxField>
+				<InputField name="ПризнакиУчетаЗначение" id="4">
+					<DataPath>ПризнакиУчета.Value</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПризнакиУчетаЗначениеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ПризнакиУчетаЗначениеExtendedTooltip" id="27"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ПризнакиУчета" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Признаки учета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob belgilari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПризнакиУчетаСтрока" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Признаки учета строка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob belgiları qator</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОтправитьЗначениеВладельцу" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОК</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>OK</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить значение владельцу</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qiymatni egasiga joʻnatish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьЗначениеВладельцу</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ПризнакиУчета">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ПланСчетов">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПланыСчетовБД</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ДляСубконто">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

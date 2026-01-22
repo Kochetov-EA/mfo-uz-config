@@ -1,0 +1,602 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CommandBar name="КоманднаяПанель" id="97">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruqlar paneli</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>буйруқ панели</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="КоманднаяПанельРасширеннаяПодсказка" id="98"/>
+			<ChildItems>
+				<Button name="ЗаписатьИЗакрыть" id="77">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.ЗаписатьИЗакрыть</CommandName>
+					<ExtendedTooltip name="ЗаписатьИЗакрытьРасширеннаяПодсказка" id="78"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+		<UsualGroup name="ГруппаУчетДвиженияДенежныхСредств" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учет движения денежных средств ведется:</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Pul harakati hisobini yuritish:**</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Пул оқимларини ҳисобга олиш қуйидаги ҳолларда амалга оширилади:</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>style:FormTextColor</TitleTextColor>
+			<TitleFont ref="style:NormalTextFont" kind="StyleItem"/>
+			<ToolTipRepresentation>None</ToolTipRepresentation>
+			<Group>Vertical</Group>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаУчетДвиженияДенежныхСредствРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаПоРасчетнымСчетам" id="47">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По расчетным счетам</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisob-raqamlar boʻyicha</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисоб-китоб ҳисоблари бўйича</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПоРасчетнымСчетамExtendedTooltip" id="48"/>
+					<ChildItems>
+						<PictureDecoration name="ДекорацияПоРасчетнымСчетамКартинка" id="49">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По расчетным счетам (картинка)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisob raqamlari boʻyicha (rasm)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоб-китоб ҳисоблари бўйича (расм)</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.ФлажокУзкий</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="ДекорацияПоРасчетнымСчетамКартинкаКонтекстноеМеню" id="50"/>
+							<ExtendedTooltip name="ДекорацияПоРасчетнымСчетамКартинкаExtendedTooltip" id="51"/>
+						</PictureDecoration>
+						<LabelDecoration name="ДекорацияПоРасчетнымСчетам" id="52">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По расчетным счетам</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisob-raqamlar boʻyicha</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоб-китоб ҳисоблари бўйича</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияПоРасчетнымСчетамКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="ДекорацияПоРасчетнымСчетамExtendedTooltip" id="54"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаВестиУчетПоСтатьямДДС" id="55">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вести учет по статьям ДДС (группа)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>PH moddalar bo'yicha hisobni yuritish (guruh)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Пул оқимлари ҳаракати ҳисобини киритиш (гуруҳ)</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВестиУчетПоСтатьямДДСExtendedTooltip" id="56"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватьСтатьиДвиженияДенежныхСредств" id="57">
+							<DataPath>ИспользоватьСтатьиДвиженияДенежныхСредств</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По статьям движения денежных средств</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Pul harakati moddalariga ko‘ra</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Пул оқимлари моддаларига кўра</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьСтатьиДвиженияДенежныхСредствКонтекстноеМеню" id="58"/>
+							<ExtendedTooltip name="ИспользоватьСтатьиДвиженияДенежныхСредствExtendedTooltip" id="59"/>
+							<Events>
+								<Event name="OnChange">ВестиУчетПоСтатьямДДСПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаИспользоватьСтатьиДвиженияДенежныхСредствПредупреждениеАктивно" id="62">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вести партионный учет (предупреждение активно)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Partiyali hisobni yuritish (ogohlantirish faol)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Партия ҳисобини киритиш (огоҳлантириш фаол)</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаИспользоватьСтатьиДвиженияДенежныхСредствПредупреждениеАктивноExtendedTooltip" id="63"/>
+							<ChildItems>
+								<PictureDecoration name="ДекорацияВосклицательныйЗнак" id="64">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Восклицательный знак</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Undov belgisi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ундов белгиси</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="ДекорацияВосклицательныйЗнакКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="ДекорацияВосклицательныйЗнакРасширеннаяПодсказка" id="66"/>
+								</PictureDecoration>
+								<LabelDecoration name="ДекорацияПредупреждение" id="67">
+									<TextColor>style:ЗапрещенноеПравоДоступа</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Изменение этой настройки может привести к потере данных</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Ushbu sozlamani o'zgartirish ma'lumotlar yo'qolishiga olib kelishi mumkin</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Бу созламани ўзгартириш маълумотлар йўқолишига олиб келиши мумкин</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Рекомендуется сделать резервную копию перед их изменением.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>O'zgartirishdan oldin zaxira nusxa qilish tavsiya etiladi.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Уларни ўзгартиришдан олдин захира нусхасини яратиш тавсия этилади.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ContextMenu name="ДекорацияПредупреждениеКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="ДекорацияПредупреждениеРасширеннаяПодсказка" id="69"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаВестиКассам" id="102">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вести учет по кассам (группа)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kassalar boʻyicha hisobni yuritish (guruh)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Касса ҳисобини киритиш (гуруҳ)</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа вести кассам</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh kassalarni olib borish</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Кассани киритиш гуруҳи</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВестиКассамРасширеннаяПодсказка" id="103"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватьКассы" id="104">
+							<DataPath>ИспользоватьКассы</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По кассам (для наличных денежных средств)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Kassalar boʻyicha (naqd pul uchun)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>касса бўйича (нақд пул учун)</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьКассыКонтекстноеМеню" id="105"/>
+							<ExtendedTooltip name="ИспользоватьКассыРасширеннаяПодсказка" id="106"/>
+							<Events>
+								<Event name="OnChange">ВестиУчетПоСтатьямДДСПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаИспользоватьКассыАктивно" id="107">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вести партионный учет (предупреждение активно)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Partiyali hisobni yuritish (ogohlantirish faol)</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Партия ҳисобини киритиш (огоҳлантириш фаол)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа использовать кассы активно</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh kassalarni ishlatish aktiv</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Кассадан фаол фойдаланиш гуруҳи</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаИспользоватьКассыАктивноРасширеннаяПодсказка" id="108"/>
+							<ChildItems>
+								<PictureDecoration name="ДекорацияВосклицательныйЗнак1" id="109">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Восклицательный знак</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Undov belgisi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ундов белгиси</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.ВниманиеКрасный</xr:Ref>
+										<xr:LoadTransparent>false</xr:LoadTransparent>
+									</Picture>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="ДекорацияВосклицательныйЗнак1КонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="ДекорацияВосклицательныйЗнак1РасширеннаяПодсказка" id="111"/>
+								</PictureDecoration>
+								<LabelDecoration name="ДекорацияПредупреждение1" id="112">
+									<TextColor>style:ЗапрещенноеПравоДоступа</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Изменение этой настройки может привести к потере данных</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Ushbu sozlamani o'zgartirish ma'lumotlar yo'qolishiga olib kelishi mumkin</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Бу созламани ўзгартириш маълумотлар йўқолишига олиб келиши мумкин</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Рекомендуется сделать резервную копию перед их изменением.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>O'zgartirishdan oldin zaxira nusxa qilish tavsiya etiladi.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Уларни ўзгартиришдан олдин захира нусхасини яратиш тавсия этилади.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ContextMenu name="ДекорацияПредупреждение1КонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="ДекорацияПредупреждение1РасширеннаяПодсказка" id="114"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<LabelDecoration name="Примечание" id="99">
+			<TextColor>style:ПоясняющийТекст</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройка управляет субконто на следующих счетах:
+5000 "Касса"; 
+5010 "Касса организации"; 
+5050 "Операционная касса"; 
+5020 "Касса организации (в валюте)"; 
+5100 "Расчетные счета"; 
+5110 "Расчетные счета организации";
+5200 "Валютные счета";
+5210 "Валютные счета внутри Республики";
+5220 "Валютные счета зарубежом" 
+5500 "Специальные счета в банках"; 
+5510 "Аккредитивы"; 
+5515 "Аккредитивы (в валюте)"
+5520 "Чековые книжки"; 
+5530 "Прочие специальные счета"; 
+5535 "Прочие специальные счета (в валюте)"; 
+5710 "Переводы в пути"; 
+5715 "Переводы в пути (в валюте)".</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sozlama quyidagi hisoblardagi subkontoni boshqaradi:
+5000 "Kassir";
+5010 "Tashkilot kassiri";
+5050 “Operatsion kassa”;
+5020 “Tashkilot kassiri (valyutada)”;
+5100 "Hisob-kitob hisobvaraqlari";
+5110 "Tashkilotning hisob-kitob schyotlari";
+5200 "Valyuta hisobvaraqlari";
+5210 “Respublika ichidagi valyuta hisobvaraqlari”;
+5220 "Xorijdagi valyuta hisoblari"
+5500 "Maxsus bank hisobvaraqlari";
+5510 "Akreditivlar";
+5515 "Akkreditivlar (valyutada)"
+5520 "Chek kitoblari";
+5530 “Boshqa maxsus hisobvaraqlar”;
+5535 "Boshqa maxsus hisobvaraqlar (valyutada)";
+5710 "Yo'lda o'tkazmalar";
+5715 "Tranzitdagi o'tkazmalar (valyutada)".</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Созлама қуйидаги ҳисоблардаги субконтони бошқаради:_x000D_
+5000 "Кассир";_x000D_
+5010 "Ташкилот кассири";_x000D_
+5050 “Операцион касса”;_x000D_
+5020 “Ташкилот кассири (валютада)”;_x000D_
+5100 "Ҳисоб-китоб ҳисобварақлари";_x000D_
+5110 "Ташкилотнинг ҳисоб-китоб счётлари";_x000D_
+5200 "Валюта ҳисобварақлари";_x000D_
+5210 “Республика ичидаги валюта ҳисобварақлари”;_x000D_
+5220 "Хориждаги валюта ҳисоблари"_x000D_
+5500 "Махсус банк ҳисобварақлари";_x000D_
+5510 "Акредитивлар";_x000D_
+5515 "Аккредитивлар (валютада)"_x000D_
+5520 "Чек китоблари";_x000D_
+5530 “Бошқа махсус ҳисобварақлар”;_x000D_
+5535 "Бошқа махсус ҳисобварақлар (валютада)";_x000D_
+5710 "Йўлда ўтказмалар";_x000D_
+5715 "Транзитдаги ўтказмалар (валютада)".</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПримечаниеКонтекстноеМеню" id="100"/>
+			<ExtendedTooltip name="ПримечаниеРасширеннаяПодсказка" id="101"/>
+		</LabelDecoration>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ИспользоватьСтатьиДвиженияДенежныхСредствИсходноеЗначение" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать статьи движения денежных средств (исходное значение)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Pul harakati moddalari foydalanish (dastlabki qiymat)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Пул оқими элементларидан фойдаланиш (бошланғич қиймат)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьСтатьиДвиженияДенежныхСредств" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать статьи движения денежных средств</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Pul harakati moddalaridan foydalanish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Пул оқими элементларидан фойдаланиш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПараметрыУчета" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры учета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob parametrlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бухгалтерия имкониятлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ИспользоватьКассы" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать Кассы при учете наличных денежных средств</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Naqd pulni hisobga olishda kassalardan foydalanish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Нақд пулни ҳисобга олишда кассадан фойдаланиш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ИспользоватьКассыИсходноеЗначение" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать Кассы (исходное значение)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kassalarni ishlatish (dastlabki qiymat)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Кассадан фойдаланиш (бошланғич қиймат)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаписатьИЗакрыть" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаписатьИЗакрыть</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>en</v8:lang>
+			<v8:content>Настройки налогового учета</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройки налогового учета</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Soliq hisobi sozlamalari</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>Настройки налогового учета</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаФормаЗаписатьИЗакрыть" id="1">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ФормаЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="ФормаФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="2"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CheckBoxField name="СебестоимостьИмпортаНУРассчитыватьПоАвансам" id="3">
+			<DataPath>СебестоимостьИмпортаНУРассчитыватьПоАвансам</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+			<CheckBoxType>CheckBox</CheckBoxType>
+			<ContextMenu name="СебестоимостьИмпортаНУРассчитыватьПоАвансамКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="СебестоимостьИмпортаНУРассчитыватьПоАвансамРасширеннаяПодсказка" id="5">
+				<Title formatted="false">
+					<v8:item>
+						<v8:lang>en</v8:lang>
+						<v8:content>При установленном флаге  в документах “Поступление товаров/услуг” в иностранной валюте  сумовой эквивалент стоимости товаров (услуг) по налоговому учету рассчитывается с учетом курсов иностранной валюты на  дату выплаты авансов поставщику</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>При установленном флаге  в документах “Поступление товаров/услуг” в иностранной валюте  сумовой эквивалент стоимости товаров (услуг) по налоговому учету рассчитывается с учетом курсов иностранной валюты на  дату выплаты авансов поставщику</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>"Tovarlar/xizmatlar kirimi" hujjatlarida belgi o'rnatilganda chet el valyutasida tovarlar (xizmatlar) qiymatining soʻm ekvivalenti soliq hisobida avanslar ta'minotchiga to'langan sanaga chet el valyutasi kurslari hisobga olingan holda hisoblanadi.</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>При установленном флаге  в документах “Поступление товаров/услуг” в иностранной валюте  сумовой эквивалент стоимости товаров (услуг) по налоговому учету рассчитывается с учетом курсов иностранной валюты на  дату выплаты авансов поставщику</v8:content>
+					</v8:item>
+				</Title>
+			</ExtendedTooltip>
+		</CheckBoxField>
+		<CheckBoxField name="ВыручкуВВалютеПоНУУчитыватьПоКурсуЦБРУз" id="6">
+			<DataPath>ВыручкуВВалютеПоНУУчитыватьПоКурсуЦБРУз</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+			<CheckBoxType>CheckBox</CheckBoxType>
+			<ContextMenu name="ВыручкуВВалютеПоНУУчитыватьПоКурсуЦБРУзКонтекстноеМеню" id="7"/>
+			<ExtendedTooltip name="ВыручкуВВалютеПоНУУчитыватьПоКурсуЦБРУзРасширеннаяПодсказка" id="8"/>
+		</CheckBoxField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанельАдминистрированияБП</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="СебестоимостьИмпортаНУРассчитыватьПоАвансам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Себестоимость импортных товаров/услуг по НУ рассчитывать с учетом авансов, выданных поставщику (используется до 31.12.2024г.)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Себестоимость импортных товаров/услуг по НУ рассчитывать с учетом авансов, выданных поставщику (используется до 31.12.2024г.)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>SH bo'yicha import qilingan tovarlar/xizmatlar tannarxi ta'minotchiga berilgan avanslarni hisobga olgan holda hisoblash (используется до 31.12.2024г.)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Себестоимость импортных товаров/услуг по НУ рассчитывать с учетом авансов, выданных поставщику (используется до 31.12.2024г.)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ВыручкуВВалютеПоНУУчитыватьПоКурсуЦБРУз" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>Выручку в иностранной валюте по НУ учитывать по курсу ЦБ РУз</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выручку в иностранной валюте по НУ учитывать по курсу ЦБ РУз</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Выручку в иностранной валюте по НУ учитывать по курсу ЦБ РУз</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Выручку в иностранной валюте по НУ учитывать по курсу ЦБ РУз</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ФормаЗаписатьИЗакрыть" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Форма записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Forma yozish va yopish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ФормаЗаписатьИЗакрыть</Action>
+		</Command>
+	</Commands>
+</Form>

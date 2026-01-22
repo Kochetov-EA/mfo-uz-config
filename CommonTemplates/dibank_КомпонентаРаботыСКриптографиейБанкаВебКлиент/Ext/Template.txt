@@ -1,0 +1,119 @@
+﻿<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <form name=testform>
+        Serial number:<br />
+        <textarea name="serialNumber"></textarea><br />
+        To sign:<br />
+        <textarea name="toSign"></textarea><br />
+        <button onclick="bankSign()" type="button">Sign</button><br />
+        Signature<br />
+        <textarea name="signature"></textarea><br />
+    </form>
+
+    <script language="javascript">
+
+        bankSign = function () {
+
+            var valueToSign = document.getElementsByName('toSign')[0].value;
+            var resultEl = document.getElementsByName('signature')[0];
+            var result = "";
+             
+            // подписание
+            let json = JSON.stringify({
+                cms: false,
+                obj: valueToSign
+            });
+            
+            let xhr1 = new XMLHttpRequest(); // у конструктора нет аргументов
+            
+            xhr1.open('POST', 'http://localhost:6210/crypto/sign');          
+            //xhr1.setRequestHeader('Content-type', 'application/json; charset=utf-8');            
+            xhr1.withCredentials = false;
+
+            try {
+
+                xhr1.send(json);
+                xhr1.onreadystatechange = function(){
+                    if(xhr1.readyState == XMLHttpRequest.DONE){
+                        responseText = JSON.parse(xhr1.responseText);
+
+                        resultEl.value = responseText.signedMsg;                    
+                    }
+                }
+                //if (xhr1.status != 200) {
+                //    result = `Ошибка ${xhr1.status}: ${xhr1.statusText};
+                //} else {
+                    result = xhr1.response;
+               // }
+            } catch (err) { // для отлова ошибок используем конструкцию try...catch вместо onerror
+                result = "";
+            };         
+            
+ 			if(result == ""){
+            	let xhr1 = new XMLHttpRequest(); // у конструктора нет аргументов
+            
+	            xhr1.open('POST', 'http://localhost:6210/crypto/signMSG');          
+	            xhr1.withCredentials = false;
+
+	            try {
+
+	                xhr1.send(json);
+	                xhr1.onreadystatechange = function(){
+	                    if(xhr1.readyState == XMLHttpRequest.DONE){
+	                        responseText = JSON.parse(xhr1.responseText);
+
+	                        resultEl.value = responseText.signedMsg;                    
+	                    }
+	                }
+	            } catch (err) { // для отлова ошибок используем конструкцию try...catch вместо onerror
+	                result = "Запрос не удался";
+	            };
+
+            }            
+        };
+        
+        bankSerialNumber = function () {
+
+            var certSerialNumber = document.getElementsByName('serialNumber')[0];
+            var result = "";
+
+            // получение серийного номера          
+			let xhr = new XMLHttpRequest(); // у конструктора нет аргументов
+
+            xhr.open('POST', 'http://localhost:6210/crypto/getCertInfo');                  
+            xhr.withCredentials = false;
+
+            try {
+
+                xhr.send();
+                xhr.onreadystatechange = function(){
+                    if(xhr.readyState == XMLHttpRequest.DONE){
+                        responseText = JSON.parse(xhr.responseText);
+
+						certSerialNumber.value = responseText.certInfos[0].serialnumber; 
+						
+						if(!certSerialNumber.value){
+							certSerialNumber.value = responseText.certinfo.serialnumber; 
+						}                 
+                    }
+                }
+                //if (xhr.status != 200) {
+                //    result = `Ошибка ${xhr.status}: ${xhr.statusText}`;
+                //} else {
+                    result = xhr.response;
+               // }
+            } catch (err) { // для отлова ошибок используем конструкцию try...catch вместо onerror
+                result = "Запрос не удался";
+            }
+
+        };
+
+    </script>
+</body>
+
+</html>

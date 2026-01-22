@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Организация" id="7">
+			<DataPath>Запись.Организация</DataPath>
+			<UserVisible>
+				<xr:Common>false</xr:Common>
+			</UserVisible>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Сотрудник" id="4">
+			<DataPath>Запись.Сотрудник</DataPath>
+			<ContextMenu name="СотрудникКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="OnChange">СотрудникПриИзменении</Event>
+			</Events>
+		</InputField>
+		<CheckBoxField name="ЗанятНадомнойДеятельностью" id="13">
+			<DataPath>Запись.ЗанятНадомнойДеятельностью</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ведет надомную деятельность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Uydan faoliyat yuritadi</v8:content>
+				</v8:item>
+			</Title>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ЗанятНадомнойДеятельностьюКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ЗанятНадомнойДеятельностьюРасширеннаяПодсказка" id="15"/>
+			<Events>
+				<Event name="OnChange">ЗанятНадомнойДеятельностьюПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<InputField name="Период" id="1">
+			<DataPath>Запись.Period</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применяется с</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qo'llaniladi dan</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<CheckBoxField name="ПриментяетсяЛьгота" id="16">
+			<DataPath>Запись.ПриментяетсяЛьгота</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПриментяетсяЛьготаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПриментяетсяЛьготаРасширеннаяПодсказка" id="18"/>
+			<Events>
+				<Event name="OnChange">ПриментяетсяЛьготаПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<InputField name="КодВычета" id="19">
+			<DataPath>Запись.КодВычета</DataPath>
+			<ContextMenu name="КодВычетаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="КодВычетаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<UsualGroup name="ГруппаПериодЛьготы" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период льготы:</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Imtiyoz davri:</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа период льготы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh imtiyoz davri</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<ExtendedTooltip name="ГруппаПериодЛьготыРасширеннаяПодсказка" id="23"/>
+			<ChildItems>
+				<InputField name="ПериодЛьготыС" id="24">
+					<DataPath>Запись.ПериодЛьготыС</DataPath>
+					<ContextMenu name="ПериодЛьготыСКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ПериодЛьготыСРасширеннаяПодсказка" id="26"/>
+				</InputField>
+				<InputField name="ПериодЛьготыПо" id="27">
+					<DataPath>Запись.ПериодЛьготыПо</DataPath>
+					<ContextMenu name="ПериодЛьготыПоКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ПериодЛьготыПоРасширеннаяПодсказка" id="29"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.СотрудникиНадомнойДеятельности</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

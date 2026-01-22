@@ -1,0 +1,2998 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<AutoFillCheck>false</AutoFillCheck>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="КомандаСформироватьМакетЗаново" id="213">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.СформироватьМакетЗаново</CommandName>
+				<ExtendedTooltip name="КомандаСформироватьМакетЗановоРасширеннаяПодсказка" id="215"/>
+			</Button>
+			<Button name="КомандаДополнитьМакет" id="214">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ДополнитьМакет</CommandName>
+				<ExtendedTooltip name="КомандаДополнитьМакетРасширеннаяПодсказка" id="216"/>
+			</Button>
+			<Button name="КомандаНазад" id="7">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.КомандаНазад</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Назад</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Orqaga</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="КомандаНазадРасширеннаяПодсказка" id="217"/>
+			</Button>
+			<Button name="КомандаВперед" id="6">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.Command.КомандаВперед</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Вперед</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Oldinga</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="КомандаВпередРасширеннаяПодсказка" id="218"/>
+			</Button>
+			<Button name="Закрыть" id="8">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>Form.StandardCommand.Close</CommandName>
+				<Picture>
+					<xr:Ref>CommonPicture.Закрыть_Мастер</xr:Ref>
+					<xr:LoadTransparent>false</xr:LoadTransparent>
+				</Picture>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Закрыть</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Yopish</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="219"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа_Мастер" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация макета отчета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot maketini generatsiya qilish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа мастер</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh usta</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<VerticalStretch>true</VerticalStretch>
+			<Group>Horizontal</Group>
+			<Representation>StrongSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа_МастерРасширеннаяПодсказка" id="220"/>
+			<ChildItems>
+				<PictureDecoration name="Декорация_Подложка" id="1">
+					<Width>12</Width>
+					<Height>9</Height>
+					<HorizontalStretch>false</HorizontalStretch>
+					<VerticalStretch>false</VerticalStretch>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Декорация подложка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Dekoratsiya podlojka</v8:content>
+						</v8:item>
+					</Title>
+					<NonselectedPictureText>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Помощник работы с бланком</v8:content>
+						</v8:item>
+					</NonselectedPictureText>
+					<FileDragMode>AsFile</FileDragMode>
+					<ContextMenu name="Декорация_ПодложкаКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="Декорация_ПодложкаРасширеннаяПодсказка" id="221"/>
+				</PictureDecoration>
+				<Pages name="ОсновнаяПанель" id="4">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основная панель</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Asosiy panel</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основная панель</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Asosiy panel</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Width>65</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<PagesRepresentation>None</PagesRepresentation>
+					<ExtendedTooltip name="ОсновнаяПанельРасширеннаяПодсказка" id="222"/>
+					<ChildItems>
+						<Page name="НастройкаПараметровБланкаОтчета" id="9">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройка параметров бланка отчета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobot blanki parametrlarini sozlash</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройка параметров бланка отчета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobot blanki parametrlarini sozlash</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="НастройкаПараметровБланкаОтчетаРасширеннаяПодсказка" id="223"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокНастройкаПараметровБланкаОтчета" id="42">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройка параметров бланка отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot blanki parametrlarini sozlash</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокНастройкаПараметровБланкаОтчетаКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="ЗаголовокНастройкаПараметровБланкаОтчетаРасширеннаяПодсказка" id="224"/>
+								</LabelDecoration>
+								<LabelDecoration name="ОписаниеБланков" id="23">
+									<Height>7</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<TextColor>style:ПоясняющийТекст</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Бланк для отображения используется для отображения и интерактивного ввода информации, в макете для групп раскрытия для аналитик создается только колонка для их основного представления. Области для групп раскрытия строк размещаются отдельно от областей строк после областей для групп раскрытия показателей. В универсальном бланке в макеты групп раскрытия выводятся все ключевые поля, указанные для вида аналитики. Если есть группы раскрытия для строк отчета, области раскрытия для строк отчета переносятся под области самих строк.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Ko'rsatish uchun blank ko'rsatish va interaktiv ma'lumot kiritish uchun ishlatiladi, guruhlarning ochilish tartibida asosiy ko'rinishi uchun faqat ustun yaratiladi. Qatorlar uchun ochilish guruhlari hududlari ko'rsatkichlar uchun ochilish guruhlari hududlaridan keyin qatorlar hududlaridan alohida joylashadi. Universal blankda ochilish guruhlarining maketlariga tahlil turi uchun ko'rsatilgan barcha kalit maydonlar chiqariladi. Agar hisobot qatorlari uchun ochilish guruhlari bo'lsa, hisobot qatorlarining ochilish hududlari qatordan o‘zidan keyin joylashtiriladi.</v8:content>
+										</v8:item>
+									</Title>
+									<VerticalAlign>Top</VerticalAlign>
+									<TitleHeight>2</TitleHeight>
+									<ContextMenu name="ОписаниеБланковКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ОписаниеБланковРасширеннаяПодсказка" id="225"/>
+								</LabelDecoration>
+								<InputField name="БланкДляОтображения" id="27">
+									<DataPath>Объект.БланкДляОтображения</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вид бланка</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Blanka turi</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Бланк для отображения</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Ko'rsatish uchun blank</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:boolean">true</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Бланк для отображения и импорта</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Ko'rsatish va import qilish uchun blanki</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:boolean">false</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="БланкДляОтображенияКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="БланкДляОтображенияРасширеннаяПодсказка" id="226"/>
+								</InputField>
+							</ChildItems>
+						</Page>
+						<Page name="ИмпортИзВнешнегоФайла" id="10">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Импорт из внешнего файла</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tashqi fayldan import qilish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Импорт из внешнего файла</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tashqi fayldan import qilish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ИмпортИзВнешнегоФайлаРасширеннаяПодсказка" id="227"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокИмпортИзТабличногоДокумента" id="44">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Импорт из внешнего табличного документа</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Tashqi jadvalli hujjatdan import qilish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокИмпортИзТабличногоДокументаКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="ЗаголовокИмпортИзТабличногоДокументаРасширеннаяПодсказка" id="228"/>
+								</LabelDecoration>
+								<LabelDecoration name="НадписьИмпортИзMXL" id="31">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Импорт из табличного документа формата 1С: Предприятие</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>1C: Korxona formati jadvalli hujjatdan import qilish</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьИмпортИзMXLКонтекстноеМеню" id="32"/>
+									<ExtendedTooltip name="НадписьИмпортИзMXLРасширеннаяПодсказка" id="229"/>
+								</LabelDecoration>
+								<Button name="ЗагрузитьMXL" id="35">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗагрузитьMXL</CommandName>
+									<ExtendedTooltip name="ЗагрузитьMXLРасширеннаяПодсказка" id="230"/>
+								</Button>
+								<LabelDecoration name="НадписьИмпортИзExcel" id="33">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Импорт из табличного документа формата MS Excel</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>MS Excel formati jadval hujjatidan import</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьИмпортИзExcelКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="НадписьИмпортИзExcelРасширеннаяПодсказка" id="231"/>
+								</LabelDecoration>
+								<Button name="ЗагрузитьXLS" id="36">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ЗагрузитьXLS</CommandName>
+									<ExtendedTooltip name="ЗагрузитьXLSРасширеннаяПодсказка" id="232"/>
+								</Button>
+								<UsualGroup name="Группа_Информация" id="39">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа информация</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh axborot</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа информация</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh axborot</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>true</VerticalStretch>
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа_ИнформацияРасширеннаяПодсказка" id="233"/>
+									<ChildItems>
+										<PictureDecoration name="Картинка_Информация" id="40">
+											<Width>2</Width>
+											<Height>2</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Картинка информация</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Rasm axborot</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ПрочееСобытие</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+												<xr:TransparentPixel x="12" y="3"/>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Картинка_ИнформацияКонтекстноеМеню" id="41"/>
+											<ExtendedTooltip name="Картинка_ИнформацияРасширеннаяПодсказка" id="234"/>
+										</PictureDecoration>
+										<LabelDecoration name="ssd" id="37">
+											<Width>54</Width>
+											<Height>4</Height>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>При импорте макета из табличного документа MS Excel есть возможность перенести формулы из ячеек в сопоставленные им вычисляемые показатели. Воспользуйтесь пунктом меню: "Импорт -&gt; Импорт формул из документа MS Excel".</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>MS Excel jadvalli hujjatidan maketni import qilishda kataklardagi formulalarni ularga mos keluvchi hisoblanadigan ko'rsatkichlarga o'tkazish imkoniyati mavjud. Menyu bandidan foydalaning: "Import -&gt; MS Excel hujjatidan formulalarni import qilish".</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ssdКонтекстноеМеню" id="38"/>
+											<ExtendedTooltip name="ssdРасширеннаяПодсказка" id="235"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="АвтогенерацияМакета" id="11">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Автогенерация макета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maketni avto yaratish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Автогенерация макета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maketni avto yaratish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="АвтогенерацияМакетаРасширеннаяПодсказка" id="236"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСтраницыАвтогенерацияМакета" id="46">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Автогенерация бланка отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot blankasini avtogeneratsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокСтраницыАвтогенерацияМакетаКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ЗаголовокСтраницыАвтогенерацияМакетаРасширеннаяПодсказка" id="237"/>
+								</LabelDecoration>
+								<LabelDecoration name="НадписьАвтогенерацияМакетаОписание" id="70">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>На основании структуры отчета и типа бланка отчета формируется или дополняется текущий бланк отчета.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot tuzilmasi va hisobot blanki turi asosida joriy hisobot blanki shakllantiriladi yoki toʻldiriladi.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьАвтогенерацияМакетаОписаниеКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="НадписьАвтогенерацияМакетаОписаниеРасширеннаяПодсказка" id="238"/>
+								</LabelDecoration>
+								<UsualGroup name="Группа_СпособГенерацииМакета" id="72">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Способ генерации макета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Maketni yaratish usuli</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа способ генерации макета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh maket yaratish usuli</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="Группа_СпособГенерацииМакетаРасширеннаяПодсказка" id="239"/>
+									<ChildItems>
+										<LabelDecoration name="СпособГенерацииМакета_Описание" id="73">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Макет отчета можно создать заново, полностью очистив предыдущее содержимое, либо дополнить макет новыми областями групп раскрытий (существующие области раскрытия будут переформированы). Для генерации нового макета установите флажок:</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisobot maketi avvalgi tarkibini to'liq tozalab qayta yaratish yoki maketni yangi ochilish guruhlari sohalari bilan to'ldirish mumkin (mavjud ochilish sohalari qayta shakllantiriladi). Yangi maket yaratish uchun belgini o'rnating:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="СпособГенерацииМакета_ОписаниеКонтекстноеМеню" id="74"/>
+											<ExtendedTooltip name="СпособГенерацииМакета_ОписаниеРасширеннаяПодсказка" id="240"/>
+										</LabelDecoration>
+										<CheckBoxField name="СформироватьНовыйМакет" id="75">
+											<DataPath>Объект.СформироватьНовыйМакет</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="СформироватьНовыйМакетКонтекстноеМеню" id="76"/>
+											<ExtendedTooltip name="СформироватьНовыйМакетРасширеннаяПодсказка" id="241"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа_Отступы" id="77">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отступы от края таблицы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Jadval chetidan bo‘shliqlar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отступы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh otstuplar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<ExtendedTooltip name="Группа_ОтступыРасширеннаяПодсказка" id="242"/>
+									<ChildItems>
+										<InputField name="ОтступПоГоризонтали" id="78">
+											<DataPath>Объект.ОтступПоГоризонтали</DataPath>
+											<ContextMenu name="ОтступПоГоризонталиКонтекстноеМеню" id="79"/>
+											<ExtendedTooltip name="ОтступПоГоризонталиРасширеннаяПодсказка" id="243"/>
+										</InputField>
+										<InputField name="ОтступПоВертикали" id="80">
+											<DataPath>Объект.ОтступПоВертикали</DataPath>
+											<ContextMenu name="ОтступПоВертикалиКонтекстноеМеню" id="81"/>
+											<ExtendedTooltip name="ОтступПоВертикалиРасширеннаяПодсказка" id="244"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ГенерацияСтрокИКолонок" id="12">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация строк и колонок</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qatorlar va ustunlarni generatsiya qilish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация строк и колонок</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qatorlar va ustunlarni generatsiya qilish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГенерацияСтрокИКолонокРасширеннаяПодсказка" id="245"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокГенерацияСтрокИКолонок" id="48">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация строк и колонок</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qatorlar va ustunlarni generatsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокГенерацияСтрокИКолонокКонтекстноеМеню" id="49"/>
+									<ExtendedTooltip name="ЗаголовокГенерацияСтрокИКолонокРасширеннаяПодсказка" id="246"/>
+								</LabelDecoration>
+								<LabelDecoration name="НадписьГенерацияСтрокИКолонок" id="82">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>После того, как макет загружен либо нарисован вручную, можно сформировать структуру строк, колонок и показателей.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Maketi yuklangandan yoki qo'lda chizilgandan so'ng, qatorlar, ustunlar va ko'rsatkichlar tuzilmasini shakllantirish mumkin.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьГенерацияСтрокИКолонокКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="НадписьГенерацияСтрокИКолонокРасширеннаяПодсказка" id="247"/>
+								</LabelDecoration>
+								<UsualGroup name="Группа_ГенерацияСтрокОтчета" id="84">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация строк отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot qatorlarini generatsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа генерация строк отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh hisobot qatorlarini generatsiya qilish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>StrongSeparation</Representation>
+									<ExtendedTooltip name="Группа_ГенерацияСтрокОтчетаРасширеннаяПодсказка" id="248"/>
+									<ChildItems>
+										<LabelDecoration name="Надпись_ГенерацияСтрокОтчета" id="85">
+											<HorizontalStretch>true</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Для автоматической генерации строк выделите область строк на макете и нажмите кнопку генерации строк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qatorlarni avtomatik yaratish uchun maketda qatorlar sohasini ajrating va qatorlarni yaratish tugmasini bosing</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Надпись_ГенерацияСтрокОтчетаКонтекстноеМеню" id="86"/>
+											<ExtendedTooltip name="Надпись_ГенерацияСтрокОтчетаРасширеннаяПодсказка" id="249"/>
+										</LabelDecoration>
+										<Button name="ГенерацияСтрок" id="87">
+											<Type>UsualButton</Type>
+											<Width>20</Width>
+											<CommandName>Form.Command.ГенерацияСтрок</CommandName>
+											<ExtendedTooltip name="ГенерацияСтрокРасширеннаяПодсказка" id="250"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа_ГенерацияКолонокОтчета" id="88">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация колонок отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot ustunlarini yaratish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа генерация колонок отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh hisobot ustunlarini generatsiya qilish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>StrongSeparation</Representation>
+									<ExtendedTooltip name="Группа_ГенерацияКолонокОтчетаРасширеннаяПодсказка" id="251"/>
+									<ChildItems>
+										<LabelDecoration name="Надпись_ГенерацияКолонокОтчета" id="92">
+											<HorizontalStretch>true</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Для автоматической генерации колонок выделите область колонок на макете и нажмите кнопку генерации колонок</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Avtomatik ustunlar yaratish uchun maketda ustunlar sohasini tanlang va ustunlar yaratish tugmasini bosing</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Надпись_ГенерацияКолонокОтчетаКонтекстноеМеню" id="93"/>
+											<ExtendedTooltip name="Надпись_ГенерацияКолонокОтчетаРасширеннаяПодсказка" id="252"/>
+										</LabelDecoration>
+										<Button name="ГенерацияКолонок" id="91">
+											<Type>UsualButton</Type>
+											<Width>20</Width>
+											<CommandName>Form.Command.ГенерацияКолонок</CommandName>
+											<ExtendedTooltip name="ГенерацияКолонокРасширеннаяПодсказка" id="253"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа_ГенерацияПоказателей" id="89">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация показателей отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot ko'rsatkichlarini generatsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа генерация показателей</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh ko'rsatkichlarni generatsiya qilish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>StrongSeparation</Representation>
+									<ExtendedTooltip name="Группа_ГенерацияПоказателейРасширеннаяПодсказка" id="254"/>
+									<ChildItems>
+										<LabelDecoration name="Надпись_ГенерацияПоказателейОтчета" id="94">
+											<HorizontalStretch>true</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>После генерации строк и колонок сгенерируйте показатели нажав кнопку генерации показателей</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qatorlar va ustunlar yaratilgandan keyin ko'rsatkichlarni yaratish tugmasini bosib, ko'rsatkichlarni yarating</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Надпись_ГенерацияПоказателейОтчетаКонтекстноеМеню" id="95"/>
+											<ExtendedTooltip name="Надпись_ГенерацияПоказателейОтчетаРасширеннаяПодсказка" id="255"/>
+										</LabelDecoration>
+										<Button name="ГенерацияПоказателей" id="90">
+											<Type>UsualButton</Type>
+											<Width>20</Width>
+											<CommandName>Form.Command.ГенерацияПоказателей</CommandName>
+											<ExtendedTooltip name="ГенерацияПоказателейРасширеннаяПодсказка" id="256"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ГенерацияОсновнойЧасти" id="13">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация основной части</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Asosiy qismini yaratish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация основной части</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Asosiy qismini yaratish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГенерацияОсновнойЧастиРасширеннаяПодсказка" id="257"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСтраницыГенерацияОсновнойЧасти" id="50">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация основной части</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Asosiy qismini yaratish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокСтраницыГенерацияОсновнойЧастиКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ЗаголовокСтраницыГенерацияОсновнойЧастиРасширеннаяПодсказка" id="258"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФормироватьСодержательнуюЧасть" id="96">
+									<DataPath>Объект.ФормироватьСодержательнуюЧасть</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Формировать основную часть</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Asosiy qismini shakllantirish</v8:content>
+										</v8:item>
+									</Title>
+									<TitleFont ref="sys:DefaultGUIFont" height="9" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФормироватьСодержательнуюЧастьКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ФормироватьСодержательнуюЧастьРасширеннаяПодсказка" id="259"/>
+								</CheckBoxField>
+								<LabelDecoration name="НадписьОсновнаяЧасть" id="98">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Основная часть отчета - область, содержащая таблицу, сформированную на основании структуры документа. Область содержит ячейки, связанные с показателями отчета и используется для просмотра, редактирования и импорта данных по показателям. В том случае, если показатель имеет раскрытие, в основной части отображается его итоговое значение.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobotning asosiy qismi - hujjat tuzilmasi asosida shakllangan jadvalni o'z ichiga oluvchi soha. Soha hisobot ko'rsatkichlari bilan bog'langan kataklarni o‘z ichiga oladi va ko'rsatkichlar bo‘yicha ma'lumotlarni ko‘rish, tahrirlash va import qilish uchun ishlatiladi. Agar ko'rsatkich batafsil ma'lumotga ega bo'lsa, asosiy qismda uning umumiy qiymati ko'rsatiladi.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьОсновнаяЧастьКонтекстноеМеню" id="99"/>
+									<ExtendedTooltip name="НадписьОсновнаяЧастьРасширеннаяПодсказка" id="260"/>
+								</LabelDecoration>
+								<UsualGroup name="НастройкаФормированияОсновнойЧасти" id="100">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Формирование основной части</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Asosiy qismini shakllantirish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройка формирования основной части</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Asosiy qismni shakllantirish sozlamalari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="НастройкаФормированияОсновнойЧастиРасширеннаяПодсказка" id="261"/>
+									<ChildItems>
+										<InputField name="ВыводитьНаименованияСтрок" id="101">
+											<DataPath>Объект.ВыводитьНаименованияСтрок</DataPath>
+											<ContextMenu name="ВыводитьНаименованияСтрокКонтекстноеМеню" id="102"/>
+											<ExtendedTooltip name="ВыводитьНаименованияСтрокРасширеннаяПодсказка" id="262"/>
+										</InputField>
+										<CheckBoxField name="ВыводитьНаименованиеКолонок" id="103">
+											<DataPath>Объект.ВыводитьНаименованияКолонок</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ВыводитьНаименованиеКолонокКонтекстноеМеню" id="104"/>
+											<ExtendedTooltip name="ВыводитьНаименованиеКолонокРасширеннаяПодсказка" id="263"/>
+										</CheckBoxField>
+										<UsualGroup name="Группа_НастройкаГруппировкиСтрок" id="194">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа настройка группировки строк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh qatorlarni guruhlash sozlamasi</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа настройка группировки строк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh qatorlarni guruhlash sozlamasi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>NormalSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа_НастройкаГруппировкиСтрокРасширеннаяПодсказка" id="264"/>
+											<ChildItems>
+												<InputField name="ГруппироватьПоСтрокам" id="105">
+													<DataPath>Объект.ГруппироватьПоСтрокам</DataPath>
+													<Visible>false</Visible>
+													<ContextMenu name="ГруппироватьПоСтрокамКонтекстноеМеню" id="106"/>
+													<ExtendedTooltip name="ГруппироватьПоСтрокамРасширеннаяПодсказка" id="265"/>
+													<Events>
+														<Event name="OnChange">ГруппироватьПоСтрокамПриИзменении</Event>
+													</Events>
+												</InputField>
+												<CheckBoxField name="Автоотступ" id="107">
+													<DataPath>Объект.Автоотступ</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="АвтоотступКонтекстноеМеню" id="108"/>
+													<ExtendedTooltip name="АвтоотступРасширеннаяПодсказка" id="266"/>
+												</CheckBoxField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ГенерацияОбластиЗаголовка" id="14">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация области заголовка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Sarlavha hududini generatsiya qilish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация области заголовка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Sarlavha hududini generatsiya qilish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГенерацияОбластиЗаголовкаРасширеннаяПодсказка" id="267"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСтраницыГенерацияОбластиЗаголовка" id="52">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация области заголовка</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Sarlavha hududini generatsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокСтраницыГенерацияОбластиЗаголовкаКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ЗаголовокСтраницыГенерацияОбластиЗаголовкаРасширеннаяПодсказка" id="268"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФормироватьЗаголовок" id="109">
+									<DataPath>Объект.ФормироватьЗаголовок</DataPath>
+									<TitleFont ref="sys:DefaultGUIFont" height="9" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФормироватьЗаголовокКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="ФормироватьЗаголовокРасширеннаяПодсказка" id="269"/>
+								</CheckBoxField>
+								<LabelDecoration name="НадписьГенерацияЗаголовка" id="111">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>В область заголовка выводится наименование отчета. Кроме того можно настроить вывод в эту область основных реквизитов экземпляра отчета: организация, сценарий, период, валюта и дополнительных параметров (состав дополнительных параметров задается для вида отчета).</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Sarlavha sohasiga hisobot nomi chiqariladi. Bundan tashqari, ushbu maydonga hisobot nusxasining asosiy rekvizitlarini chiqarishni sozlash mumkin: tashkilot, ssenariy, davr, valyuta va qoʻshimcha parametrlar (qo‘shimcha parametrlari tarkibi hisobot turi uchun belgilanadi).</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьГенерацияЗаголовкаКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="НадписьГенерацияЗаголовкаРасширеннаяПодсказка" id="270"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФормироватьШапку" id="113">
+									<DataPath>Объект.ФормироватьШапку</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФормироватьШапкуКонтекстноеМеню" id="114"/>
+									<ExtendedTooltip name="ФормироватьШапкуРасширеннаяПодсказка" id="271"/>
+								</CheckBoxField>
+								<CheckBoxField name="ФормироватьПараметры" id="115">
+									<DataPath>Объект.ФормироватьПараметры</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФормироватьПараметрыКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="ФормироватьПараметрыРасширеннаяПодсказка" id="272"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Page>
+						<Page name="ГенерацияМакетовРаскрытияПоказателей" id="15">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация макетов раскрытия показателей</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ko'rsatkichlarni ochish maketlarini generatsiya qilish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация макетов раскрытия показателей</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ko'rsatkichlarni ochish maketlarini generatsiya qilish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГенерацияМакетовРаскрытияПоказателейРасширеннаяПодсказка" id="273"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСтраницыГенерацияМакетовРаскрытияПоказателей" id="54">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация макетов раскрытия показателей</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Ko'rsatkichlarni ochish maketlarini generatsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокСтраницыГенерацияМакетовРаскрытияПоказателейКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ЗаголовокСтраницыГенерацияМакетовРаскрытияПоказателейРасширеннаяПодсказка" id="274"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФормироватьГруппыРаскрытияПоказатели" id="117">
+									<DataPath>Объект.ФормироватьГруппыРаскрытияПоказатели</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФормироватьГруппыРаскрытияПоказателиКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ФормироватьГруппыРаскрытияПоказателиРасширеннаяПодсказка" id="275"/>
+								</CheckBoxField>
+								<Table name="ГруппыРаскрытияПоказатели" id="119">
+									<Representation>List</Representation>
+									<ChangeRowSet>false</ChangeRowSet>
+									<ChangeRowOrder>false</ChangeRowOrder>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>ГруппыРаскрытияПоказатели</DataPath>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="ГруппыРаскрытияПоказателиКонтекстноеМеню" id="120"/>
+									<AutoCommandBar name="ГруппыРаскрытияПоказателиКоманднаяПанель" id="121">
+										<Autofill>false</Autofill>
+										<ChildItems>
+											<Button name="ГруппыРаскрытияПоказателиВыделитьВсе" id="126">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ВыделитьВсе</CommandName>
+												<ExtendedTooltip name="ГруппыРаскрытияПоказателиВыделитьВсеРасширеннаяПодсказка" id="276"/>
+											</Button>
+											<Button name="ГруппыРаскрытияПоказателиСнятьВыделение" id="127">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.СнятьВыделение</CommandName>
+												<ExtendedTooltip name="ГруппыРаскрытияПоказателиСнятьВыделениеРасширеннаяПодсказка" id="277"/>
+											</Button>
+										</ChildItems>
+									</AutoCommandBar>
+									<ExtendedTooltip name="ГруппыРаскрытияПоказателиРасширеннаяПодсказка" id="278"/>
+									<SearchStringAddition name="ГруппыРаскрытияПоказателиСтрокаПоиска" id="279">
+										<AdditionSource>
+											<Item>ГруппыРаскрытияПоказатели</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ГруппыРаскрытияПоказателиСтрокаПоискаКонтекстноеМеню" id="280"/>
+										<ExtendedTooltip name="ГруппыРаскрытияПоказателиСтрокаПоискаРасширеннаяПодсказка" id="281"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ГруппыРаскрытияПоказателиСостояниеПросмотра" id="282">
+										<AdditionSource>
+											<Item>ГруппыРаскрытияПоказатели</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ГруппыРаскрытияПоказателиСостояниеПросмотраКонтекстноеМеню" id="283"/>
+										<ExtendedTooltip name="ГруппыРаскрытияПоказателиСостояниеПросмотраРасширеннаяПодсказка" id="284"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ГруппыРаскрытияПоказателиУправлениеПоиском" id="285">
+										<AdditionSource>
+											<Item>ГруппыРаскрытияПоказатели</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ГруппыРаскрытияПоказателиУправлениеПоискомКонтекстноеМеню" id="286"/>
+										<ExtendedTooltip name="ГруппыРаскрытияПоказателиУправлениеПоискомРасширеннаяПодсказка" id="287"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<CheckBoxField name="ГруппыРаскрытияПоказателиПометка" id="122">
+											<DataPath>ГруппыРаскрытияПоказатели.Пометка</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<EditMode>EnterOnInput</EditMode>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ГруппыРаскрытияПоказателиПометкаКонтекстноеМеню" id="123"/>
+											<ExtendedTooltip name="ГруппыРаскрытияПоказателиПометкаРасширеннаяПодсказка" id="288"/>
+										</CheckBoxField>
+										<InputField name="ГруппыРаскрытияПоказателиГруппаРаскрытия" id="124">
+											<DataPath>ГруппыРаскрытияПоказатели.ГруппаРаскрытия</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ГруппыРаскрытияПоказателиГруппаРаскрытияКонтекстноеМеню" id="125"/>
+											<ExtendedTooltip name="ГруппыРаскрытияПоказателиГруппаРаскрытияРасширеннаяПодсказка" id="289"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="ГенерацияМакетовРаскрытияСтрок" id="22">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация макетов раскрытия строк</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qatorlarni ochish maketlarini yaratish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация макетов раскрытия строк</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qatorlarni ochish maketlarini yaratish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГенерацияМакетовРаскрытияСтрокРасширеннаяПодсказка" id="290"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСтраницыГенерацияМакетовРаскрытияСтрок" id="68">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация макетов раскрытия строк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qatorlarni ochish maketlarini yaratish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокСтраницыГенерацияМакетовРаскрытияСтрокКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="ЗаголовокСтраницыГенерацияМакетовРаскрытияСтрокРасширеннаяПодсказка" id="291"/>
+								</LabelDecoration>
+								<CheckBoxField name="ФормироватьРаскрытияСтрок" id="195">
+									<DataPath>Объект.ФормироватьРаскрытияСтрок</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ФормироватьРаскрытияСтрокКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="ФормироватьРаскрытияСтрокРасширеннаяПодсказка" id="292"/>
+								</CheckBoxField>
+								<LabelDecoration name="НадписьГенерацияМакетовРаскрытияСтрок" id="197">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Макеты раскрытия строк используются в бланке отображения для раскрытия в теле отчета. В случае, если используется режим расширенного импорта, то макеты группы аналитик строк располагаются сразу после областей вывода самих строк. Размер областей строк и их раскрытий выравнивается по максимально широкой области.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qatorlarni ochish maketlari, hisoboti tanasida ochish uchun ko'rsatish blankida ishlatiladi. Agar kengaytirilgan import rejimi ishlatilsa, qatorlar analitika guruhi maketlari o'sha qatorlarni chiqarish sohalaridan keyin joylashtiriladi. Qatorlar va ularning ochilishi sohalarining o'lchami eng keng soha bo'yicha tekislanadi.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьГенерацияМакетовРаскрытияСтрокКонтекстноеМеню" id="198"/>
+									<ExtendedTooltip name="НадписьГенерацияМакетовРаскрытияСтрокРасширеннаяПодсказка" id="293"/>
+								</LabelDecoration>
+								<UsualGroup name="Группа_ГенерацияМакетовРаскрытийСтрок" id="199">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выбор групп аналитик для строк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qatorlar uchun analitika guruhlarini tanlash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа генерация макетов раскрытий строк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh qatorlarni ochish maketlarini yaratish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="Группа_ГенерацияМакетовРаскрытийСтрокРасширеннаяПодсказка" id="294"/>
+									<ChildItems>
+										<Table name="ГруппыРаскрытияСтрок" id="200">
+											<Representation>List</Representation>
+											<ChangeRowSet>false</ChangeRowSet>
+											<ChangeRowOrder>false</ChangeRowOrder>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>ГруппыРаскрытияСтрок</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ГруппыРаскрытияСтрокКонтекстноеМеню" id="201"/>
+											<AutoCommandBar name="ГруппыРаскрытияСтрокКоманднаяПанель" id="202">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ГруппыРаскрытияСтрокВыделитьВсе_Колонки" id="211">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ВыделитьВсе_Колонки</CommandName>
+														<ExtendedTooltip name="ГруппыРаскрытияСтрокВыделитьВсе_КолонкиРасширеннаяПодсказка" id="295"/>
+													</Button>
+													<Button name="ГруппыРаскрытияСтрокСнятьВыделение_Колонки" id="212">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.СнятьВыделение_Колонки</CommandName>
+														<ExtendedTooltip name="ГруппыРаскрытияСтрокСнятьВыделение_КолонкиРасширеннаяПодсказка" id="296"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ГруппыРаскрытияСтрокРасширеннаяПодсказка" id="297"/>
+											<SearchStringAddition name="ГруппыРаскрытияСтрокСтрокаПоиска" id="298">
+												<AdditionSource>
+													<Item>ГруппыРаскрытияСтрок</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ГруппыРаскрытияСтрокСтрокаПоискаКонтекстноеМеню" id="299"/>
+												<ExtendedTooltip name="ГруппыРаскрытияСтрокСтрокаПоискаРасширеннаяПодсказка" id="300"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ГруппыРаскрытияСтрокСостояниеПросмотра" id="301">
+												<AdditionSource>
+													<Item>ГруппыРаскрытияСтрок</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ГруппыРаскрытияСтрокСостояниеПросмотраКонтекстноеМеню" id="302"/>
+												<ExtendedTooltip name="ГруппыРаскрытияСтрокСостояниеПросмотраРасширеннаяПодсказка" id="303"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ГруппыРаскрытияСтрокУправлениеПоиском" id="304">
+												<AdditionSource>
+													<Item>ГруппыРаскрытияСтрок</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ГруппыРаскрытияСтрокУправлениеПоискомКонтекстноеМеню" id="305"/>
+												<ExtendedTooltip name="ГруппыРаскрытияСтрокУправлениеПоискомРасширеннаяПодсказка" id="306"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<CheckBoxField name="ГруппыРаскрытияСтрокПометка" id="203">
+													<DataPath>ГруппыРаскрытияСтрок.Пометка</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ГруппыРаскрытияСтрокПометкаКонтекстноеМеню" id="204"/>
+													<ExtendedTooltip name="ГруппыРаскрытияСтрокПометкаРасширеннаяПодсказка" id="307"/>
+												</CheckBoxField>
+												<InputField name="ГруппыРаскрытияСтрокГруппаРаскрытия" id="205">
+													<DataPath>ГруппыРаскрытияСтрок.ГруппаРаскрытия</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ГруппыРаскрытияСтрокГруппаРаскрытияКонтекстноеМеню" id="206"/>
+													<ExtendedTooltip name="ГруппыРаскрытияСтрокГруппаРаскрытияРасширеннаяПодсказка" id="308"/>
+												</InputField>
+												<InputField name="ГруппыРаскрытияСтрокСтрокаОтчета" id="207">
+													<DataPath>ГруппыРаскрытияСтрок.СтрокаОтчета</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ГруппыРаскрытияСтрокСтрокаОтчетаКонтекстноеМеню" id="208"/>
+													<ExtendedTooltip name="ГруппыРаскрытияСтрокСтрокаОтчетаРасширеннаяПодсказка" id="309"/>
+												</InputField>
+												<CheckBoxField name="ГруппыРаскрытияСтрокФормироватьШапку" id="209">
+													<DataPath>ГруппыРаскрытияСтрок.ФормироватьШапку</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ГруппыРаскрытияСтрокФормироватьШапкуКонтекстноеМеню" id="210"/>
+													<ExtendedTooltip name="ГруппыРаскрытияСтрокФормироватьШапкуРасширеннаяПодсказка" id="310"/>
+												</CheckBoxField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ГлавноеМеню" id="16">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Главное меню</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Asosiy menyu</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Главное меню</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Asosiy menyu</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГлавноеМенюРасширеннаяПодсказка" id="311"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокОсновнаяСтраница" id="56">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Помощник работы с бланком отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot blankasi bilan ishlash yordamchisi</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокОсновнаяСтраницаКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="ЗаголовокОсновнаяСтраницаРасширеннаяПодсказка" id="312"/>
+								</LabelDecoration>
+								<RadioButtonField name="НачальноеЗаполнение" id="130">
+									<DataPath>ДействияПомощника</DataPath>
+									<RadioButtonType>Auto</RadioButtonType>
+									<ItemHeight>5</ItemHeight>
+									<ColumnsCount>1</ColumnsCount>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Cоздание бланка. Представление бланка отрисовывается вручную или импортируется из внешнего документа. На его основании формируется структура макета. При необходимости создаются макеты для групп раскрытия показателей и строк</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Blank yaratish. Blank koʻrinishi qoʻlda chiziladi yoki tashqi hujjatdan import qilinadi. Uning asosida maket tuzilmasi shakllantiriladi. Zarurat bo'lganda, ko'rsatkichlarni ochish guruhlari va qatorlar uchun maketlar yaratiladi.</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">0</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Редактирование существующего бланка отчета. Перегенерация представления бланка на основании существующей структуры отчета. Добавление/модификация макетов для групп раскрытия показателей и строк.</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Mavjud hisobot blankasini tahrirlash. Hisobotning mavjud tuzilmasi asosida blanka ko'rinishini qayta yaratish. Ko'rsatkichlar ochilish guruhlari va qatorlar uchun maketlarni qo‘shish/o'zgartirish.</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">1</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="НачальноеЗаполнениеКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="НачальноеЗаполнениеРасширеннаяПодсказка" id="313"/>
+								</RadioButtonField>
+							</ChildItems>
+						</Page>
+						<Page name="ФормированиеСодержимогоМакета" id="17">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Формирование содержимого макета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maket tarkibini shakllantirish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Формирование содержимого макета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maket tarkibini shakllantirish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ФормированиеСодержимогоМакетаРасширеннаяПодсказка" id="314"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокФормированиеМакета1" id="58">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Формирование содержимого макета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Maket tarkibini shakllantirish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокФормированиеМакета1КонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ЗаголовокФормированиеМакета1РасширеннаяПодсказка" id="315"/>
+								</LabelDecoration>
+								<LabelDecoration name="НадписьОписаниеГенерацияМакета1" id="132">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Формирование содержимого бланка возможно как вручную, так и импортировав внешний табличный документ.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Blank tarkibini shakllantirish qoʻlda ham, tashqi jadvalli hujjatni import qilish orqali ham mumkin.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьОписаниеГенерацияМакета1КонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="НадписьОписаниеГенерацияМакета1РасширеннаяПодсказка" id="316"/>
+								</LabelDecoration>
+								<CheckBoxField name="ИмпортИзВнешнегоФайла1" id="134">
+									<DataPath>ИмпортИзВнешнегоФайла</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИмпортИзВнешнегоФайла1КонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="ИмпортИзВнешнегоФайла1РасширеннаяПодсказка" id="317"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Page>
+						<Page name="ПараметрыБланкаОтчета" id="18">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Параметры бланка отчета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobot blanki parametrlari</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Параметры бланка отчета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobot blanki parametrlari</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ПараметрыБланкаОтчетаРасширеннаяПодсказка" id="318"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокПараметрыБланкаОтчета" id="60">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры бланка отчета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot blanki parametrlari</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокПараметрыБланкаОтчетаКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ЗаголовокПараметрыБланкаОтчетаРасширеннаяПодсказка" id="319"/>
+								</LabelDecoration>
+								<LabelDecoration name="ПараметрыБланкаОтчетаОписание" id="136">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры задают способ использования бланка отчета. В зависимости о того, какой тип бланка установлен. Для бланка для импорта кроме того важным является способ импорта, установленный в настройках для импорта, выбранных для этого бланка отчета.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Parametrlar hisobot blankasidan foydalanish usulini belgilaydi. Qaysi blanka tipi o'rnatilganiga qarab. Import uchun blank uchun bundan tashqari ushbu hisobot blankasi uchun tanlangan import sozlamalarida o‘rnatilgan import usuli ham muhimdir.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПараметрыБланкаОтчетаОписаниеКонтекстноеМеню" id="137"/>
+									<ExtendedTooltip name="ПараметрыБланкаОтчетаОписаниеРасширеннаяПодсказка" id="320"/>
+								</LabelDecoration>
+								<UsualGroup name="Группа_ТекущиеНастройкиБланка" id="138">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Текущие настройки бланка</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Blankning joriy sozlamalari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа текущие настройки бланка</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh blankning joriy sozlamalari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="Группа_ТекущиеНастройкиБланкаРасширеннаяПодсказка" id="321"/>
+									<ChildItems>
+										<LabelDecoration name="НадписьНастройкиБланка" id="139">
+											<TextColor>style:FieldSelectionBackColor</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Надпись настройки бланка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Yozuv blank sozlamalari</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="НадписьНастройкиБланкаКонтекстноеМеню" id="140"/>
+											<ExtendedTooltip name="НадписьНастройкиБланкаРасширеннаяПодсказка" id="322"/>
+										</LabelDecoration>
+										<CheckBoxField name="ИзменитьПараметрыБланка" id="141">
+											<DataPath>ИзменитьПараметрыБланка</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ИзменитьПараметрыБланкаКонтекстноеМеню" id="142"/>
+											<ExtendedTooltip name="ИзменитьПараметрыБланкаРасширеннаяПодсказка" id="323"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+						<Page name="ЗавершениеФормированияБланка" id="19">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Завершение формирования бланка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Blankni shakllantirishni yakunlash</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Завершение формирования бланка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Blankni shakllantirishni yakunlash</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ЗавершениеФормированияБланкаРасширеннаяПодсказка" id="324"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокЗавершениеФормированияБланка" id="62">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Завершение формирования бланка отчета.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot blankasini shakllantirishni yakunlash.</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокЗавершениеФормированияБланкаКонтекстноеМеню" id="63"/>
+									<ExtendedTooltip name="ЗаголовокЗавершениеФормированияБланкаРасширеннаяПодсказка" id="325"/>
+								</LabelDecoration>
+								<LabelDecoration name="НадписьЗавершениеФормирования" id="143">
+									<Height>3</Height>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Формирование бланка отчета завершено.  Можно завершить работу помощника либо перейти к автоматической генерации бланка отчета, чтобы сформировать макеты для групп раскрытия либо переформировать бланк отчета автоматически с учетом созданной структуры отчета.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisobot blankasini shakllantirish tugallandi. Yordamchi ishini yakunlash yoki ochib berish guruhlari uchun maketlar shakllantirish uchun hisobot blankasini avtomatik yaratishga oʻtish, yoki hisobot tuzilmasini hisobga olgan holda avtomatik qayta shakllantirish mumkin.</v8:content>
+										</v8:item>
+									</Title>
+									<VerticalAlign>Top</VerticalAlign>
+									<ContextMenu name="НадписьЗавершениеФормированияКонтекстноеМеню" id="144"/>
+									<ExtendedTooltip name="НадписьЗавершениеФормированияРасширеннаяПодсказка" id="326"/>
+								</LabelDecoration>
+								<CheckBoxField name="ПерейтиКАвтоматическойГенерацииБланка" id="145">
+									<DataPath>ПерейтиКАвтоматическойГенерацииБланка</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПерейтиКАвтоматическойГенерацииБланкаКонтекстноеМеню" id="146"/>
+									<ExtendedTooltip name="ПерейтиКАвтоматическойГенерацииБланкаРасширеннаяПодсказка" id="327"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Page>
+						<Page name="ГенерацияМакета" id="20">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация макета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maketni generatsiya qilish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Генерация макета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maketni generatsiya qilish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГенерацияМакетаРасширеннаяПодсказка" id="328"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокПараметрыГенерацияМакета" id="64">
+									<Height>2</Height>
+									<HorizontalStretch>true</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<Font ref="sys:DefaultGUIFont" height="12" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Генерация макета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Maketni generatsiya qilish</v8:content>
+										</v8:item>
+									</Title>
+									<HorizontalAlign>Center</HorizontalAlign>
+									<VerticalAlign>Center</VerticalAlign>
+									<ContextMenu name="ЗаголовокПараметрыГенерацияМакетаКонтекстноеМеню" id="65"/>
+									<ExtendedTooltip name="ЗаголовокПараметрыГенерацияМакетаРасширеннаяПодсказка" id="329"/>
+								</LabelDecoration>
+								<Table name="ПараметрыГенерации" id="147">
+									<Representation>Tree</Representation>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<InitialTreeView>ExpandAllLevels</InitialTreeView>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>ПараметрыГенерации</DataPath>
+									<RowPictureDataPath>ПараметрыГенерации.Отображается</RowPictureDataPath>
+									<RowsPicture>
+										<xr:Ref>CommonPicture.СостоянияДокумента</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+										<xr:TransparentPixel x="3" y="1"/>
+									</RowsPicture>
+									<SearchStringLocation>None</SearchStringLocation>
+									<ViewStatusLocation>None</ViewStatusLocation>
+									<SearchControlLocation>None</SearchControlLocation>
+									<ContextMenu name="ПараметрыГенерацииКонтекстноеМеню" id="148"/>
+									<AutoCommandBar name="ПараметрыГенерацииКоманднаяПанель" id="149"/>
+									<ExtendedTooltip name="ПараметрыГенерацииРасширеннаяПодсказка" id="330"/>
+									<SearchStringAddition name="ПараметрыГенерацииСтрокаПоиска" id="331">
+										<AdditionSource>
+											<Item>ПараметрыГенерации</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ПараметрыГенерацииСтрокаПоискаКонтекстноеМеню" id="332"/>
+										<ExtendedTooltip name="ПараметрыГенерацииСтрокаПоискаРасширеннаяПодсказка" id="333"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ПараметрыГенерацииСостояниеПросмотра" id="334">
+										<AdditionSource>
+											<Item>ПараметрыГенерации</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ПараметрыГенерацииСостояниеПросмотраКонтекстноеМеню" id="335"/>
+										<ExtendedTooltip name="ПараметрыГенерацииСостояниеПросмотраРасширеннаяПодсказка" id="336"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ПараметрыГенерацииУправлениеПоиском" id="337">
+										<AdditionSource>
+											<Item>ПараметрыГенерации</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ПараметрыГенерацииУправлениеПоискомКонтекстноеМеню" id="338"/>
+										<ExtendedTooltip name="ПараметрыГенерацииУправлениеПоискомРасширеннаяПодсказка" id="339"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<InputField name="ПараметрыГенерацииОбласть" id="152">
+											<DataPath>ПараметрыГенерации.Область</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ПараметрыГенерацииОбластьКонтекстноеМеню" id="153"/>
+											<ExtendedTooltip name="ПараметрыГенерацииОбластьРасширеннаяПодсказка" id="340"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</Page>
+						<Page name="СтандартнаяГенерация" id="21">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Стандартная генерация</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Standart generatsiya</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Стандартная генерация</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Standart generatsiya</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="СтандартнаяГенерацияРасширеннаяПодсказка" id="341"/>
+							<ChildItems>
+								<UsualGroup name="Группа_ЗаголовокСОтбором" id="182">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа заголовок с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tanlov bilan sarlavha</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа заголовок с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tanlov bilan sarlavha</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа_ЗаголовокСОтборомРасширеннаяПодсказка" id="342"/>
+									<ChildItems>
+										<CheckBoxField name="ФормироватьЗаголовок_СО" id="154">
+											<DataPath>Объект.ФормироватьЗаголовок</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ФормироватьЗаголовок_СОКонтекстноеМеню" id="155"/>
+											<ExtendedTooltip name="ФормироватьЗаголовок_СОРасширеннаяПодсказка" id="343"/>
+										</CheckBoxField>
+										<UsualGroup name="ГруппаЗаголовок" id="180">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Формировать заголовок отчета</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisobot sarlavhasini shakllantirish</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа заголовок</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh sarlavha</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<ExtendedTooltip name="ГруппаЗаголовокРасширеннаяПодсказка" id="344"/>
+											<ChildItems>
+												<CheckBoxField name="ФормироватьШапку_СО" id="156">
+													<DataPath>Объект.ФормироватьШапку</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ФормироватьШапку_СОКонтекстноеМеню" id="157"/>
+													<ExtendedTooltip name="ФормироватьШапку_СОРасширеннаяПодсказка" id="345"/>
+												</CheckBoxField>
+												<CheckBoxField name="ФормироватьПараметры_СО" id="158">
+													<DataPath>Объект.ФормироватьПараметры</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ФормироватьПараметры_СОКонтекстноеМеню" id="159"/>
+													<ExtendedTooltip name="ФормироватьПараметры_СОРасширеннаяПодсказка" id="346"/>
+												</CheckBoxField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа_СодержаниеСОтбором" id="183">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа содержание с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tarkib tanlov bilan</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа содержание с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tarkib tanlov bilan</v8:content>
+										</v8:item>
+									</ToolTip>
+									<HorizontalStretch>true</HorizontalStretch>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа_СодержаниеСОтборомРасширеннаяПодсказка" id="347"/>
+									<ChildItems>
+										<CheckBoxField name="ФормироватьСодержательнуюЧасть_СО" id="160">
+											<DataPath>Объект.ФормироватьСодержательнуюЧасть</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ФормироватьСодержательнуюЧасть_СОКонтекстноеМеню" id="161"/>
+											<ExtendedTooltip name="ФормироватьСодержательнуюЧасть_СОРасширеннаяПодсказка" id="348"/>
+										</CheckBoxField>
+										<UsualGroup name="ГруппаСодержание" id="181">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Формировать основную часть отчета</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisobotning asosiy qismini shakllantirish</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа содержание</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh tarkib</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<ExtendedTooltip name="ГруппаСодержаниеРасширеннаяПодсказка" id="349"/>
+											<ChildItems>
+												<CheckBoxField name="ВыводитьНаименованияСтрок_СО" id="162">
+													<DataPath>Объект.ВыводитьНаименованияСтрок</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ВыводитьНаименованияСтрок_СОКонтекстноеМеню" id="163"/>
+													<ExtendedTooltip name="ВыводитьНаименованияСтрок_СОРасширеннаяПодсказка" id="350"/>
+												</CheckBoxField>
+												<CheckBoxField name="ВыводитьНаименованиеКолонок_СО" id="164">
+													<DataPath>Объект.ВыводитьНаименованияКолонок</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ВыводитьНаименованиеКолонок_СОКонтекстноеМеню" id="165"/>
+													<ExtendedTooltip name="ВыводитьНаименованиеКолонок_СОРасширеннаяПодсказка" id="351"/>
+												</CheckBoxField>
+												<CheckBoxField name="ГруппироватьПоСтрокам_СО" id="166">
+													<DataPath>Объект.ГруппироватьПоСтрокам</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ГруппироватьПоСтрокам_СОКонтекстноеМеню" id="167"/>
+													<ExtendedTooltip name="ГруппироватьПоСтрокам_СОРасширеннаяПодсказка" id="352"/>
+													<Events>
+														<Event name="OnChange">ГруппироватьПоСтрокам_СОПриИзменении</Event>
+													</Events>
+												</CheckBoxField>
+												<CheckBoxField name="Автоотступ_СО" id="168">
+													<DataPath>Объект.Автоотступ</DataPath>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="Автоотступ_СОКонтекстноеМеню" id="169"/>
+													<ExtendedTooltip name="Автоотступ_СОРасширеннаяПодсказка" id="353"/>
+												</CheckBoxField>
+												<UsualGroup name="Группа_РаскрытияСтрок" id="190">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа раскрытия строк</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Qatorlarni ochish guruhi</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа раскрытия строк</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Qatorlarni ochish guruhi</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа_РаскрытияСтрокРасширеннаяПодсказка" id="354"/>
+													<ChildItems>
+														<CheckBoxField name="ФормироватьРаскрытияСтрок_СО" id="172">
+															<DataPath>Объект.ФормироватьРаскрытияСтрок</DataPath>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ФормироватьРаскрытияСтрок_СОКонтекстноеМеню" id="173"/>
+															<ExtendedTooltip name="ФормироватьРаскрытияСтрок_СОРасширеннаяПодсказка" id="355"/>
+														</CheckBoxField>
+														<Button name="ГруппыРаскрытияСтрок_СО" id="193">
+															<Type>UsualButton</Type>
+															<CommandName>Form.Command.ГруппыРаскрытияСтрок</CommandName>
+															<ExtendedTooltip name="ГруппыРаскрытияСтрок_СОРасширеннаяПодсказка" id="356"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа_ФормироватьРаскрытияСОтбором" id="184">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа формировать раскрытия с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tanlov bilan ochiqlarni  shakllantirish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа формировать раскрытия с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tanlov bilan ochiqlarni  shakllantirish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа_ФормироватьРаскрытияСОтборомРасширеннаяПодсказка" id="357"/>
+									<ChildItems>
+										<PictureDecoration name="Декорация_Раскрытие" id="186">
+											<Width>2</Width>
+											<Height>1</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<VerticalStretch>false</VerticalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация раскрытие</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Dekoratsiya ochilish</v8:content>
+												</v8:item>
+											</Title>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Декорация_РаскрытиеКонтекстноеМеню" id="187"/>
+											<ExtendedTooltip name="Декорация_РаскрытиеРасширеннаяПодсказка" id="358"/>
+										</PictureDecoration>
+										<UsualGroup name="Группа_ФормироватьРаскрытия" id="179">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Формировать макеты для вывода аналитических раскрытий</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Analitik ochilishlarni chiqarish uchun maketlar  shakllantirish</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа формировать раскрытия</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh ochiqlarni shakllantirish</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Vertical</Group>
+											<ExtendedTooltip name="Группа_ФормироватьРаскрытияРасширеннаяПодсказка" id="359"/>
+											<ChildItems>
+												<UsualGroup name="Группа_РаскрытияПоказателей" id="191">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа раскрытия показателей</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Ko'rsatkichlarni ochish guruhi</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа раскрытия показателей</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Ko'rsatkichlarni ochish guruhi</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Horizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="Группа_РаскрытияПоказателейРасширеннаяПодсказка" id="360"/>
+													<ChildItems>
+														<CheckBoxField name="ФормироватьГруппыРаскрытияПоказатели_СО" id="170">
+															<DataPath>Объект.ФормироватьГруппыРаскрытияПоказатели</DataPath>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="ФормироватьГруппыРаскрытияПоказатели_СОКонтекстноеМеню" id="171"/>
+															<ExtendedTooltip name="ФормироватьГруппыРаскрытияПоказатели_СОРасширеннаяПодсказка" id="361"/>
+														</CheckBoxField>
+														<Button name="ГруппыРаскрытияПоказателя_СО" id="192">
+															<Type>UsualButton</Type>
+															<CommandName>Form.Command.ГруппыРаскрытияПоказателя</CommandName>
+															<ExtendedTooltip name="ГруппыРаскрытияПоказателя_СОРасширеннаяПодсказка" id="362"/>
+														</Button>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа_ОтступыСОтбором" id="185">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отступы с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tanlov bilan otstuplar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отступы с отбором</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tanlov bilan otstuplar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа_ОтступыСОтборомРасширеннаяПодсказка" id="363"/>
+									<ChildItems>
+										<PictureDecoration name="Декорация_Отступы" id="188">
+											<Width>2</Width>
+											<Height>1</Height>
+											<HorizontalStretch>false</HorizontalStretch>
+											<VerticalStretch>false</VerticalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Декорация отступы</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Dekoratsiya otstupalar</v8:content>
+												</v8:item>
+											</Title>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Декорация_ОтступыКонтекстноеМеню" id="189"/>
+											<ExtendedTooltip name="Декорация_ОтступыРасширеннаяПодсказка" id="364"/>
+										</PictureDecoration>
+										<UsualGroup name="Группа_Отступы_СО" id="178">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Отступы от края таблицы</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Jadval chetidan bo‘shliqlar</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа отступы СО</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh SO otstuplar</v8:content>
+												</v8:item>
+											</ToolTip>
+											<HorizontalStretch>true</HorizontalStretch>
+											<Group>Horizontal</Group>
+											<ExtendedTooltip name="Группа_Отступы_СОРасширеннаяПодсказка" id="365"/>
+											<ChildItems>
+												<InputField name="ОтступПоГоризонтали_СО" id="176">
+													<DataPath>Объект.ОтступПоГоризонтали</DataPath>
+													<ContextMenu name="ОтступПоГоризонтали_СОКонтекстноеМеню" id="177"/>
+													<ExtendedTooltip name="ОтступПоГоризонтали_СОРасширеннаяПодсказка" id="366"/>
+												</InputField>
+												<InputField name="ОтступПоВертикали_СО" id="174">
+													<DataPath>Объект.ОтступПоВертикали</DataPath>
+													<ContextMenu name="ОтступПоВертикали_СОКонтекстноеМеню" id="175"/>
+													<ExtendedTooltip name="ОтступПоВертикали_СОРасширеннаяПодсказка" id="367"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.МастерГенерацииМакетаОтчета</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ГруппыРаскрытияПоказатели" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы раскрытия показатели</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruhlar ochish ko'rsatkichlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Пометка" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пометка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Belgi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ГруппаРаскрытия" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группы аналитик</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Analitika guruhlari</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ГруппыРаскрытия</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ФормироватьШапку" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Формировать шапку</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka tuzish</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ДействияПомощника" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выберите, какие действия должен совершить помощник</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yordamchi qaysi harakatlarni bajarishi kerakligini tanlang</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмпортИзВнешнегоФайла" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Импорт из внешнего табличного документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashqi jadvalli hujjatdan import qilish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИзменитьПараметрыБланка" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить параметры бланка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Blank parametrlari o'zgartirish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПерейтиКАвтоматическойГенерацииБланка" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перейти к автоматической генерации бланка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Blankni avtomatik yaratishga o‘tish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПараметрыГенерации" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры генерации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Generatsiya parametrlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Отображается" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отображается</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ko'rsatiladi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Область" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Область</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Soha</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ГруппыРаскрытияСтрок" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы раскрытия строк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlarni ochish guruhlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Пометка" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пометка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Belgi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ГруппаРаскрытия" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа раскрытия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ГруппыРаскрытия</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СтрокаОтчета" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Строка отчета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisobot qatori</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СтрокиОтчетов</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ФормироватьШапку" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Формировать шапку</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka tuzish</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПараметрыБланка" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры бланка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Blank parametrlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Код" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kod</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Наименование" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Nomi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Предустановленный" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Предустановленный</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oldindan o'rnatilgan</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Макет" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Макет</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РежимМастера" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Режим мастера</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustoz rejimi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаНазад" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда назад</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq orqaga</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда назад</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq orqaga</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Назад_Мастер</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаНазад</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаВперед" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда вперед</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq oldinga</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда вперед</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Buyruq oldinga</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Вперед_Мастер</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаВперед</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗагрузитьMXL" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить файл MXL</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>MXL faylini yuklash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить MXL</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>MXL yuklash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗагрузитьXLS" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить файл MS Excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>MS Excel faylini yuklash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить XLS</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>XLS yuklash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ПиктограммаФайла_Excel</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="2" y="13"/>
+			</Picture>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ГенерацияСтрок" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация строк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlar yaratish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация строк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlar yaratish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.СтрокиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="0" y="11"/>
+			</Picture>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ГенерацияКолонок" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация колонок</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustunlar generatsiyasi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация колонок</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ustunlar generatsiyasi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.КолонкиОтчета</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="1" y="10"/>
+			</Picture>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ГенерацияПоказателей" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация показателей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko'rsatkichlarni generatsiya qilish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Генерация показателей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko'rsatkichlarni generatsiya qilish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Структура</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="3" y="14"/>
+			</Picture>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВыделитьВсе" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выделить все</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hammasini tanlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выделить все</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hammasini tanlash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СнятьВыделение" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять выделение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ajratib olishni bekor qilish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять выделение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ajratib olishni bekor qilish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ГруппыРаскрытияСтрок" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы раскрытия строк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlarni ochish guruhlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы раскрытия строк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qatorlarni ochish guruhlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Настройка</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="11" y="13"/>
+			</Picture>
+			<Action>ГруппыРаскрытияСтрок</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ГруппыРаскрытияПоказателя" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы раскрытия показателя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko'rsatkichni ochish guruhlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группы раскрытия показателя</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ko'rsatkichni ochish guruhlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Настройка</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="11" y="13"/>
+			</Picture>
+			<Action>ГруппыРаскрытияПоказателя</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СнятьВыделение_Колонки" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять выделение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ajratib olishni bekor qilish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Снять выделение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ajratib olishni bekor qilish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.UncheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВыделитьВсе_Колонки" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выделить все</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hammasini tanlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выделить все</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hammasini tanlash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.CheckAll</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СформироватьМакетЗаново" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать заново</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qayta shakllantirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать макет бланка отчета заново.</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot blanki maketini qayta yaratish.</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СформироватьМакетЗаново</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ДополнитьМакет" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнить макет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Maketni to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнить существующий макет бланка отчета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisobot blankasi mavjud maketini to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДополнитьМакет</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="БланкОтчета">
+			<Type>
+				<v8:Type>cfg:CatalogRef.БланкиОтчетов</v8:Type>
+			</Type>
+			<KeyParameter>true</KeyParameter>
+		</Parameter>
+		<Parameter name="АдресПараметровБланкаОтчета">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="Макет">
+			<Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="РасширенныйСпособИмпорта">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="РежимМастера">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ЦветФонаОбластиЗаполняемогоПоказателя">
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ЦветФонаОбластиВычисляемогоПоказателя">
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ЦветФонаОбластиПараметра">
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ЦветФонаНаименования">
+			<Type>
+				<v8:Type>v8ui:Color</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ВидОтчета">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыОтчетов</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="БланкДляОтображения">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

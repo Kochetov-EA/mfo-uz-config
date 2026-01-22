@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Родитель" id="3">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="РодительExtendedTooltip" id="55"/>
+		</InputField>
+		<InputField name="Наименование" id="1">
+			<DataPath>Объект.Description</DataPath>
+			<DefaultItem>true</DefaultItem>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НаименованиеExtendedTooltip" id="56"/>
+		</InputField>
+		<InputField name="ТаблицаADO" id="33">
+			<DataPath>Объект.ТаблицаADO</DataPath>
+			<ContextMenu name="ТаблицаADOКонтекстноеМеню" id="34"/>
+			<ExtendedTooltip name="ТаблицаADOExtendedTooltip" id="57"/>
+		</InputField>
+		<InputField name="ПриемникПолноеИмяМетаданных" id="5">
+			<DataPath>Объект.ПриемникПолноеИмяМетаданных</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПриемникПолноеИмяМетаданныхКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ПриемникПолноеИмяМетаданныхExtendedTooltip" id="58"/>
+		</InputField>
+		<InputField name="ПриемникВладелецТабличнойЧасти" id="7">
+			<DataPath>Объект.ПриемникВладелецТабличнойЧасти</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПриемникВладелецТабличнойЧастиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ПриемникВладелецТабличнойЧастиExtendedTooltip" id="59"/>
+		</InputField>
+		<InputField name="ПриемникРодительСправочника" id="9">
+			<DataPath>Объект.ПриемникРодительСправочника</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПриемникРодительСправочникаКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="ПриемникРодительСправочникаExtendedTooltip" id="60"/>
+		</InputField>
+		<LabelField name="УникальныйИдентификаторПравилаИмпорта" id="53">
+			<DataPath>Объект.УникальныйИдентификаторПравилаИмпорта</DataPath>
+			<ContextMenu name="УникальныйИдентификаторПравилаИмпортаКонтекстноеМеню" id="54"/>
+			<ExtendedTooltip name="УникальныйИдентификаторПравилаИмпортаExtendedTooltip" id="61"/>
+		</LabelField>
+		<Pages name="ГруппаПравила" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа правила</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qoidalar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа правила</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qoidalar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаПравилаExtendedTooltip" id="62"/>
+			<ChildItems>
+				<Page name="Таблица" id="32">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правила</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qoidalar</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Таблица</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Jadval</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ТаблицаExtendedTooltip" id="63"/>
+				</Page>
+				<Page name="Правила" id="31">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правила XML</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>XML qoidalari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правила</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qoidalar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ПравилаExtendedTooltip" id="64"/>
+					<ChildItems>
+						<InputField name="ПравилаXML" id="28">
+							<DataPath>Объект.ПравилаXML</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<Height>10</Height>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="ПравилаXMLКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ПравилаXMLExtendedTooltip" id="65"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="СохраненнаяНастройка" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сохраненная настройка XML</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Saqlangan XML sozlamasi</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сохраненная настройка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Saqlangan sozlama</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СохраненнаяНастройкаExtendedTooltip" id="66"/>
+					<ChildItems>
+						<InputField name="СохраненнаяНастройкаXML" id="36">
+							<DataPath>Объект.СохраненнаяНастройкаXML</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="СохраненнаяНастройкаXMLКонтекстноеМеню" id="37"/>
+							<ExtendedTooltip name="СохраненнаяНастройкаXMLExtendedTooltip" id="67"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ПараметрыЗапроса" id="38">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры запроса</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>So'rov parametrlari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры запроса</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>So'rov parametrlari</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ПараметрыЗапросаExtendedTooltip" id="68"/>
+					<ChildItems>
+						<CheckBoxField name="Первые1" id="51">
+							<DataPath>Объект.Первые1</DataPath>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="Первые1КонтекстноеМеню" id="52"/>
+							<ExtendedTooltip name="Первые1ExtendedTooltip" id="69"/>
+						</CheckBoxField>
+						<Table name="Соединения" id="39">
+							<TitleLocation>Top</TitleLocation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Соединения</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СоединенияКонтекстноеМеню" id="40"/>
+							<AutoCommandBar name="СоединенияКоманднаяПанель" id="41"/>
+							<ExtendedTooltip name="СоединенияExtendedTooltip" id="70"/>
+							<SearchStringAddition name="СоединенияСтрокаПоиска" id="74">
+								<AdditionSource>
+									<Item>Соединения</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СоединенияСтрокаПоискаКонтекстноеМеню" id="75"/>
+								<ExtendedTooltip name="СоединенияСтрокаПоискаРасширеннаяПодсказка" id="76"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СоединенияСостояниеПросмотра" id="77">
+								<AdditionSource>
+									<Item>Соединения</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СоединенияСостояниеПросмотраКонтекстноеМеню" id="78"/>
+								<ExtendedTooltip name="СоединенияСостояниеПросмотраРасширеннаяПодсказка" id="79"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СоединенияУправлениеПоиском" id="80">
+								<AdditionSource>
+									<Item>Соединения</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СоединенияУправлениеПоискомКонтекстноеМеню" id="81"/>
+								<ExtendedTooltip name="СоединенияУправлениеПоискомРасширеннаяПодсказка" id="82"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="СоединенияТаблица" id="44">
+									<DataPath>Объект.Соединения.Таблица</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>1</Width>
+									<ContextMenu name="СоединенияТаблицаКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="СоединенияТаблицаExtendedTooltip" id="71"/>
+								</InputField>
+								<InputField name="СоединенияУсловие" id="46">
+									<DataPath>Объект.Соединения.Условие</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СоединенияУсловиеКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="СоединенияУсловиеExtendedTooltip" id="72"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<TextDocumentField name="Условие" id="48">
+							<DataPath>Объект.Условие</DataPath>
+							<Height>5</Height>
+							<ContextMenu name="УсловиеКонтекстноеМеню" id="49"/>
+							<ExtendedTooltip name="УсловиеExtendedTooltip" id="73"/>
+						</TextDocumentField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПравилаИмпортаТаблиц</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

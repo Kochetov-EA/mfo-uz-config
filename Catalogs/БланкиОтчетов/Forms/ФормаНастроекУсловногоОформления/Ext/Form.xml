@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Оформление таблицы</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Jadvalni rasmiylashtirish</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="НастройкиКДНастройкиУсловноеОформление" id="101">
+			<Representation>List</Representation>
+			<Autofill>true</Autofill>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>НастройкиКД.Settings.ConditionalAppearance</DataPath>
+			<SettingsNamedItemDetailedRepresentation>false</SettingsNamedItemDetailedRepresentation>
+			<ContextMenu name="НастройкиКДНастройкиУсловноеОформлениеКонтекстноеМеню" id="102"/>
+			<AutoCommandBar name="НастройкиКДНастройкиУсловноеОформлениеКоманднаяПанель" id="103">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<ButtonGroup name="НастройкиКДНастройкиУсловноеОформлениеГруппа1" id="116">
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеГруппа1РасширеннаяПодсказка" id="117"/>
+						<ChildItems>
+							<Button name="ФормаПрименить" id="99">
+								<Type>CommandBarButton</Type>
+								<Representation>PictureAndText</Representation>
+								<DefaultButton>true</DefaultButton>
+								<CommandName>Form.Command.Применить</CommandName>
+								<ExtendedTooltip name="ФормаПрименитьРасширеннаяПодсказка" id="100"/>
+							</Button>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеДобавить" id="114">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.Add</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеДобавитьРасширеннаяПодсказка" id="115"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеСкопировать" id="118">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.Copy</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеСкопироватьРасширеннаяПодсказка" id="119"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеИзменить" id="120">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.Change</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеИзменитьРасширеннаяПодсказка" id="121"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеУдалить" id="122">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.Delete</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеУдалитьРасширеннаяПодсказка" id="123"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеЗакончитьРедактирование" id="124">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.EndEdit</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеЗакончитьРедактированиеРасширеннаяПодсказка" id="125"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеПереместитьВверх" id="126">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.MoveUp</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеПереместитьВверхРасширеннаяПодсказка" id="127"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеПереместитьВниз" id="140">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.MoveDown</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеПереместитьВнизРасширеннаяПодсказка" id="141"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеПодробно" id="130">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.Detailed</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеПодробноРасширеннаяПодсказка" id="131"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеУстановитьПредставление" id="132">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.SetPresentation</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеУстановитьПредставлениеРасширеннаяПодсказка" id="133"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеУстановитьФлажки" id="134">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.CheckAll</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеУстановитьФлажкиРасширеннаяПодсказка" id="135"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеСнятьФлажки" id="136">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.UncheckAll</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеСнятьФлажкиРасширеннаяПодсказка" id="137"/>
+					</Button>
+					<Button name="НастройкиКДНастройкиУсловноеОформлениеСвойстваЭлементаПользовательскойНастройки" id="138">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.НастройкиКДНастройкиУсловноеОформление.StandardCommand.UserSettingItemProperties</CommandName>
+						<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеСвойстваЭлементаПользовательскойНастройкиРасширеннаяПодсказка" id="139"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеРасширеннаяПодсказка" id="104"/>
+			<SearchStringAddition name="НастройкиКДНастройкиУсловноеОформлениеСтрокаПоиска" id="105">
+				<AdditionSource>
+					<Item>НастройкиКДНастройкиУсловноеОформление</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НастройкиКДНастройкиУсловноеОформлениеСтрокаПоискаКонтекстноеМеню" id="106"/>
+				<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеСтрокаПоискаРасширеннаяПодсказка" id="107"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="НастройкиКДНастройкиУсловноеОформлениеСостояниеПросмотра" id="108">
+				<AdditionSource>
+					<Item>НастройкиКДНастройкиУсловноеОформление</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НастройкиКДНастройкиУсловноеОформлениеСостояниеПросмотраКонтекстноеМеню" id="109"/>
+				<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеСостояниеПросмотраРасширеннаяПодсказка" id="110"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="НастройкиКДНастройкиУсловноеОформлениеУправлениеПоиском" id="111">
+				<AdditionSource>
+					<Item>НастройкиКДНастройкиУсловноеОформление</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="НастройкиКДНастройкиУсловноеОформлениеУправлениеПоискомКонтекстноеМеню" id="112"/>
+				<ExtendedTooltip name="НастройкиКДНастройкиУсловноеОформлениеУправлениеПоискомРасширеннаяПодсказка" id="113"/>
+			</SearchControlAddition>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Бланк" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Бланк</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Blank</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.БланкиОтчетов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НастройкиКД" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки КД</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>KD sozlamalari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>dcsset:SettingsComposer</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Применить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qo'llash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qo'llash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Применить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="Бланк">
+			<Type>
+				<v8:Type>cfg:CatalogRef.БланкиОтчетов</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="АдресСхемыСКД">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

@@ -1,0 +1,753 @@
+﻿<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <form name=testform>
+        Выберите ключ <br />
+        <select name="key"></select><br />
+        <textarea name="data"></textarea><br />
+        <button onclick="sign()" type="button">Подписать</button><br />
+        <button onclick="append_pkcs7_attached()" type="button">Подписать вторым ключом</button><br />
+        <button onclick="get_pkcs7_attached_info()" type="button">Расшифровать подпись</button><br />
+        <button onclick="sign_idcard()" type="button">Подписать USB-токеном</button><br />
+        <button onclick="append_pkcs7_attached_idcard()" type="button">Подписать USB-токеном (вторая сторона))</button><br />
+        pkcs7<br />
+        <textarea name="pkcs7"></textarea><br />
+        sn<br />
+        <textarea name="sn"></textarea><br />
+        signature_hex<br />
+        <textarea name="signature_hex"></textarea><br />
+        timestamp<br />
+        <textarea name="timestamp"></textarea><br />
+        pkcs7tst<br />
+        <textarea name="pkcs7tst"></textarea><br />
+        isBase64<br />
+        <input type="checkbox" id="isBase64" name="isBase64" value="false">
+    </form>
+
+    <script language="javascript">
+
+        function getDataFromJavaScript() {
+            return document.testform.pkcs7.value;
+        }
+
+        function getIP() {
+            var xmlHttp = new XMLHttpRequest();
+            xmlHttp.open("GET", "https://api.ipify.org", false); // true for asynchronous 
+            xmlHttp.send(null);
+            return xmlHttp.responseText;
+        };
+
+        (function (global) {
+            'use strict';
+            // existing version for noConflict()
+            var _Base64 = global.Base64;
+            var version = "2.1.4";
+            // if node.js, we use Buffer
+            var buffer;
+            if (typeof module !== 'undefined' && module.exports) {
+                buffer = require('buffer').Buffer;
+            }
+            // constants
+            var b64chars
+                = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+            var b64tab = function (bin) {
+                var t = {};
+                for (var i = 0, l = bin.length; i < l; i++) t[bin.charAt(i)] = i;
+                return t;
+            }(b64chars);
+            var fromCharCode = String.fromCharCode;
+            // encoder stuff
+            var cb_utob = function (c) {
+                if (c.length < 2) {
+                    var cc = c.charCodeAt(0);
+                    return cc < 0x80 ? c
+                        : cc < 0x800 ? (fromCharCode(0xc0 | (cc >>> 6))
+                            + fromCharCode(0x80 | (cc & 0x3f)))
+                            : (fromCharCode(0xe0 | ((cc >>> 12) & 0x0f))
+                                + fromCharCode(0x80 | ((cc >>> 6) & 0x3f))
+                                + fromCharCode(0x80 | (cc & 0x3f)));
+                } else {
+                    var cc = 0x10000
+                        + (c.charCodeAt(0) - 0xD800) * 0x400
+                        + (c.charCodeAt(1) - 0xDC00);
+                    return (fromCharCode(0xf0 | ((cc >>> 18) & 0x07))
+                        + fromCharCode(0x80 | ((cc >>> 12) & 0x3f))
+                        + fromCharCode(0x80 | ((cc >>> 6) & 0x3f))
+                        + fromCharCode(0x80 | (cc & 0x3f)));
+                }
+            };
+            var re_utob = /[\uD800-\uDBFF][\uDC00-\uDFFFF]|[^\x00-\x7F]/g;
+            var utob = function (u) {
+                return u.replace(re_utob, cb_utob);
+            };
+            var cb_encode = function (ccc) {
+                var padlen = [0, 2, 1][ccc.length % 3],
+                    ord = ccc.charCodeAt(0) << 16
+                        | ((ccc.length > 1 ? ccc.charCodeAt(1) : 0) << 8)
+                        | ((ccc.length > 2 ? ccc.charCodeAt(2) : 0)),
+                    chars = [
+                        b64chars.charAt(ord >>> 18),
+                        b64chars.charAt((ord >>> 12) & 63),
+                        padlen >= 2 ? '=' : b64chars.charAt((ord >>> 6) & 63),
+                        padlen >= 1 ? '=' : b64chars.charAt(ord & 63)
+                    ];
+                return chars.join('');
+            };
+            var btoa = global.btoa ? function (b) {
+                return global.btoa(b);
+            } : function (b) {
+                return b.replace(/[\s\S]{1,3}/g, cb_encode);
+            };
+            var _encode = buffer
+                ? function (u) { return (new buffer(u)).toString('base64') }
+                : function (u) { return btoa(utob(u)) }
+                ;
+            var encode = function (u, urisafe) {
+                return !urisafe
+                    ? _encode(u)
+                    : _encode(u).replace(/[+\/]/g, function (m0) {
+                        return m0 == '+' ? '-' : '_';
+                    }).replace(/=/g, '');
+            };
+            var encodeURI = function (u) { return encode(u, true) };
+            // decoder stuff
+            var re_btou = new RegExp([
+                '[\xC0-\xDF][\x80-\xBF]',
+                '[\xE0-\xEF][\x80-\xBF]{2}',
+                '[\xF0-\xF7][\x80-\xBF]{3}'
+            ].join('|'), 'g');
+            var cb_btou = function (cccc) {
+                switch (cccc.length) {
+                    case 4:
+                        var cp = ((0x07 & cccc.charCodeAt(0)) << 18)
+                            | ((0x3f & cccc.charCodeAt(1)) << 12)
+                            | ((0x3f & cccc.charCodeAt(2)) << 6)
+                            | (0x3f & cccc.charCodeAt(3)),
+                            offset = cp - 0x10000;
+                        return (fromCharCode((offset >>> 10) + 0xD800)
+                            + fromCharCode((offset & 0x3FF) + 0xDC00));
+                    case 3:
+                        return fromCharCode(
+                            ((0x0f & cccc.charCodeAt(0)) << 12)
+                            | ((0x3f & cccc.charCodeAt(1)) << 6)
+                            | (0x3f & cccc.charCodeAt(2))
+                        );
+                    default:
+                        return fromCharCode(
+                            ((0x1f & cccc.charCodeAt(0)) << 6)
+                            | (0x3f & cccc.charCodeAt(1))
+                        );
+                }
+            };
+            var btou = function (b) {
+                return b.replace(re_btou, cb_btou);
+            };
+            var cb_decode = function (cccc) {
+                var len = cccc.length,
+                    padlen = len % 4,
+                    n = (len > 0 ? b64tab[cccc.charAt(0)] << 18 : 0)
+                        | (len > 1 ? b64tab[cccc.charAt(1)] << 12 : 0)
+                        | (len > 2 ? b64tab[cccc.charAt(2)] << 6 : 0)
+                        | (len > 3 ? b64tab[cccc.charAt(3)] : 0),
+                    chars = [
+                        fromCharCode(n >>> 16),
+                        fromCharCode((n >>> 8) & 0xff),
+                        fromCharCode(n & 0xff)
+                    ];
+                chars.length -= [0, 0, 2, 1][padlen];
+                return chars.join('');
+            };
+            var atob = global.atob ? function (a) {
+                return global.atob(a);
+            } : function (a) {
+                return a.replace(/[\s\S]{1,4}/g, cb_decode);
+            };
+            var _decode = buffer
+                ? function (a) { return (new buffer(a, 'base64')).toString() }
+                : function (a) { return btou(atob(a)) };
+            var decode = function (a) {
+                return _decode(
+                    a.replace(/[-_]/g, function (m0) { return m0 == '-' ? '+' : '/' })
+                        .replace(/[^A-Za-z0-9\+\/]/g, '')
+                );
+            };
+            var noConflict = function () {
+                var Base64 = global.Base64;
+                global.Base64 = _Base64;
+                return Base64;
+            };
+            // export Base64
+            global.Base64 = {
+                VERSION: version,
+                atob: atob,
+                btoa: btoa,
+                fromBase64: decode,
+                toBase64: encode,
+                utob: utob,
+                encode: encode,
+                encodeURI: encodeURI,
+                btou: btou,
+                decode: decode,
+                noConflict: noConflict
+            };
+            // if ES5 is available, make Base64.extendString() available
+            if (typeof Object.defineProperty === 'function') {
+                var noEnum = function (v) {
+                    return { value: v, enumerable: false, writable: true, configurable: true };
+                };
+                global.Base64.extendString = function () {
+                    Object.defineProperty(
+                        String.prototype, 'fromBase64', noEnum(function () {
+                            return decode(this)
+                        }));
+                    Object.defineProperty(
+                        String.prototype, 'toBase64', noEnum(function (urisafe) {
+                            return encode(this, urisafe)
+                        }));
+                    Object.defineProperty(
+                        String.prototype, 'toBase64URI', noEnum(function () {
+                            return encode(this, true)
+                        }));
+                };
+            }
+            // that's it!
+        })(this);
+
+        CAPIWS = {
+            URL: (window.location.protocol.toLowerCase() === "https:" ? "wss://127.0.0.1:64443" : "ws://127.0.0.1:64646") + "/service/cryptapi",
+            callFunction: function (funcDef, callback, error) {
+                if (!window.WebSocket) {
+                    if (error)
+                        error();
+                    return;
+                }
+                var socket;
+                try {
+                    socket = new WebSocket(this.URL);
+                } catch (e) {
+                    error(e);
+                }
+                socket.onerror = function (e) {
+                    if (error)
+                        error(e);
+                };
+                socket.onmessage = function (event) {
+                    var data = JSON.parse(event.data);
+                    socket.close();
+                    callback(event, data);
+                };
+                socket.onopen = function () {
+                    socket.send(JSON.stringify(funcDef));
+                };
+            },
+            version: function (callback, error) {
+                if (!window.WebSocket) {
+                    if (error)
+                        error();
+                    return;
+                }
+                var socket;
+                try {
+                    socket = new WebSocket(this.URL);
+                } catch (e) {
+                    error(e);
+                }
+                socket.onerror = function (e) {
+                    if (error)
+                        error(e);
+                };
+                socket.onmessage = function (event) {
+                    var data = JSON.parse(event.data);
+                    socket.close();
+                    callback(event, data);
+                };
+                socket.onopen = function () {
+                    var o = { name: 'version' };
+                    socket.send(JSON.stringify(o));
+                };
+            },
+            apidoc: function (callback, error) {
+                if (!window.WebSocket) {
+                    if (error)
+                        error();
+                    return;
+                }
+                var socket;
+                try {
+                    socket = new WebSocket(this.URL);
+                } catch (e) {
+                    error(e);
+                }
+                socket.onerror = function (e) {
+                    if (error)
+                        error(e);
+                };
+                socket.onmessage = function (event) {
+                    var data = JSON.parse(event.data);
+                    socket.close();
+                    callback(event, data);
+                };
+                socket.onopen = function () {
+                    var o = { name: 'apidoc' };
+                    socket.send(JSON.stringify(o));
+                };
+            },
+            apikey: function (domainAndKey, callback, error) {
+                if (!window.WebSocket) {
+                    if (error)
+                        error();
+                    return;
+                }
+                var socket;
+                try {
+                    socket = new WebSocket(this.URL);
+                } catch (e) {
+                    error(e);
+                }
+                socket.onerror = function (e) {
+                    if (error)
+                        error(e);
+                };
+                socket.onmessage = function (event) {
+                    var data = JSON.parse(event.data);
+                    socket.close();
+                    callback(event, data);
+                };
+                socket.onopen = function () {
+                    var o = { name: 'apikey', arguments: domainAndKey };
+                    socket.send(JSON.stringify(o));
+                };
+            }
+        };
+        window.document.body.onload = function (e) {
+            CAPIWS.apikey([
+                'localhost', '96D0C1491615C82B9A54D9989779DF825B690748224C2B04F500F370D51827CE2644D8D4A82C18184D73AB8530BB8ED537269603F61DB0D03D2104ABF789970B',
+                '127.0.0.1', 'A7BCFA5D490B351BE0754130DF03A068F855DB4333D43921125B9CF2670EF6A40370C646B90401955E1F7BC9CDBF59CE0B2C5467D820BE189C845D0B79CFC96F',
+                'null', 'E0A205EC4E7B78BBB56AFF83A733A1BB9FD39D562E67978CC5E7D73B0951DB1954595A20672A63332535E13CC6EC1E1FC8857BB09E0855D7E76E411B6FA16E9D',
+                'clobus.uz', '3E137A2DCD7B5209D8A0BB329958615705B13BC5A4400BFAD3F4DAACFEB24D0857EAA77FB40F8A6F1C37A6D2AB00FBF7EF0301C8A19CF1E30BA4C0E94E96EF01',
+                'dicloud.uz', '98C9682821B704AF69A6FBFC73FF06895AA6C3593410E684E397299DB50953E32FC6FF9377E44697B2DA2CC83DAE634919F3B36557B6D5796C4C5166EC943968',
+                'web2.dicloud.uz', '3E8F40054570F189B9B4E6656077021F740FC5976F7A8E008135DF7F5AB77561874CD0DF6C0BE4F1E7A37C4420FC043D70EF30E3A9277798E2546F3E1ADE1DE3',
+                'web3.dicloud.uz', 'EE56108062D7E7660217C03A44AA1E88C76C12818DD427A7D80F761B21839FE89E40E0F6CD8CD4BDFA424A73A728768294C9031613AE44AA3CEC9DF28E01AC29'
+            ], function (event, data) {
+                if (data.success) {
+                    loadKeys();
+                } else {
+                    //alert(data.reason);
+                }
+            }, function (e) {
+                //alert(e);
+            })
+        };
+
+        String.prototype.splitKeep = function (splitter, ahead) {
+            var self = this;
+            var result = [];
+            if (splitter != '') {
+                // Substitution of matched string
+                function getSubst(value) {
+                    var substChar = value[0] == '0' ? '1' : '0';
+                    var subst = '';
+                    for (var i = 0; i < value.length; i++) {
+                        subst += substChar;
+                    }
+                    return subst;
+                };
+                var matches = [];
+                // Getting mached value and its index
+                var replaceName = splitter instanceof RegExp ? "replace" : "replaceAll";
+                var r = self[replaceName](splitter, function (m, i, e) {
+                    matches.push({ value: m, index: i });
+                    return getSubst(m);
+                });
+                // Finds split substrings
+                var lastIndex = 0;
+                for (var i = 0; i < matches.length; i++) {
+                    var m = matches[i];
+                    var nextIndex = ahead == true ? m.index : m.index + m.value.length;
+                    if (nextIndex != lastIndex) {
+                        var part = self.substring(lastIndex, nextIndex);
+                        result.push(part);
+                        lastIndex = nextIndex;
+                    }
+                };
+                if (lastIndex < self.length) {
+                    var part = self.substring(lastIndex, self.length);
+                    result.push(part);
+                };
+            }
+            else {
+                result.add(self);
+            };
+            return result;
+        };
+
+        var getX500Val = function (s, f) {
+            var res = s.splitKeep(/,[A-Z]+=/g, true);
+            for (var i in res) {
+                var n = res[i].search(f + "=");
+                if (n !== -1) {
+                    return res[i].slice(n + f.length + 1);
+                }
+            }
+            return "";
+        };
+
+        var listCertKeyCertificates = function (items, allDisks, diskIndex, callback) {
+            if (parseInt(diskIndex) + 1 > allDisks.length) {
+                callback();
+                return;
+            }
+            CAPIWS.callFunction({ plugin: "certkey", name: "list_certificates", arguments: [allDisks[diskIndex]] }, function (event, data) {
+                if (data.success) {
+                    for (var rec in data.certificates) {
+                        var el = data.certificates[rec];
+                        var x500name_ex = el.subjectName.toUpperCase();
+                        x500name_ex = x500name_ex.replace("1.2.860.3.16.1.1=", "INN=");
+                        x500name_ex = x500name_ex.replace("1.2.860.3.16.1.2=", "PINFL=");
+                        var vo = {
+                            disk: el.disk,
+                            path: el.path,
+                            name: el.name,
+                            serialNumber: el.serialNumber,
+                            subjectName: el.subjectName,
+                            validFrom: new Date(el.validFrom),
+                            validTo: new Date(el.validTo),
+                            issuerName: el.issuerName,
+                            publicKeyAlgName: el.publicKeyAlgName,
+                            CN: getX500Val(x500name_ex, "CN"),
+                            TIN: (getX500Val(x500name_ex, "INITIALS") ? getX500Val(x500name_ex, "INITIALS") : (getX500Val(x500name_ex, "INN") ? getX500Val(x500name_ex, "INN") : getX500Val(x500name_ex, "UID"))),
+                            UID: getX500Val(x500name_ex, "UID"),
+                            PINFL: getX500Val(x500name_ex, "PINFL"),
+                            O: getX500Val(x500name_ex, "O"),
+                            T: getX500Val(x500name_ex, "T"),
+                            type: 'certkey'
+                        };
+                        items.push(vo);
+                    }
+                    listCertKeyCertificates(items, allDisks, parseInt(diskIndex) + 1, callback);
+                } else {
+                    //alert(data.reason);
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        }
+
+        var fillCertKeys = function (items, callback) {
+            var allDisks = [];
+            CAPIWS.callFunction({ plugin: "certkey", name: "list_disks" }, function (event, data) {
+                if (data.success) {
+                    for (var rec in data.disks) {
+                        allDisks.push(data.disks[rec]);
+                        if (parseInt(rec) + 1 >= data.disks.length) {
+                            listCertKeyCertificates(items, allDisks, 0, function () {
+                                callback();
+                            });
+                        }
+                    }
+                } else {
+                    //alert(data.reason);
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+        var listPfxCertificates = function (items, allDisks, diskIndex, callback) {
+            if (parseInt(diskIndex) + 1 > allDisks.length) {
+                callback();
+                return;
+            }
+            CAPIWS.callFunction({ plugin: "pfx", name: "list_certificates", arguments: [allDisks[diskIndex]] }, function (event, data) {
+                if (data.success) {
+                    for (var rec in data.certificates) {
+                        var el = data.certificates[rec];
+                        var x500name_ex = el.alias.toUpperCase();
+                        x500name_ex = x500name_ex.replace("1.2.860.3.16.1.1=", "INN=");
+                        x500name_ex = x500name_ex.replace("1.2.860.3.16.1.2=", "PINFL=");
+                        var vo = {
+                            disk: el.disk,
+                            path: el.path,
+                            name: el.name,
+                            alias: el.alias,
+                            serialNumber: getX500Val(x500name_ex, "SERIALNUMBER"),
+                            validFrom: new Date(getX500Val(x500name_ex, "VALIDFROM").replace(/\./g, "-")),
+                            validTo: new Date(getX500Val(x500name_ex, "VALIDTO").replace(/\./g, "-")),
+                            CN: getX500Val(x500name_ex, "CN"),
+                            TIN: (getX500Val(x500name_ex, "INN") ? getX500Val(x500name_ex, "INN") : getX500Val(x500name_ex, "UID")),
+                            UID: getX500Val(x500name_ex, "UID"),
+                            PINFL: getX500Val(x500name_ex, "PINFL"),
+                            O: getX500Val(x500name_ex, "O"),
+                            T: getX500Val(x500name_ex, "T"),
+                            type: 'pfx'
+                        };
+                        items.push(vo);
+                    }
+                    listPfxCertificates(items, allDisks, parseInt(diskIndex) + 1, callback);
+                } else {
+                    //alert(data.reason);
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+        var fillPfxs = function (items, callback) {
+            var allDisks = [];
+            CAPIWS.callFunction({ plugin: "pfx", name: "list_disks" }, function (event, data) {
+                if (data.success) {
+                    var disks = data.disks;
+                    for (var rec in disks) {
+                        allDisks.push(data.disks[rec]);
+                        if (parseInt(rec) + 1 >= data.disks.length) {
+                            listPfxCertificates(items, allDisks, 0, function () {
+                                callback();
+                            });
+                        }
+                    }
+                } else {
+                    //alert(data.reason);
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+        loadKeys = function () {
+            var combo = document.testform.key;
+            combo.length = 0;
+
+            var items = [];
+            fillCertKeys(items, function () {
+
+                fillPfxs(items, function () {
+
+                    for (var itm in items) {
+                        var vo = items[itm]
+                        var opt = document.createElement('option');
+                        opt.innerHTML = vo.TIN + " - " + vo.CN;
+                        opt.value = JSON.stringify(vo);
+                        combo.appendChild(opt);
+                    }
+                });
+
+            });
+        };
+
+        var postLoadKey = function (id, vo, reload) { 
+        
+            if (document.testform.isBase64.checked) {
+            	dataValue = document.testform.data.value;	
+            } else {
+            	dataValue = Base64.encode(document.testform.data.value);
+            }                                 
+                                   
+            CAPIWS.callFunction({ plugin: "pkcs7", name: "create_pkcs7", arguments: [dataValue, id, 'no'] }, function (event, data) {
+                if (data.success) {
+                    document.testform.pkcs7.value = data.pkcs7_64;
+                    document.testform.sn.value = data.signer_serial_number;
+                    document.testform.signature_hex.value = data.signature_hex;
+                } else {
+                    if (reload && (data.reason === "Ключ по идентификатору не найден")) {
+                        reload();
+                    } else {
+                        document.testform.pkcs7.value = data.reason; //alert(data.reason);
+                    }
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+        var loadPfxKey = function (vo) {
+            CAPIWS.callFunction({ plugin: "pfx", name: "load_key", arguments: [vo.disk, vo.path, vo.name, vo.alias] }, function (event, data) {
+                if (data.success) {
+                    var id = data.keyId;
+                    window.sessionStorage.setItem(vo.serialNumber, id);
+                    postLoadKey(id, vo);
+                } else {
+                    document.testform.pkcs7.value = data.reason; //alert(data.reason);
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+        sign = function () {
+            document.testform.pkcs7.value = "";
+            document.testform.signature_hex.value = "";
+            document.testform.sn.value = "";
+            var itm = document.testform.key.value;
+            if (itm) {
+                var vo = JSON.parse(itm);
+                if (vo.type === "certkey") {
+                    CAPIWS.callFunction({ plugin: "certkey", name: "load_key", arguments: [vo.disk, vo.path, vo.name, vo.serialNumber] }, function (event, data) {
+                        if (data.success) {
+                            var id = data.keyId;
+                            postLoadKey(id, vo);
+                        } else {
+                            document.testform.pkcs7.value = data.reason; //alert(data.reason);
+                        }
+                    }, function (e) {
+                        //alert(e);
+                    });
+                } else if (vo.type === "pfx") {
+                    var id = window.sessionStorage.getItem(vo.serialNumber);
+                    if (id) {
+                        postLoadKey(id, vo, function () {
+                            loadPfxKey(vo);
+                        });
+                    } else {
+                        loadPfxKey(vo);
+                    }
+                }
+            }
+        };
+
+		sign_idcard = function () {
+            document.testform.pkcs7.value = "";
+            document.testform.signature_hex.value = "";
+            document.testform.sn.value = "";
+			
+			postLoadKey("idcard", null, function () {
+				
+			});
+        };        
+     
+        attach = function () {
+            document.testform.pkcs7.value = "";
+            document.testform.signature_hex.value = "";
+            document.testform.sn.value = "";
+            document.testform.pkcs7tst.value = "";
+            var itm = document.testform.key.value;
+            if (itm) {
+                var vo = JSON.parse(itm);
+                if (vo.type === "certkey") {
+                    CAPIWS.callFunction({ plugin: "certkey", name: "load_key", arguments: [document.testform.data.value, vo] }, function (event, data) {
+                        if (data.success) {
+                            var pkcs7 = data.pkcs7_64;
+                            if (document.testform.timestamp.value) {
+                                CAPIWS.callFunction({
+                                    plugin: 'pkcs7',
+                                    name: 'attach_timestamp_token_pkcs7',
+                                    arguments: [pkcs7, document.testform.sn.value, document.testform.timestamp.value],
+                                }, function (event2, data2) {
+                                    if (data2.success) {
+                                        document.testform.pkcs7.value = data2.pkcs7_64
+                                    } else {
+                                        document.testform.pkcs7.value = data.reason
+                                    }
+                                })
+                            }
+                        } else {
+                            document.testform.pkcs7.value = data.reason; //alert(data.reason);
+                        }
+                    }, function (e) {
+                        //alert(e);
+                    });
+                } else if (vo.type === "pfx") {
+                    var id = window.sessionStorage.getItem(vo.serialNumber);
+                    if (id) {
+                        postLoadKey_append_pkcs7_attached(id, vo, function () {
+                            loadPfxKey(vo);
+                        });
+                    } else {
+                        loadPfxKey(vo);
+                    }
+                }
+            }
+        }
+
+        var postLoadKey_append_pkcs7_attached = function (id, vo, reload) {
+            CAPIWS.callFunction({ plugin: "pkcs7", name: "append_pkcs7_attached", arguments: [document.testform.data.value, id] }, function (event, data) {
+                if (data.success) {
+                    document.testform.pkcs7.value = data.pkcs7_64;
+                    document.testform.sn.value = data.signer_serial_number;
+                    document.testform.signature_hex.value = data.signature_hex;
+                } else {
+                    if (reload && (data.reason === "Ключ по идентификатору не найден")) {
+                        reload();
+                    } else {
+                        document.testform.pkcs7.value = data.reason; //alert(data.reason);
+                    }
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+        append_pkcs7_attached = function () {
+            document.testform.pkcs7.value = "";
+            document.testform.signature_hex.value = "";
+            document.testform.sn.value = "";
+            var itm = document.testform.key.value;
+
+            if (itm) {
+                var vo = JSON.parse(itm);
+                var id = window.sessionStorage.getItem(vo.serialNumber);
+                if (id) {
+                    postLoadKey_append_pkcs7_attached(id, vo, function () {
+                        loadPfxKey(vo);
+                    });
+                } else {
+                    loadPfxKey(vo);
+                }
+
+            }
+
+        };
+
+		append_pkcs7_attached_idcard = function () {
+            document.testform.pkcs7.value = "";
+            document.testform.signature_hex.value = "";
+            document.testform.sn.value = "";
+
+			postLoadKey_append_pkcs7_attached("idcard", null, function () {
+			
+			})
+        };
+
+        attach_timestamp_token_pkcs7 = function () {
+            document.testform.pkcs7tst.value = "";
+            var pkcs7 = document.testform.pkcs7.value;
+            var sn = document.testform.sn.value;
+            var tst = document.testform.timestamp.value;
+            CAPIWS.callFunction({ plugin: "pkcs7", name: "attach_timestamp_token_pkcs7", arguments: [pkcs7, sn, tst] }, function (event, data) {
+                if (data.success) {
+                    document.testform.pkcs7tst.value = data.pkcs7_64;
+                } else {
+                    document.testform.pkcs7tst.value = data.reason;
+                }
+            }, function (e) {
+                //alert(e);
+            });
+
+
+
+
+        };
+
+        get_pkcs7_attached_info = function () {
+            document.testform.pkcs7.value = "";
+            document.testform.signature_hex.value = "";
+            document.testform.sn.value = "";
+            CAPIWS.callFunction({ plugin: "pkcs7", name: "get_pkcs7_attached_info", arguments: [document.testform.data.value, ""] }, function (event, data) {
+                if (data.success) {
+                    document.testform.pkcs7tst.value = JSON.stringify(data.pkcs7Info);
+
+                } else {
+                    document.testform.pkcs7tst.value = data.reason;
+                }
+            }, function (e) {
+                //alert(e);
+            });
+        };
+
+    </script>
+</body>
+
+</html>

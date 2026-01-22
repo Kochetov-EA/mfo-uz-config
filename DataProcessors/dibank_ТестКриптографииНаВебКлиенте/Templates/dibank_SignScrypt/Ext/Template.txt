@@ -1,0 +1,38 @@
+﻿<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <form name=testform>
+        Serial number:<br />
+        <textarea name="serialNumber"></textarea><br />
+        To sign:<br />
+        <textarea name="toSign"></textarea><br />
+        <button onclick="bankSign()" type="button">Sign</button><br />
+        Signature<br />
+        <textarea name="signature"></textarea><br />
+    </form>
+
+    <script language="javascript">
+
+        bankSign = function() {
+
+            var value = document.testform.toSign.value;
+
+            var ASClient = new ActiveXObject('ASClient.ASClientControl');
+			ASClient.Init();
+			ASClient.Silent = false;
+			var key_sn = ASClient.SignCertificateSerialNumber();
+            var result = ASClient.SignMessageCertCodepage(value, key_sn, 1251);
+           
+            document.testform.serialNumber.value = key_sn;
+            document.testform.signature.value = result;
+
+        };
+
+    </script>
+</body>
+
+</html>

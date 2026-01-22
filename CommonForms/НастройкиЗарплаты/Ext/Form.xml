@@ -1,0 +1,1712 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаЗаголовок" id="110">
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаЗаголовокРасширеннаяПодсказка" id="111"/>
+			<ChildItems>
+				<LabelDecoration name="ОписаниеРаздела" id="26">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки учета заработной платы и кадрового учета.</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ish haqi va kadrlar hisobini sozlamalari.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОписаниеРазделаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ОписаниеРазделаРасширеннаяПодсказка" id="28"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОбщиеНастройки" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Общие настройки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Umumiy sozlamalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Умумий созламалар</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ChildItemsWidth>Equal</ChildItemsWidth>
+			<ExtendedTooltip name="ГруппаОбщиеНастройкиРасширеннаяПодсказка" id="30"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНастройкиУчетаЗарплаты" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки учета зарплаты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ish haqi hisobini sozlamalari</v8:content>
+						</v8:item>
+					</Title>
+					<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкиУчетаЗарплатыРасширеннаяПодсказка" id="2"/>
+					<ChildItems>
+						<RadioButtonField name="УчетЗарплатыИКадровВоВнешнейПрограмме" id="3">
+							<DataPath>УчетЗарплатыИКадровВоВнешнейПрограмме</DataPath>
+							<RadioButtonType>RadioButtons</RadioButtonType>
+							<ColumnsCount>1</ColumnsCount>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>В этой программе</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Ushbu dasturda</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">0</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Во внешней программе</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Tashqi dasturda</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">1</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="УчетЗарплатыИКадровВоВнешнейПрограммеКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="УчетЗарплатыИКадровВоВнешнейПрограммеExtendedTooltip" id="5"/>
+							<Events>
+								<Event name="OnChange">УчетЗарплатыИКадровВоВнешнейПрограммеПриИзменении</Event>
+							</Events>
+						</RadioButtonField>
+						<UsualGroup name="ГруппаУчетЗарплаты" id="105">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Учет зарплаты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ish haqi hisobi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Иш ҳақини ҳисобга олиш</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаУчетЗарплатыРасширеннаяПодсказка" id="106"/>
+							<ChildItems>
+								<LabelDecoration name="ПорядокУчетаЗарплаты" id="77">
+									<Title formatted="true">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>&lt;link e1cib/list/РегистрСведений.НастройкиУчетаЗарплаты&gt;Порядок учета зарплаты&lt;/&gt;</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>
+&lt;link e1cib/list/РегистрСведений.НастройкиУчетаЗарплаты&gt;Ish haqi hisobini yuritish tartibi&lt;/&gt;</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="ПорядокУчетаЗарплатыКонтекстноеМеню" id="78"/>
+									<ExtendedTooltip name="ПорядокУчетаЗарплатыРасширеннаяПодсказка" id="79">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Параметры начисления и выплаты зарплаты, формирования резерва отпусков и начисления страховых взносов.</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Ish haqi hisoblash va to'lash, ta'til rezervini shakllantirish va sug'urta badallarini hisoblash parametrlari.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+									<Events>
+										<Event name="URLProcessing">ПорядокУчетаЗарплатыОбработкаНавигационнойСсылки</Event>
+									</Events>
+								</LabelDecoration>
+								<LabelDecoration name="ПорядокУчетаЗарплатыВоВнешнейПрограмме" id="107">
+									<Title formatted="true">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>&lt;link e1cib/list/РегистрСведений.НастройкиУчетаЗарплаты&gt;Порядок учета зарплаты&lt;/&gt;</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>
+&lt;link e1cib/list/РегистрСведений.НастройкиУчетаЗарплаты&gt;Ish haqi hisobini yuritish tartibi&lt;/&gt;</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="ПорядокУчетаЗарплатыВоВнешнейПрограммеКонтекстноеМеню" id="108"/>
+									<ExtendedTooltip name="ПорядокУчетаЗарплатыВоВнешнейПрограммеРасширеннаяПодсказка" id="109">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Параметры начисления и выплаты зарплаты, а также формирования резерва отпусков.</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Ish haqi hisoblash va to'lash, shuningdek, ta'tillar zaxirasini shakllantirish parametrlari.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+									<Events>
+										<Event name="URLProcessing">ПорядокУчетаЗарплатыОбработкаНавигационнойСсылки</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаНастройкиДокументовИПечатныхФорм" id="37">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки документов и печатных форм</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hujjatlar va bosma shakllar sozlamalari</v8:content>
+						</v8:item>
+					</Title>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкиДокументовИПечатныхФормРасширеннаяПодсказка" id="38"/>
+					<ChildItems>
+						<LabelDecoration name="НастройкиДокументовИПечатныхФорм" id="74">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/РегистрСведений.НастройкиУчетаЗарплаты.Команда.НастройкиПечатныхФормЗарплатаКадры&gt;Настройки документов и печатных форм&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/РегистрСведений.НастройкиУчетаЗарплаты.Команда.НастройкиПечатныхФормЗарплатаКадры&gt;Hujjatlar va bosma shakllar sozlamalari&lt;/&gt;</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НастройкиДокументовИПечатныхФормКонтекстноеМеню" id="75"/>
+							<ExtendedTooltip name="НастройкиДокументовИПечатныхФормРасширеннаяПодсказка" id="76">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Правила вывода списка сотрудников и подразделений в печатных формах.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Xodimlar va bo'limlar ro'yxatini chop etish shakllarida chiqarish qoidalari.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРасчетЗарплаты" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет зарплаты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ish haqi hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаРасчетЗарплатыРасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНастройкиРасчетаЗарплаты" id="80">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки расчета зарплаты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Oylik hisoblash sozlamalari</v8:content>
+						</v8:item>
+					</Title>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкиРасчетаЗарплатыРасширеннаяПодсказка" id="81"/>
+					<ChildItems>
+						<CheckBoxField name="РасчетЗарплатыДляНебольшихОрганизаций" id="8">
+							<DataPath>НаборКонстант.РасчетЗарплатыДляНебольшихОрганизаций</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вести учет больничных, отпусков и исполнительных документов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Kasallik varaqalari, ta'tillar va ijro hujjatlarini hisobga olish</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<TitleHeight>1</TitleHeight>
+							<ToolTipRepresentation>None</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РасчетЗарплатыДляНебольшихОрганизацийКонтекстноеМеню" id="9"/>
+							<ExtendedTooltip name="РасчетЗарплатыДляНебольшихОрганизацийРасширеннаяПодсказка" id="10">
+								<Height>2</Height>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Доступно, если в информационной базе нет организаций с численностью работников свыше 60 человек.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Agar axborot bazasida xodimlar soni 60 kishidan ortiq bo'lgan tashkilotlar bo'lmasa, mavjud.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">РасчетЗарплатыДляНебольшихОрганизацийПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаГруппаПересчитыватьСуммыОтпусковИБольничных" id="192">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа группа пересчитывать суммы отпусков и больничных</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh guruh ta'til va kasallik nafaqasi miqdorlarini qayta hisoblash</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа группа пересчитывать суммы отпусков и больничных</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh guruh ta'til va kasallik nafaqasi miqdorlarini qayta hisoblash</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаГруппаПересчитыватьСуммыОтпусковИБольничныхРасширеннаяПодсказка" id="193"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада" id="168">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа пересчитывать суммы отпусков и больничных при изменении оклада</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tarif o'zgarganda ta'til va kasallik nafaqasi miqdorini qayta hisoblash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отключить контроль наложения периодов отпуска</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh ta'til davrlari ustma-ust tushishini nazorat qilishni oʻchirish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="169"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияОтступПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада" id="170">
+											<ContextMenu name="ДекорацияОтступПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаКонтекстноеМеню" id="171"/>
+											<ExtendedTooltip name="ДекорацияОтступПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="172"/>
+										</LabelDecoration>
+										<CheckBoxField name="ПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада" id="173">
+											<DataPath>НаборКонстант.ПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTipRepresentation>None</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаКонтекстноеМеню" id="174"/>
+											<ExtendedTooltip name="ПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="175">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>При установленном флаге больничные и отпускные, рассчитанные способом “По среднему заработку”, при изменении оклада пересчитываются с даты изменения оклада.</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Bayroq tekshirilganda, "O'rtacha ish haqi bo'yicha" usuli bo'yicha hisoblangan kasallik ta'tillari va ta'til to'lovlari ish haqi o'zgarganda ish haqi o'zgargan kundan boshlab qayta hisoblab chiqiladi.</v8:content>
+													</v8:item>
+												</Title>
+											</ExtendedTooltip>
+											<Events>
+												<Event name="OnChange">ПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОклада" id="176">
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отключить контроль наложения периодов отпуска</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh ta'til davrlari ustma-ust tushishini nazorat qilishni oʻchirish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="177"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияОтступДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОклада" id="178">
+											<ContextMenu name="ДекорацияОтступДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОкладаКонтекстноеМеню" id="179"/>
+											<ExtendedTooltip name="ДекорацияОтступДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="180"/>
+										</LabelDecoration>
+										<InputField name="ДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОклада" id="181">
+											<DataPath>НаборКонстант.ДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОклада</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Действует с</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Amalda dan</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Left</TitleLocation>
+											<ToolTipRepresentation>None</ToolTipRepresentation>
+											<ContextMenu name="ДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОкладаКонтекстноеМеню" id="182"/>
+											<ExtendedTooltip name="ДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="183">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>При установленном флаге больничные и отпускные, рассчитанные способом “По среднему заработку”, при изменении оклада пересчитываются с даты изменения оклада.</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Bayroq tekshirilganda, "O'rtacha ish haqi bo'yicha" usuli bo'yicha hisoblangan kasallik ta'tillari va ta'til to'lovlari ish haqi o'zgarganda ish haqi o'zgargan kundan boshlab qayta hisoblab chiqiladi.</v8:content>
+													</v8:item>
+												</Title>
+											</ExtendedTooltip>
+											<Events>
+												<Event name="OnChange">ДатаПересчитыванияСуммыОтпусковИБольничныхПриИзмененииОкладаПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада" id="184">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа подсказки пересчитывать суммы отпусков и больничных при изменении оклада</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh maosh o'zgarganda ta'tillar va kasallik varaqalari miqdorini qayta hisoblash uchun ishora</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отключить контроль наложения периодов отпуска</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh ta'til davrlari ustma-ust tushishini nazorat qilishni oʻchirish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="185"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияОтступПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада1" id="189">
+											<ContextMenu name="ДекорацияОтступПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада1КонтекстноеМеню" id="190"/>
+											<ExtendedTooltip name="ДекорацияОтступПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада1РасширеннаяПодсказка" id="191"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОклада" id="186">
+											<HorizontalStretch>true</HorizontalStretch>
+											<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>При установленном флаге больничные и отпускные, рассчитанные способом “По среднему заработку”, при изменении оклада пересчитываются с даты изменения оклада.</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Bayroq tekshirilganda, "O'rtacha ish haqi bo'yicha" usuli bo'yicha hisoblangan kasallik ta'tillari va ta'til to'lovlari ish haqi o'zgarganda ish haqi o'zgargan kundan boshlab qayta hisoblab chiqiladi.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаКонтекстноеМеню" id="187"/>
+											<ExtendedTooltip name="ДекорацияПодсказкиПересчитыватьСуммыОтпусковИБольничныхПриИзмененииОкладаРасширеннаяПодсказка" id="188"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОтключитьКонтрольНаложенияПериодовОтпуска" id="157">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отключить контроль наложения периодов отпуска</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh ta'til davrlari ustma-ust tushishini nazorat qilishni oʻchirish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отключить контроль наложения периодов отпуска</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh ta'til davrlari ustma-ust tushishini nazorat qilishni oʻchirish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОтключитьКонтрольНаложенияПериодовОтпускаРасширеннаяПодсказка" id="158"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияОтступОтключитьКонтрольНаложенияПериодовОтпуска" id="159">
+									<ContextMenu name="ДекорацияОтступОтключитьКонтрольНаложенияПериодовОтпускаКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="ДекорацияОтступОтключитьКонтрольНаложенияПериодовОтпускаРасширеннаяПодсказка" id="161"/>
+								</LabelDecoration>
+								<CheckBoxField name="ОтключитьКонтрольНаложенияПериодовОтпуска" id="162">
+									<DataPath>НаборКонстант.ОтключитьКонтрольНаложенияПериодовОтпуска</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ОтключитьКонтрольНаложенияПериодовОтпускаКонтекстноеМеню" id="163"/>
+									<ExtendedTooltip name="ОтключитьКонтрольНаложенияПериодовОтпускаРасширеннаяПодсказка" id="164">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Отключает проверку наличия нескольких отпусков в один и тот же период.</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Bir xil davrda bir nechta ta'til borligini tekshirishni o‘chiradi.</v8:content>
+											</v8:item>
+										</Title>
+									</ExtendedTooltip>
+									<Events>
+										<Event name="OnChange">ОтключитьКонтрольНаложенияПериодовОтпускаПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="РасчетЗарплатыПоПодразделениямДляНебольшихОрганизаций" id="112">
+							<DataPath>РасчетЗарплатыПоПодразделениямДляНебольшихОрганизаций</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расчет зарплаты по обособленным подразделениям</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Alohida bo'linmalar boʻyicha ish haqi hisoblash</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РасчетЗарплатыПоПодразделениямДляНебольшихОрганизацийКонтекстноеМеню" id="113"/>
+							<ExtendedTooltip name="РасчетЗарплатыПоПодразделениямДляНебольшихОрганизацийРасширеннаяПодсказка" id="114">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Поддерживается отчетность по НДФЛ по разным КПП и ОКТМО.
+Доступно, если в информационной базе нет организаций с численностью работников свыше 60 человек.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">РасчетЗарплатыПоПодразделениямДляНебольшихОрганизацийПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="РассчитыватьДокументыПриРедактировании" id="11">
+							<DataPath>НаборКонстант.РассчитыватьДокументыПриРедактировании</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Автоматически пересчитывать документ "Начисление зарплаты"</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>"Ish haqini hisoblash" hujjatini avtomatik qayta hisoblash</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РассчитыватьДокументыПриРедактированииКонтекстноеМеню" id="12"/>
+							<ExtendedTooltip name="РассчитыватьДокументыПриРедактированииРасширеннаяПодсказка" id="13">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Пересчитывать суммы документа при редактировании.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hujjat miqdorlarini tahrirlanganda qayta hisoblash.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">РассчитыватьДокументыПриРедактированииПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="ОбъединятьВычетыНДФЛ" id="151">
+							<DataPath>НаборКонстант.ОбъединятьВычетыНДФЛ</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОбъединятьВычетыНДФЛКонтекстноеМеню" id="152"/>
+							<ExtendedTooltip name="ОбъединятьВычетыНДФЛРасширеннаяПодсказка" id="153">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>При указании одного вычета у нескольких видов начислений, вычет применяется на все начисления с указанным вычетом. Если флаг не установлен вычет применяется для каждого начисления отдельно.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Bir nechta hisoblash turi uchun bitta ushlab qolish ko'rsatilganida, ko'rsatilgan ushlab qolish barcha hisoblashlarga tatbiq etiladi. Belgilanmagan bo'lsa, ushlab qolish har bir hisoblash uchun alohida tatbiq etiladi.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">ОбъединятьВычетыНДФЛПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="РасчетЗарплатыВИностраннойВалюте" id="140">
+							<DataPath>НаборКонстант.РасчетЗарплатыВИностраннойВалюте</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РасчетЗарплатыВИностраннойВалютеКонтекстноеМеню" id="141"/>
+							<ExtendedTooltip name="РасчетЗарплатыВИностраннойВалютеРасширеннаяПодсказка" id="142"/>
+							<Events>
+								<Event name="OnChange">РасчетЗарплатыВИностраннойВалютеПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаРасчетЗарплатыУчитыватьВВалютеРегламентированногоУчета" id="143">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа расчет зарплаты учитывать в валюте регламентированного учета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh ish haqi hisoblash tartibga solingan hisob valyutasida hisobga olish</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа расчет зарплаты учитывать в валюте регламентированного учета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh ish haqi hisoblash tartibga solingan hisob valyutasida hisobga olish</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРасчетЗарплатыУчитыватьВВалютеРегламентированногоУчетаРасширеннаяПодсказка" id="144"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияОтступ" id="145">
+									<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="146"/>
+									<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="147"/>
+								</LabelDecoration>
+								<CheckBoxField name="РасчетЗарплатыУчитыватьВВалютеРегламентированногоУчета" id="148">
+									<DataPath>НаборКонстант.РасчетЗарплатыУчитыватьВВалютеРегламентированногоУчета</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РасчетЗарплатыУчитыватьВВалютеРегламентированногоУчетаКонтекстноеМеню" id="149"/>
+									<ExtendedTooltip name="РасчетЗарплатыУчитыватьВВалютеРегламентированногоУчетаРасширеннаяПодсказка" id="150"/>
+									<Events>
+										<Event name="OnChange">РасчетЗарплатыУчитыватьВВалютеРегламентированногоУчетаПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="РазбиватьПрочиеНачисленияПоИнтерваламПриНаличииКадровогоПеремещения" id="154">
+							<DataPath>НаборКонстант.РазбиватьПрочиеНачисленияПоИнтерваламПриНаличииКадровогоПеремещения</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РазбиватьПрочиеНачисленияПоИнтерваламПриНаличииКадровогоПеремещенияКонтекстноеМеню" id="155"/>
+							<ExtendedTooltip name="РазбиватьПрочиеНачисленияПоИнтерваламПриНаличииКадровогоПеремещенияРасширеннаяПодсказка" id="156"/>
+							<Events>
+								<Event name="OnChange">РазбиватьПрочиеНачисленияПоИнтерваламПриНаличииКадровогоПеремещенияПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<UsualGroup name="КонтрольОсновныхНачислений" id="135">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Штатное расписание</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Shtat jadvali</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>кадрлар билан таъминлаш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Штатное расписание</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Shtat jadvali</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>кадрлар билан таъминлаш</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="КонтрольОсновныхНачисленийРасширеннаяПодсказка" id="136"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьКонтрольОсновныхНачислений" id="137">
+									<DataPath>НаборКонстант.ИспользоватьКонтрольОсновныхНачислений</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контролировать количество основных начислений сотрудника</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Xodimning asosiy hisob-kitoblari sonini nazorat qilish</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При регистрации плановых начислений производится проверка двух или более основных начислений на период регистрации, при наличии у сотрудника нескольких основных начислений будет выдана сообщение, а документ не будет проведен</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Rejalashtirilgan hisoblashlarni roʻyxatga olishda roʻyxatdan oʻtkazish davri uchun ikki yoki undan ortiq asosiy hisoblashlar tekshiriladi, agar xodimda bir nechta asosiy hisoblash bo'lsa, xabar beriladi va hujjat o'tkazilmaydi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИспользоватьКонтрольОсновныхНачисленийКонтекстноеМеню" id="138"/>
+									<ExtendedTooltip name="ИспользоватьКонтрольОсновныхНачисленийРасширеннаяПодсказка" id="139"/>
+									<Events>
+										<Event name="OnChange">ИспользоватьКонтрольОсновныхНачисленийПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="ОтключитьКонтрольНаложенияПериодовПлановыхНачислений" id="165">
+							<DataPath>НаборКонстант.ОтключитьКонтрольНаложенияПериодовПлановыхНачислений</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОтключитьКонтрольНаложенияПериодовПлановыхНачисленийКонтекстноеМеню" id="166"/>
+							<ExtendedTooltip name="ОтключитьКонтрольНаложенияПериодовПлановыхНачисленийРасширеннаяПодсказка" id="167">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Отключает проверку наличия нескольких одинаковых назначений плановых начислений в один и тот же период</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Bir xil rejalashtirilgan hisoblashlar bir nechta bir xil tayinlanishlarining bir vaqtda mavjudligini tekshirishni o‘chirib qo‘yadi</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">ОтключитьКонтрольНаложенияПериодовПлановыхНачисленийПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаНачисленияИУдержания" id="82">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начисления и удержания</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisoblashlar va ushlab qolishlar</v8:content>
+						</v8:item>
+					</Title>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНачисленияИУдержанияРасширеннаяПодсказка" id="83"/>
+					<ChildItems>
+						<LabelDecoration name="Начисления" id="87">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/ПланВидовРасчета.Начисления&gt;Начисления&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/list/ПланВидовРасчета.Начисления&gt;Hisoblashlar&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ҳисоблаш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НачисленияКонтекстноеМеню" id="88"/>
+							<ExtendedTooltip name="НачисленияРасширеннаяПодсказка" id="89">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Перечень видов начислений сотрудникам, настройки учета начислений.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Xodimlarga hisoblash turlari ro‘yxati, hisoblashlar  hisobini sozlash.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="Удержания" id="84">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/ПланВидовРасчета.Удержания&gt;Удержания&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/list/ПланВидовРасчета.Удержания&gt;Ushlab qolishlar&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ушлаб туриш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="УдержанияКонтекстноеМеню" id="85"/>
+							<ExtendedTooltip name="УдержанияРасширеннаяПодсказка" id="86">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Перечень видов удержаний из заработной платы.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Ish haqi ushlab qolish turlari roʻyxati.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОтражениеВУчете" id="93">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отражение в учете</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Muhosabada aks ettirish</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаОтражениеВУчетеРасширеннаяПодсказка" id="94"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСпособыУчетаЗарплаты" id="95">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способы учета зарплаты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ish haqi hisoblash usullari</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Иш ҳақини ҳисобга олиш усуллари</v8:content>
+						</v8:item>
+					</Title>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСпособыУчетаЗарплатыРасширеннаяПодсказка" id="96"/>
+					<ChildItems>
+						<LabelDecoration name="СпособыУчетаЗарплаты" id="99">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/Справочник.СпособыОтраженияЗарплатыВБухУчете&gt;Способы учета зарплаты&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/list/Справочник.СпособыОтраженияЗарплатыВБухУчете&gt;Ish haqi hisoblash usullari&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Иш ҳақини ҳисобга олиш усуллари</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="СпособыУчетаЗарплатыКонтекстноеМеню" id="100"/>
+							<ExtendedTooltip name="СпособыУчетаЗарплатыРасширеннаяПодсказка" id="101">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Порядок отражения заработной платы на счетах бухгалтерского учета.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hisob schyotlarida ish haqi buxgalteriya hisobida aks ettirish tartibi.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСтатьиЗатратПоСтраховымВзносам" id="97">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статьи затрат по страховым взносам</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sugʻurta badallari boʻyicha xarajatlar moddalarini</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Суғурта мукофотлари учун харажат моддалари</v8:content>
+						</v8:item>
+					</Title>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтатьиЗатратПоСтраховымВзносамРасширеннаяПодсказка" id="98"/>
+					<ChildItems>
+						<LabelDecoration name="СтатьиЗатратПоСтраховымВзносам" id="102">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/list/РегистрСведений.СтатьиЗатратПоНалогамВзносамСФОТ&gt;Статьи затрат по страховым взносам&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/list/РегистрСведений.СтатьиЗатратПоНалогамВзносамСФОТ&gt;Sugʻurta badallari boʻyicha xarajatlar moddalarini&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Суғурта мукофотлари учун харажат моддалари</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="СтатьиЗатратПоСтраховымВзносамКонтекстноеМеню" id="103"/>
+							<ExtendedTooltip name="СтатьиЗатратПоСтраховымВзносамРасширеннаяПодсказка" id="104">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Порядок отражения обязательных взносов с фонда оплаты труда на счетах бухгалтерского учета.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Mehnatga haq toʻlash fondidan majburiy badallarni buxgalteriya hisob schyotlarida aks ettirish tartibi.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКадровыйУчет" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кадровый учет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kadrlar hisobi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Кадрлар ҳисоби</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ChildItemsWidth>Equal</ChildItemsWidth>
+			<ExtendedTooltip name="ГруппаКадровыйУчетРасширеннаяПодсказка" id="34"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНастройкаКадровогоУчета" id="16">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка кадрового учета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kadrlar hisobini sozlash</v8:content>
+						</v8:item>
+					</Title>
+					<TitleFont ref="sys:DefaultGUIFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкаКадровогоУчетаРасширеннаяПодсказка" id="17"/>
+					<ChildItems>
+						<RadioButtonField name="КадровыйУчетУпрощенный" id="18">
+							<DataPath>КадровыйУчет</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<RadioButtonType>Auto</RadioButtonType>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Упрощенный</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Soddalashtirilgan</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">0</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="КадровыйУчетУпрощенныйКонтекстноеМеню" id="19"/>
+							<ExtendedTooltip name="КадровыйУчетУпрощенныйExtendedTooltip" id="20">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Кадровые документы не используются. Приказы печатаются из карточки сотрудника.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Kadr hujjatlaridan foydalanilmaydi. Buyruqlar xodim kartochkasidan chop etiladi.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">КадровыйУчетУпрощенныйПриИзменении</Event>
+							</Events>
+						</RadioButtonField>
+						<RadioButtonField name="КадровыйУчетПолный" id="21">
+							<DataPath>КадровыйУчет</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<RadioButtonType>Auto</RadioButtonType>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Полный</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'liq</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Тўлиқ</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:decimal">1</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="КадровыйУчетПолныйКонтекстноеМеню" id="22"/>
+							<ExtendedTooltip name="КадровыйУчетПолныйExtendedTooltip" id="23">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Используются кадровые документы: приказы о приеме, переводе и увольнении сотрудников.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Kadr hujjatlaridan foydalaniladi: xodimlarni ishga qabul qilish, o‘tkazish va ishdan bo‘shatish buyruqlari.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<Events>
+								<Event name="OnChange">КадровыйУчетПолныйПриИзменении</Event>
+							</Events>
+						</RadioButtonField>
+						<UsualGroup name="ГруппаФормированиеКадровыхДокументов" id="66">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Необходимо сформировать кадровые документы:</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Kadr hujjatlarini shakllantirish kerak:</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:FormTextColor</TitleTextColor>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<BackColor>style:СобытиеОтказ</BackColor>
+							<ExtendedTooltip name="ГруппаФормированиеКадровыхДокументовРасширеннаяПодсказка" id="67"/>
+							<ChildItems>
+								<Button name="СформироватьКадровыеДокументы" id="24">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.СформироватьКадровыеДокументы</CommandName>
+									<ExtendedTooltip name="СформироватьКадровыеДокументыРасширеннаяПодсказка" id="25"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ШтатноеРасписание" id="133">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Штатное расписание</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Shtat jadvali</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>кадрлар билан таъминлаш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Штатное расписание</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Shtat jadvali</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>кадрлар билан таъминлаш</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ШтатноеРасписаниеРасширеннаяПодсказка" id="134"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьШтатноеРасписание" id="130">
+									<DataPath>НаборКонстант.ИспользоватьШтатноеРасписание</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ведется штатное расписание</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Shtat jadvali yuritiladi</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При регистрации кадровых документов производится автоматическое заполнение основных начислений по штатному расписанию. Штатное расписание утверждается специальным документом "Установка штатного расписания".</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kadr hujjatlarini ro'yxatga olishda shtat jadvali bo'yicha asosiy hisoblashlar avtomatik to'ldiriladi. Shtat jadvali "Shtat jadvalini o'rnatish" maxsus hujjati bilan tasdiqlanadi.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИспользоватьШтатноеРасписаниеКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ИспользоватьШтатноеРасписаниеРасширеннаяПодсказка" id="132"/>
+									<Events>
+										<Event name="OnChange">ИспользоватьШтатноеРасписаниеПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Mehnat_ОбменСЕНСТ" id="115">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обмен с ЕНСТ</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>YMMT bilan almashuv</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ЙММТ билан алмашиш</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Mehnat обмен СЕНСТ</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Mehnat YMMT bilan almashinuv</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<HorizontalSpacing>Double</HorizontalSpacing>
+							<VerticalSpacing>Double</VerticalSpacing>
+							<Behavior>Collapsible</Behavior>
+							<ControlRepresentation>Picture</ControlRepresentation>
+							<ExtendedTooltip name="Mehnat_ОбменСЕНСТРасширеннаяПодсказка" id="116"/>
+							<ChildItems>
+								<UsualGroup name="Mehnat_Константы" id="123">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Mehnat константы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Mehnat konstantalar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Mehnat константы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Mehnat konstantalar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Mehnat_КонстантыРасширеннаяПодсказка" id="124"/>
+									<ChildItems>
+										<CheckBoxField name="Mehnat_ИспользоватьОбменСЕНСТ" id="117">
+											<DataPath>НаборКонстант.Mehnat_ИспользоватьОбменСЕНСТ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Использовать обмен с ЕНСТ</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>YMMT bilan almashishni foydalanish</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="Mehnat_ИспользоватьОбменСЕНСТКонтекстноеМеню" id="118"/>
+											<ExtendedTooltip name="Mehnat_ИспользоватьОбменСЕНСТРасширеннаяПодсказка" id="119">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Использовать обмен с Единой Национальной Системой Труда (my.mehnat.uz)</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Yagona Milliy Mehnat Tizimi (my.mehnat.uz) bilan almashinuvdan foydalanish</v8:content>
+													</v8:item>
+												</Title>
+												<TitleHeight>2</TitleHeight>
+											</ExtendedTooltip>
+											<Events>
+												<Event name="OnChange">Mehnat_ИспользоватьОбменСЕНСТПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<CheckBoxField name="Mehnat_ЭтоТест" id="120">
+											<DataPath>НаборКонстант.Mehnat_ЭтоТест</DataPath>
+											<Visible>false</Visible>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Тестирование обмена</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Almashuvni test qilish</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="Mehnat_ЭтоТестКонтекстноеМеню" id="121"/>
+											<ExtendedTooltip name="Mehnat_ЭтоТестРасширеннаяПодсказка" id="122">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Подключение к тестовому серверу для проверки техническими специалистами</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Texnik mutaxassislar tomonidan tekshirish uchun test serveriga ulanish</v8:content>
+													</v8:item>
+												</Title>
+											</ExtendedTooltip>
+											<Events>
+												<Event name="OnChange">Mehnat_ЭтоТестПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Mehnat_ОбработкаУстановки" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Mehnat обработка установки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Mehnat qayta ishlash sozlamalari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Mehnat обработка установки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Mehnat qayta ishlash sozlamalari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Mehnat_ОбработкаУстановкиРасширеннаяПодсказка" id="126"/>
+									<ChildItems>
+										<LabelDecoration name="ОбработкаУстановкиКомпоненты" id="127">
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>&lt;link v8config://e0666db2-45d6-49b4-a200-061c6ba7d569/e1cib/list/Справочник.СпособыОтраженияЗарплатыВБухУчете&gt;Установить_компоненту&lt;/&gt;</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>
+&lt;link v8config://e0666db2-45d6-49b4-a200-061c6ba7d569/e1cib/list/Справочник.СпособыОтраженияЗарплатыВБухУчете&gt;Komponentano o'rnatish&lt;/&gt;</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="ОбработкаУстановкиКомпонентыКонтекстноеМеню" id="128"/>
+											<ExtendedTooltip name="ОбработкаУстановкиКомпонентыРасширеннаяПодсказка" id="129">
+												<Title formatted="false">
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Установка компоненты e-imzo для авторизации и подписания передавемых документов системы</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Tizimda o'tkaziladigan hujjatlarni avtorizatsiya qilish va imzolash uchun e-imzo komponentasini o'rnatish</v8:content>
+													</v8:item>
+												</Title>
+											</ExtendedTooltip>
+											<Events>
+												<Event name="URLProcessing">ОбработкаУстановкиКомпонентыОбработкаНавигационнойСсылки</Event>
+											</Events>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКлассификаторы" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Классификаторы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tasniflagichlar</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>NormalSeparation</Representation>
+			<ChildItemsWidth>Equal</ChildItemsWidth>
+			<ExtendedTooltip name="ГруппаКлассификаторыРасширеннаяПодсказка" id="47"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСтраховыеВзносыИНДФЛ" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страхоые взносы и НДФЛ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sugʻurta badallari va JShDS</v8:content>
+						</v8:item>
+					</Title>
+					<TitleFont ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтраховыеВзносыИНДФЛРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<LabelDecoration name="СтраховыеВзносы" id="68">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/РегистрСведений.НастройкиУчетаЗарплаты.Команда.ПараметрыРасчетаВзносов&gt;Страховые взносы&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link e1cib/command/РегистрСведений.НастройкиУчетаЗарплаты.Команда.ПараметрыРасчетаВзносов&gt;Sugʻurta badallari&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Суғурта мукофотлари</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="СтраховыеВзносыКонтекстноеМеню" id="69"/>
+							<ExtendedTooltip name="СтраховыеВзносыРасширеннаяПодсказка" id="70">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Параметры расчета ЕСП</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>YIT hisoblash parametrlari</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+						<LabelDecoration name="НДФЛ" id="71">
+							<Title formatted="true">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>&lt;link e1cib/command/РегистрСведений.НастройкиУчетаЗарплаты.Команда.ПараметрыРасчетаНДФЛ&gt;НДФЛ&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>
+&lt;link JSHDS&gt;JSHDS&lt;/&gt;</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ЖСОДС</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="НДФЛКонтекстноеМеню" id="72"/>
+							<ExtendedTooltip name="НДФЛРасширеннаяПодсказка" id="73">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Виды доходов и вычетов, используемые при начислении НДФЛ.</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>JSHDS hisoblashda foydalaniladigan daromadlar va ushlab qolishlar turlari.</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаВосстановлениеСтандартныхНастроек" id="53">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Восстановление стандартных настроек</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Standart sozlamalarni tiklash</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<Width>43</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВосстановлениеСтандартныхНастроекРасширеннаяПодсказка" id="54">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Коды доходов по НДФЛ, размеры и виды вычетов по НДФЛ, перечень статусов физических лиц, размеры ставок страховых взносов, минимальный размер оплаты труда и т.п. являются классификаторами, редактирование которых в программе не предусмотрено.
+
+Данные в этих классификаторах изменяются в соответствии с изменениями законодательства и только автоматически при обновлении конфигурации.
+
+В случае необходимости, можно принудительно восстановить стандартные настройки классификаторов.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+					<ChildItems>
+						<Button name="ВосстановитьСтандартныеНастройки" id="58">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ВосстановитьСтандартныеНастройки</CommandName>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<ExtendedTooltip name="ВосстановитьСтандартныеНастройкиРасширеннаяПодсказка" id="59">
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Восстанавливаются данные в следующих справочниках и регистрах сведений:
+
+Сведения для расчета пособий:
+- Минимальная оплата труда
+- Максимальный размер ежемесячной страховой выплаты
+
+Учет НДФЛ:
+- Виды вычетов НДФЛ
+- Виды доходов НДФЛ
+- Статусы налогоплательщиков (НДФЛ)
+- Вычеты к доходам по НДФЛ
+- Размер вычетов НДФЛ
+
+Учет страховых взносов:
+- Виды доходов (взносы)
+- Виды тарифов страховых взносов
+- Предельная величина базы страховых взносов
+- Скидки к доходам при исчислении страховых взносов
+- Тарифы взносов за занятых на работах с досрочной пенсией
+- Тарифы взносов по результатам специальной оценки условий труда
+- Тарифы страховых взносов
+
+Персонифицированный учет:
+- Виды деятельности (СЗВ-К)
+- Основания для досрочной пенсии
+- Доп. сведения для исчисления стажа
+- Территориальные условия
+- Допустимые сочетания кодов групп стажа</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</Button>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="НаборКонстант" id="1">
+			<Type>
+				<v8:Type>cfg:ConstantsSet</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>НаборКонстант.ВалютаРегламентированногоУчета</Field>
+				<Field>НаборКонстант.ИспользоватьКадровыйУчет</Field>
+				<Field>НаборКонстант.СрокОплатыПокупателей</Field>
+				<Field>НаборКонстант.СрокОплатыПоставщикам</Field>
+				<Field>НаборКонстант.УчетЗарплатыИКадровВоВнешнейПрограмме</Field>
+				<Field>НаборКонстант.УчетЗарплатыИКадровСредствамиБухгалтерии</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="УчетЗарплатыИКадровВоВнешнейПрограмме" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учет расчетов по заработной плате и кадровый учет ведутся</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ish haqi hisob-kitoblari va kadrlar hisobi yuritiladi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КадровыйУчет" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кадровый учет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kadrlar hisobi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Кадрлар ҳисоби</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НесколькоОрганизаций" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Несколько организаций</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bir nechta tashkilot</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РасчетЗарплатыПоПодразделениямДляНебольшихОрганизаций" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет зарплаты по подразделениям для небольших организаций</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kichik tashkilotlar uchun bo'limlar bo'yicha ish haqi hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СформироватьКадровыеДокументы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать кадровые документы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kadr hujjatlarini shakllantirish</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьКадровыеДокументы</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВосстановитьСтандартныеНастройки" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Восстановить стандартные настройки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Standart sozlamalarni tiklash</v8:content>
+				</v8:item>
+			</Title>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.АдминистраторСистемы">true</xr:Value>
+			</Use>
+			<Action>ВосстановитьСтандартныеНастройки</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

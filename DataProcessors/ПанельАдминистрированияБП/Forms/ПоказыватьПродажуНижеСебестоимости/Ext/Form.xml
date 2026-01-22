@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Показывать продажу ниже себестоимости и таможенной стоимости</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Tannarx va bojxona qiymatidan past narxda sotishni ko‘rsatish</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<CheckBoxField name="ПоказыватьПродажуНижеСебестоимости" id="1">
+			<DataPath>ПоказыватьПродажуНижеСебестоимости</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Если цена продажи ниже себестоимости строка табличной части выделяется красным цветом</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Agar sotuv narxi tannarxdan past bo'lsa, jadvallar qatori qizil rangda ajratiladi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоказыватьПродажуНижеСебестоимостиКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПоказыватьПродажуНижеСебестоимостиРасширеннаяПодсказка" id="3"/>
+			<Events>
+				<Event name="OnChange">ПоказыватьПродажуНижеСебестоимостиПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<CheckBoxField name="ПоказыватьПродажуНижеТаможеннойСтоимости" id="4">
+			<DataPath>ПоказыватьПродажуНижеТаможеннойСтоимости</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Если цена продажи ниже таможенной стоимости строка табличной части выделяется розовым цветом</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Agar sotuv narxi bojxona qiymatidan past bo'lsa, jadvallik qator pushti rang bilan ajratiladi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоказыватьПродажуНижеТаможеннойСтоимостиКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ПоказыватьПродажуНижеТаможеннойСтоимостиРасширеннаяПодсказка" id="6"/>
+			<Events>
+				<Event name="OnChange">ПоказыватьПродажуНижеТаможеннойСтоимостиПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<LabelDecoration name="ДекорацияДополнение" id="7">
+			<TextColor>style:ЗаголовкиСтрокЦветТекста</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Если цена продажи ниже себестоимости и таможенной стоимости строка табличной части выделяется синим цветом</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Agar sotuv narxi tannarx va bojxona qiymatidan past bo'lsa, jadval qismi qatori ko‘k rang bilan ajratiladi</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияДополнениеКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДекорацияДополнениеРасширеннаяПодсказка" id="9"/>
+		</LabelDecoration>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанельАдминистрированияБП</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПоказыватьПродажуНижеСебестоимости" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать продажу ниже себестоимости</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tannarxdan past sotishni ko‘rsatish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоказыватьПродажуНижеТаможеннойСтоимости" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показывать продажу ниже таможенной стоимости</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bojxona qiymatidan past narxda sotishni ko‘rsatish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

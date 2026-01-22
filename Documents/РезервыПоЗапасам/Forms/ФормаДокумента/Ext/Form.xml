@@ -1,0 +1,867 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="102">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="103"/>
+			<ChildItems>
+				<UsualGroup name="ЩапакаЛево" id="285">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Щапака лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Щапака чап</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Щапака лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Щапака чап</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ЩапакаЛевоРасширеннаяПодсказка" id="286"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерИДата" id="289">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер и дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam va sana</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер и дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam va sana</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерИДатаРасширеннаяПодсказка" id="290"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ТипЦен" id="299">
+							<DataPath>Объект.ТипЦен</DataPath>
+							<ContextMenu name="ТипЦенКонтекстноеМеню" id="300"/>
+							<ExtendedTooltip name="ТипЦенРасширеннаяПодсказка" id="301"/>
+						</InputField>
+						<InputField name="ПодразделениеЗатрат" id="302">
+							<DataPath>Объект.ПодразделениеЗатрат</DataPath>
+							<ContextMenu name="ПодразделениеЗатратКонтекстноеМеню" id="303"/>
+							<ExtendedTooltip name="ПодразделениеЗатратРасширеннаяПодсказка" id="304"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ЩапакаПраво" id="287">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Щапака лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Щапака чап</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Щапака лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Щапака чап</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ЩапакаПравоРасширеннаяПодсказка" id="288"/>
+					<ChildItems>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+							<Events>
+								<Event name="OnChange">ОрганизацияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<UsualGroup name="ГруппаПериод" id="291">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа период</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh davr</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа период</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh davr</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПериодРасширеннаяПодсказка" id="292"/>
+							<ChildItems>
+								<InputField name="ДатаНачала" id="293">
+									<DataPath>Объект.ДатаНачала</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Период с</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Davr dan</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="294"/>
+									<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="295"/>
+									<Events>
+										<Event name="OnChange">ДатаНачалаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ДатаОкончания" id="296">
+									<DataPath>Объект.ДатаОкончания</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>по</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>bo'yicha</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="297"/>
+									<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="298"/>
+									<Events>
+										<Event name="OnChange">ДатаОкончанияПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ПодразделениеОрганизации" id="305">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="306"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="307"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="СтраницыДвижения" id="155">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы движения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harakatlar sahifalari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы движения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Harakatlar sahifalari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыДвиженияРасширеннаяПодсказка" id="156"/>
+			<ChildItems>
+				<Page name="СтраницаНачислениеРезервовМСФО" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начисление резервов МСФО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>MHXS zaxiralari hisoblash</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница начисление резервов МСФО</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa MHXS zaxiralar hisoblash</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаНачислениеРезервовМСФОРасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<Table name="Резервы" id="38">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Резервы</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РезервыКонтекстноеМеню" id="39"/>
+							<AutoCommandBar name="РезервыКоманднаяПанель" id="40">
+								<ChildItems>
+									<Button name="ПоказатьПодробно" id="108">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ПоказатьПодробно</CommandName>
+										<ExtendedTooltip name="ПоказатьПодробноРасширеннаяПодсказка" id="109"/>
+									</Button>
+									<Button name="РезервыЗаполнитьИРассчитать" id="120">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ЗаполнитьИРассчитать</CommandName>
+										<ExtendedTooltip name="РезервыЗаполнитьИРассчитатьРасширеннаяПодсказка" id="121"/>
+									</Button>
+									<Button name="РезервыЗагрузитьДанныеИзExcel" id="311">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ЗагрузитьДанныеИзExcel</CommandName>
+										<ExtendedTooltip name="РезервыЗагрузитьДанныеИзExcelРасширеннаяПодсказка" id="312"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РезервыРасширеннаяПодсказка" id="41"/>
+							<SearchStringAddition name="РезервыСтрокаПоиска" id="137">
+								<AdditionSource>
+									<Item>Резервы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РезервыСтрокаПоискаКонтекстноеМеню" id="138"/>
+								<ExtendedTooltip name="РезервыСтрокаПоискаРасширеннаяПодсказка" id="139"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РезервыСостояниеПросмотра" id="140">
+								<AdditionSource>
+									<Item>Резервы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РезервыСостояниеПросмотраКонтекстноеМеню" id="141"/>
+								<ExtendedTooltip name="РезервыСостояниеПросмотраРасширеннаяПодсказка" id="142"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РезервыУправлениеПоиском" id="143">
+								<AdditionSource>
+									<Item>Резервы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РезервыУправлениеПоискомКонтекстноеМеню" id="144"/>
+								<ExtendedTooltip name="РезервыУправлениеПоискомРасширеннаяПодсказка" id="145"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">РезервыПриАктивизацииСтроки</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="РезервыНомерСтроки" id="42">
+									<DataPath>Объект.Резервы.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыНомерСтрокиКонтекстноеМеню" id="43"/>
+									<ExtendedTooltip name="РезервыНомерСтрокиРасширеннаяПодсказка" id="44"/>
+								</LabelField>
+								<InputField name="РезервыНоменклатура" id="45">
+									<DataPath>Объект.Резервы.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыНоменклатураКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="РезервыНоменклатураРасширеннаяПодсказка" id="47"/>
+								</InputField>
+								<InputField name="РезервыСпособОценкиРезерва" id="282">
+									<DataPath>Объект.Резервы.СпособОценкиРезерва</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыСпособОценкиРезерваКонтекстноеМеню" id="283"/>
+									<ExtendedTooltip name="РезервыСпособОценкиРезерваРасширеннаяПодсказка" id="284"/>
+								</InputField>
+								<InputField name="РезервыСтоимостьОстаткаЗапасовНаКонецПериодаМСФО" id="54">
+									<DataPath>Объект.Резервы.СтоимостьОстаткаЗапасовНаКонецПериода</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыСтоимостьОстаткаЗапасовНаКонецПериодаМСФОКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="РезервыСтоимостьОстаткаЗапасовНаКонецПериодаМСФОРасширеннаяПодсказка" id="56"/>
+								</InputField>
+								<InputField name="РезервыСтоимостьОстаткаПоЧистойЦенеПродажи" id="60">
+									<DataPath>Объект.Резервы.СтоимостьОстаткаПоЧистойЦенеПродажи</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыСтоимостьОстаткаПоЧистойЦенеПродажиКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="РезервыСтоимостьОстаткаПоЧистойЦенеПродажиРасширеннаяПодсказка" id="62"/>
+									<Events>
+										<Event name="OnChange">РезервыСтоимостьОстаткаПоЧистойЦенеПродажиПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="РезервыРезервПоОбесценениюМСФО" id="72">
+									<DataPath>Объект.Резервы.РезервПоОбесценению</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыРезервПоОбесценениюМСФОКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="РезервыРезервПоОбесценениюМСФОРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="РезервыРезервПоОборачиваемостиМСФО" id="75">
+									<DataPath>Объект.Резервы.РезервПоОборачиваемости</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыРезервПоОборачиваемостиМСФОКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="РезервыРезервПоОборачиваемостиМСФОРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="РезервыРезервИтогоМСФО" id="78">
+									<DataPath>Объект.Резервы.РезервИтого</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РезервыРезервИтогоМСФОКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="РезервыРезервИтогоМСФОРасширеннаяПодсказка" id="80"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<UsualGroup name="ГруппаПодробно" id="112">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа подробно</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh batafsil</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПодробноРасширеннаяПодсказка" id="113"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаСуммы" id="261">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа суммы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh miqdorlari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа суммы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh miqdorlari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ChildItemsWidth>Equal</ChildItemsWidth>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСуммыРасширеннаяПодсказка" id="262"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаСуммыЛево" id="263">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа суммы лево</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh miqdorlar chap</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа суммы лево</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh miqdorlar chap</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСуммыЛевоРасширеннаяПодсказка" id="264"/>
+											<ChildItems>
+												<InputField name="РезервыКоличествоОстаткаЗапасовНаКонецПериода" id="51">
+													<DataPath>Items.Резервы.CurrentData.КоличествоОстаткаЗапасовНаКонецПериода</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РезервыКоличествоОстаткаЗапасовНаКонецПериодаКонтекстноеМеню" id="52"/>
+													<ExtendedTooltip name="РезервыКоличествоОстаткаЗапасовНаКонецПериодаРасширеннаяПодсказка" id="53"/>
+												</InputField>
+												<InputField name="РезервыСтоимостьОстаткаЗапасовНаНачалоПериода" id="63">
+													<DataPath>Items.Резервы.CurrentData.СтоимостьОстаткаЗапасовНаНачалоПериода</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РезервыСтоимостьОстаткаЗапасовНаНачалоПериодаКонтекстноеМеню" id="64"/>
+													<ExtendedTooltip name="РезервыСтоимостьОстаткаЗапасовНаНачалоПериодаРасширеннаяПодсказка" id="65"/>
+												</InputField>
+												<InputField name="РезервыНормативнаяОборачиваемость" id="267">
+													<DataPath>Items.Резервы.CurrentData.НормативнаяОборачиваемость</DataPath>
+													<ContextMenu name="РезервыНормативнаяОборачиваемостьКонтекстноеМеню" id="268"/>
+													<ExtendedTooltip name="РезервыНормативнаяОборачиваемостьРасширеннаяПодсказка" id="269"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаСуммыПраво" id="265">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа суммы право</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh miqdorlari o‘ng</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа суммы право</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh miqdorlari o‘ng</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСуммыПравоРасширеннаяПодсказка" id="266"/>
+											<ChildItems>
+												<InputField name="РезервыЧистаяЦенаПродажиЗаЕдиницу" id="57">
+													<DataPath>Items.Резервы.CurrentData.ЧистаяЦенаПродажиЗаЕдиницу</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РезервыЧистаяЦенаПродажиЗаЕдиницуКонтекстноеМеню" id="58"/>
+													<ExtendedTooltip name="РезервыЧистаяЦенаПродажиЗаЕдиницуРасширеннаяПодсказка" id="59"/>
+												</InputField>
+												<InputField name="РезервыСписаниеЗапасовЗаПериодМСФО" id="66">
+													<DataPath>Items.Резервы.CurrentData.СписаниеЗапасовЗаПериод</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РезервыСписаниеЗапасовЗаПериодМСФОКонтекстноеМеню" id="67"/>
+													<ExtendedTooltip name="РезервыСписаниеЗапасовЗаПериодМСФОРасширеннаяПодсказка" id="68"/>
+												</InputField>
+												<InputField name="РезервыОборачиваемость" id="69">
+													<DataPath>Items.Резервы.CurrentData.Оборачиваемость</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РезервыОборачиваемостьКонтекстноеМеню" id="70"/>
+													<ExtendedTooltip name="РезервыОборачиваемостьРасширеннаяПодсказка" id="71"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСчетаУчета" id="226">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа счета учета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh hisob schyotlari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа счета учета</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh hisob schyotlari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСчетаУчетаРасширеннаяПодсказка" id="227"/>
+									<ChildItems>
+										<InputField name="РезервыСчетЗапасовНСБУ" id="228">
+											<ContextMenu name="РезервыСчетЗапасовНСБУКонтекстноеМеню" id="229"/>
+											<ExtendedTooltip name="РезервыСчетЗапасовНСБУРасширеннаяПодсказка" id="230"/>
+											<Events>
+												<Event name="OnChange">РезервыСчетУчетаЗапасовНСБУПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="РезервыСчетЗапасов" id="48">
+											<DataPath>Items.Резервы.CurrentData.СчетЗапасов</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="РезервыСчетЗапасовКонтекстноеМеню" id="49"/>
+											<ExtendedTooltip name="РезервыСчетЗапасовРасширеннаяПодсказка" id="50"/>
+											<Events>
+												<Event name="OnChange">РезервыСчетУчетаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="ГруппаСубконтоУчета" id="259">
+											<ReadOnly>true</ReadOnly>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа субконто учета</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisob subkonto guruhi</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа субконто учета</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisob subkonto guruhi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСубконтоУчетаРасширеннаяПодсказка" id="260"/>
+											<ChildItems>
+												<InputField name="РезервыСубконто2" id="253">
+													<DataPath>Items.Резервы.CurrentData.Субконто2</DataPath>
+													<ContextMenu name="РезервыСубконто2КонтекстноеМеню" id="254"/>
+													<ExtendedTooltip name="РезервыСубконто2РасширеннаяПодсказка" id="255"/>
+												</InputField>
+												<InputField name="РезервыСубконто3" id="256">
+													<DataPath>Items.Резервы.CurrentData.Субконто3</DataPath>
+													<ContextMenu name="РезервыСубконто3КонтекстноеМеню" id="257"/>
+													<ExtendedTooltip name="РезервыСубконто3РасширеннаяПодсказка" id="258"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="РезервыСчетРезерва" id="131">
+											<DataPath>Items.Резервы.CurrentData.СчетРезерва</DataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="РезервыСчетРезерваКонтекстноеМеню" id="132"/>
+											<ExtendedTooltip name="РезервыСчетРезерваРасширеннаяПодсказка" id="133"/>
+											<Events>
+												<Event name="OnChange">РезервыСчетРезерваПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСчетРасхода" id="239">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа счет расхода</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh xarajat schyoti</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа счет расхода</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh xarajat schyoti</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСчетРасходаРасширеннаяПодсказка" id="240"/>
+									<ChildItems>
+										<InputField name="РезервыСчетРасхода" id="270">
+											<DataPath>Items.Резервы.CurrentData.СчетРасхода</DataPath>
+											<ContextMenu name="РезервыСчетРасходаКонтекстноеМеню" id="271"/>
+											<ExtendedTooltip name="РезервыСчетРасходаРасширеннаяПодсказка" id="272"/>
+										</InputField>
+										<InputField name="РезервыСчетРасходаСубконто1" id="273">
+											<DataPath>Items.Резервы.CurrentData.СчетРасходаСубконто1</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Субконто1</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Subkonto1</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РезервыСчетРасходаСубконто1КонтекстноеМеню" id="274"/>
+											<ExtendedTooltip name="РезервыСчетРасходаСубконто1РасширеннаяПодсказка" id="275"/>
+										</InputField>
+										<InputField name="РезервыСчетРасходаСубконто2" id="276">
+											<DataPath>Items.Резервы.CurrentData.СчетРасходаСубконто2</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Субконто2</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Subkonto2</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РезервыСчетРасходаСубконто2КонтекстноеМеню" id="277"/>
+											<ExtendedTooltip name="РезервыСчетРасходаСубконто2РасширеннаяПодсказка" id="278"/>
+										</InputField>
+										<InputField name="РезервыСчетРасходаСубконто3" id="279">
+											<DataPath>Items.Резервы.CurrentData.СчетРасходаСубконто3</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Субконто3</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Subkonto3</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="РезервыСчетРасходаСубконто3КонтекстноеМеню" id="280"/>
+											<ExtendedTooltip name="РезервыСчетРасходаСубконто3РасширеннаяПодсказка" id="281"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаПодвал" id="106">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh podval</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh podval</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="107"/>
+			<ChildItems>
+				<InputField name="Ответственный" id="16">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="Комментарий" id="19">
+					<DataPath>Объект.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РезервыПоЗапасам</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.Резервы"/>
+			</Columns>
+		</Attribute>
+		<Attribute name="КэшируемыеЗначения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кэшируемые значения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Keshlanadigan qiymatlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПоказатьПодробно" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подробно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Batafsil</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать подробно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Batafsil koʻrsatish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ДополнительныеСведения</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ПоказатьПодробно</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗаполнитьИРассчитать" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить и рассчитать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish va hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить и рассчитать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish va hisoblash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Заполнение</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗаполнитьИРассчитать</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ЗагрузитьДанныеИзExcel" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные из Excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Exceldan ma'lumotlarni yuklash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные из excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>exceldan ma'lumotlarni yuklash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ФорматExcel</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьДанныеИзExcel</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
+</Form>

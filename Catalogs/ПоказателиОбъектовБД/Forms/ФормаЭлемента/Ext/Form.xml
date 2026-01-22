@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКодНаименование" id="41">
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код наименование</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kod nomi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код наименование</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh kod nomi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКодНаименованиеРасширеннаяПодсказка" id="42"/>
+			<ChildItems>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаТЧ" id="43">
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ТЧ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh JQ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ТЧ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh JQ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаТЧРасширеннаяПодсказка" id="44"/>
+			<ChildItems>
+				<InputField name="ТипЗначения" id="10">
+					<DataPath>Объект.ТипЗначения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипЗначенияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ТипЗначенияРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="ТабличнаяЧастьБД" id="7">
+					<DataPath>Объект.ТабличнаяЧастьБД</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТабличнаяЧастьБДКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ТабличнаяЧастьБДРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТаблицаАналитик" id="13">
+			<Representation>List</Representation>
+			<ReadOnly>true</ReadOnly>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Реквизиты</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаАналитикКонтекстноеМеню" id="14"/>
+			<AutoCommandBar name="ТаблицаАналитикКоманднаяПанель" id="15">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ТаблицаАналитикУдалить" id="48">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.ТаблицаАналитик.StandardCommand.Delete</CommandName>
+						<ExtendedTooltip name="ТаблицаАналитикУдалитьРасширеннаяПодсказка" id="49"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТаблицаАналитикРасширеннаяПодсказка" id="16"/>
+			<SearchStringAddition name="ТаблицаАналитикСтрокаПоиска" id="17">
+				<AdditionSource>
+					<Item>ТаблицаАналитик</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаАналитикСтрокаПоискаКонтекстноеМеню" id="20"/>
+				<ExtendedTooltip name="ТаблицаАналитикСтрокаПоискаРасширеннаяПодсказка" id="21"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаАналитикСостояниеПросмотра" id="22">
+				<AdditionSource>
+					<Item>ТаблицаАналитик</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаАналитикСостояниеПросмотраКонтекстноеМеню" id="25"/>
+				<ExtendedTooltip name="ТаблицаАналитикСостояниеПросмотраРасширеннаяПодсказка" id="26"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаАналитикУправлениеПоиском" id="27">
+				<AdditionSource>
+					<Item>ТаблицаАналитик</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаАналитикУправлениеПоискомКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ТаблицаАналитикУправлениеПоискомРасширеннаяПодсказка" id="31"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="BeforeAddRow">ТаблицаАналитикПередНачаломДобавления</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ТаблицаАналитикНомерСтроки" id="32">
+					<DataPath>Объект.Реквизиты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаАналитикНомерСтрокиКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТаблицаАналитикНомерСтрокиРасширеннаяПодсказка" id="34"/>
+				</LabelField>
+				<InputField name="ТаблицаАналитикКодАналитики" id="35">
+					<DataPath>Объект.Реквизиты.Имя</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаАналитикКодАналитикиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ТаблицаАналитикКодАналитикиРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ТаблицаАналитикСиноним" id="45">
+					<DataPath>Объект.Реквизиты.Синоним</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаАналитикСинонимКонтекстноеМеню" id="46"/>
+					<ExtendedTooltip name="ТаблицаАналитикСинонимРасширеннаяПодсказка" id="47"/>
+				</InputField>
+				<InputField name="ТаблицаАналитикТипДанных" id="38">
+					<DataPath>Объект.Реквизиты.ТипДанных</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаАналитикТипДанныхКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ТаблицаАналитикТипДанныхРасширеннаяПодсказка" id="40"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПоказателиОбъектовБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

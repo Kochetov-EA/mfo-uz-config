@@ -1,0 +1,2697 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбщаяКомандаПоказатьДвиженияДокумента" id="403">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<CommandName>CommonCommand.ПоказатьДвиженияДокумента</CommandName>
+				<DataPath>Объект.RegisterRecords.ПараметрыАмортизацииОСБухгалтерскийУчет.Filter.Recorder.ValueFrom</DataPath>
+				<ExtendedTooltip name="ФормаОбщаяКомандаПоказатьДвиженияДокументаРасширеннаяПодсказка" id="404"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="303">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="304"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаШапкаЛевая" id="305">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка левая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Чап сарлавҳа гуруҳи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка левая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Чап сарлавҳа гуруҳи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаЛеваяРасширеннаяПодсказка" id="306"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерДата" id="307">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam sana</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Номер сана гуруҳи</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh raqam sana</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Номер сана гуруҳи</v8:content>
+								</v8:item>
+							</ToolTip>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="308"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Raqam</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>dan</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>sana</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+									<Events>
+										<Event name="OnChange">ДатаПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="МетодПереоценкиМСФО" id="414">
+							<DataPath>Объект.МетодПереоценкиМСФО</DataPath>
+							<ContextMenu name="МетодПереоценкиМСФОКонтекстноеМеню" id="415"/>
+							<ExtendedTooltip name="МетодПереоценкиМСФОРасширеннаяПодсказка" id="416"/>
+						</InputField>
+						<CheckBoxField name="ПереоценкаЗаТриГода" id="31">
+							<DataPath>Объект.ПереоценкаЗаТриГода</DataPath>
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Переоценка проводится один раз в три года</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qayta baholash uch yilda bir marta o‘tkaziladi</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПереоценкаЗаТриГодаКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ПереоценкаЗаТриГодаРасширеннаяПодсказка" id="33"/>
+							<Events>
+								<Event name="OnChange">ПереоценкаЗаТриГодаПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаШапкаПравая" id="309">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка правая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka o'ng</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ўнг сарлавҳа гуруҳи</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка правая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh shapka o'ng</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ўнг сарлавҳа гуруҳи</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаПраваяРасширеннаяПодсказка" id="310"/>
+					<ChildItems>
+						<InputField name="Организация" id="13">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="15"/>
+							<Events>
+								<Event name="OnChange">ОрганизацияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="СчетСписания" id="417">
+							<DataPath>Объект.СчетСписания</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobdan chiqarish schyoti</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="СчетСписанияКонтекстноеМеню" id="418"/>
+							<ExtendedTooltip name="СчетСписанияРасширеннаяПодсказка" id="419"/>
+							<Events>
+								<Event name="OnChange">СчетСписанияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПодразделениеСписания" id="439">
+							<DataPath>Объект.ПодразделениеСписания</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделение</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Bo'lim</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Бўлим</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПодразделениеСписанияКонтекстноеМеню" id="440"/>
+							<ExtendedTooltip name="ПодразделениеСписанияРасширеннаяПодсказка" id="441"/>
+						</InputField>
+						<InputField name="Субконто1" id="442">
+							<DataPath>Объект.Субконто1</DataPath>
+							<ContextMenu name="Субконто1КонтекстноеМеню" id="443"/>
+							<ExtendedTooltip name="Субконто1РасширеннаяПодсказка" id="444"/>
+							<Events>
+								<Event name="OnChange">Субконто1ПриИзменении</Event>
+								<Event name="StartChoice">Субконто1НачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="Субконто2" id="445">
+							<DataPath>Объект.Субконто2</DataPath>
+							<ContextMenu name="Субконто2КонтекстноеМеню" id="446"/>
+							<ExtendedTooltip name="Субконто2РасширеннаяПодсказка" id="447"/>
+							<Events>
+								<Event name="OnChange">Субконто2ПриИзменении</Event>
+								<Event name="StartChoice">Субконто2НачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="Субконто3" id="448">
+							<DataPath>Объект.Субконто3</DataPath>
+							<ContextMenu name="Субконто3КонтекстноеМеню" id="449"/>
+							<ExtendedTooltip name="Субконто3РасширеннаяПодсказка" id="450"/>
+							<Events>
+								<Event name="OnChange">Субконто3ПриИзменении</Event>
+								<Event name="StartChoice">Субконто3НачалоВыбора</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Саҳифалар</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<Page name="ГруппаОС" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные средства</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Asosiy vositalar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Асосий воситалар</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОСРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<Table name="ОС" id="41">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОС</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОСКонтекстноеМеню" id="42"/>
+							<AutoCommandBar name="ОСКоманднаяПанель" id="43">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ОСКнопкаДобавить" id="359">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.ОС.StandardCommand.Add</CommandName>
+										<ExtendedTooltip name="ОСКнопкаДобавитьРасширеннаяПодсказка" id="360"/>
+									</Button>
+									<ButtonGroup name="ОСГруппаДействия" id="367">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>ОСГруппа действия</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>AVHarakat guruhi</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>ОСГруппа действия</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>AVHarakat guruhi</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ОСГруппаДействияРасширеннаяПодсказка" id="368"/>
+										<ChildItems>
+											<Popup name="ОСГруппаЗаполнить" id="361">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>To'ldirish</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>ОСГруппа заполнить</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>AVGuruh to'ldirish</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ОСГруппаЗаполнитьРасширеннаяПодсказка" id="362"/>
+												<ChildItems>
+													<Button name="ЗаполнитьВсе" id="363">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ОСЗаполнитьВсе</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Заполнить по всем ОС</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>Barcha АV boʻyicha to'ldirish</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ЗаполнитьВсеРасширеннаяПодсказка" id="364"/>
+													</Button>
+													<Button name="Заполнить" id="365">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ОСЗаполнить</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Заполнить по группе ОС</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>AV guruhi boʻyicha toʻldirish</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ЗаполнитьРасширеннаяПодсказка" id="366"/>
+													</Button>
+												</ChildItems>
+											</Popup>
+											<Popup name="ОСГруппаПодменюКоэффициенты" id="369">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Коэффициенты</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Ko'rsatkichlar</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>уз</v8:lang>
+														<v8:content>Батафсил</v8:content>
+													</v8:item>
+												</Title>
+												<ToolTip>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>ОСГруппа заполнить</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>AVGuruh to'ldirish</v8:content>
+													</v8:item>
+												</ToolTip>
+												<ExtendedTooltip name="ОСГруппаПодменюКоэффициентыРасширеннаяПодсказка" id="370"/>
+												<ChildItems>
+													<Button name="ОСКнопкаКоэффициента" id="371">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ОСКнопкаКоэффициента</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Кнопка коэффициента</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>Ko'rsatkich tugmasi</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ОСКнопкаКоэффициентаРасширеннаяПодсказка" id="372"/>
+													</Button>
+													<Button name="ОСЗагрузитьКоэффициенты" id="373">
+														<Type>CommandBarButton</Type>
+														<Visible>false</Visible>
+														<CommandName>Form.Command.ОСЗагрузитьКоэффициенты</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Загрузить с сайта www.venkon.uz</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>www.venkon.uz saytidan yuklab olish</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ОСЗагрузитьКоэффициентыРасширеннаяПодсказка" id="374"/>
+													</Button>
+													<Button name="ОСЗагрузитьКоэффициентыФайл" id="375">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.ОСЗагрузитьКоэффициентыФайл</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Загрузить коэффициенты</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>Ko'rsatkichlarni yuklash</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="ОСЗагрузитьКоэффициентыФайлРасширеннаяПодсказка" id="376"/>
+													</Button>
+												</ChildItems>
+											</Popup>
+										</ChildItems>
+									</ButtonGroup>
+									<ButtonGroup name="ОСКнопкиКоманднойПанели" id="377">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>ОС - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>AV - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Товары - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Tovarlar - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Маҳсулотлар - буйруқлар панели тугмалари</v8:content>
+											</v8:item>
+										</ToolTip>
+										<CommandSource>Item.ОС</CommandSource>
+										<ExtendedTooltip name="ОСКнопкиКоманднойПанелиРасширеннаяПодсказка" id="378"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОСРасширеннаяПодсказка" id="44"/>
+							<SearchStringAddition name="ОССтрокаПоиска" id="45">
+								<AdditionSource>
+									<Item>ОС</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОССтрокаПоискаКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="ОССтрокаПоискаРасширеннаяПодсказка" id="47"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОССостояниеПросмотра" id="48">
+								<AdditionSource>
+									<Item>ОС</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОССостояниеПросмотраКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="ОССостояниеПросмотраРасширеннаяПодсказка" id="50"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОСУправлениеПоиском" id="51">
+								<AdditionSource>
+									<Item>ОС</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОСУправлениеПоискомКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="ОСУправлениеПоискомРасширеннаяПодсказка" id="53"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОСНомерСтроки" id="54">
+									<DataPath>Объект.ОС.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FixingInTable>Left</FixingInTable>
+									<ContextMenu name="ОСНомерСтрокиКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ОСНомерСтрокиРасширеннаяПодсказка" id="56"/>
+								</LabelField>
+								<ColumnGroup name="ОСГруппаОСИнвертарныйНомер" id="313">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОС и Инвертарный номер</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AV va Inventar raqami</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа ОСИнвертарный номер</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVHarakatlar guruhi AVInventar raqami</v8:content>
+										</v8:item>
+									</ToolTip>
+									<FixingInTable>Left</FixingInTable>
+									<ExtendedTooltip name="ОСГруппаОСИнвертарныйНомерРасширеннаяПодсказка" id="314"/>
+									<ChildItems>
+										<InputField name="ОСОсновноеСредство" id="84">
+											<DataPath>Объект.ОС.ОсновноеСредство</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FixingInTable>Left</FixingInTable>
+											<ContextMenu name="ОСОсновноеСредствоКонтекстноеМеню" id="85"/>
+											<ExtendedTooltip name="ОСОсновноеСредствоРасширеннаяПодсказка" id="86"/>
+										</InputField>
+										<InputField name="ОСИнвентарныйНомерРегл" id="60">
+											<DataPath>Объект.ОС.ИнвентарныйНомерРегл</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FixingInTable>Left</FixingInTable>
+											<ContextMenu name="ОСИнвентарныйНомерРеглКонтекстноеМеню" id="61"/>
+											<ExtendedTooltip name="ОСИнвентарныйНомерРеглРасширеннаяПодсказка" id="62"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ОСДатаПринятияКУчетуРегл" id="57">
+									<DataPath>Объект.ОС.ДатаПринятияКУчетуРегл</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОСДатаПринятияКУчетуРеглКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ОСДатаПринятияКУчетуРеглРасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<ColumnGroup name="ОСГруппаСчетаБУ" id="315">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа счета БУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruh schyoti BH</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа счета БУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruh schyoti BH</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаСчетаБУРасширеннаяПодсказка" id="316"/>
+									<ChildItems>
+										<InputField name="ОССчетУчетаБУ" id="114">
+											<DataPath>Объект.ОС.СчетУчетаБУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССчетУчетаБУКонтекстноеМеню" id="115"/>
+											<ExtendedTooltip name="ОССчетУчетаБУРасширеннаяПодсказка" id="116"/>
+										</InputField>
+										<InputField name="ОССчетАмортизацииБУ" id="105">
+											<DataPath>Объект.ОС.СчетАмортизацииБУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССчетАмортизацииБУКонтекстноеМеню" id="106"/>
+											<ExtendedTooltip name="ОССчетАмортизацииБУРасширеннаяПодсказка" id="107"/>
+										</InputField>
+										<InputField name="ОССчетПереоценки" id="111">
+											<DataPath>Объект.ОС.СчетПереоценки</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССчетПереоценкиКонтекстноеМеню" id="112"/>
+											<ExtendedTooltip name="ОССчетПереоценкиРасширеннаяПодсказка" id="113"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОСГруппаНакопленииДоПереоценки" id="317">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа накоплении до переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruh qayta baholashgacha to'plash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа накоплении до переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruh qayta baholashgacha to'plash</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаНакопленииДоПереоценкиРасширеннаяПодсказка" id="318"/>
+									<ChildItems>
+										<InputField name="ОСПервоначальнаяСтоимостьБУ" id="93">
+											<DataPath>Объект.ОС.ПервоначальнаяСтоимостьБУ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Восстановительная стоимость</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tiklash qiymati</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСПервоначальнаяСтоимостьБУКонтекстноеМеню" id="94"/>
+											<ExtendedTooltip name="ОСПервоначальнаяСтоимостьБУРасширеннаяПодсказка" id="95"/>
+										</InputField>
+										<InputField name="ОСНакопленнаяАмортизацияБУ" id="72">
+											<DataPath>Объект.ОС.НакопленнаяАмортизацияБУ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Накопленная амортизация</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'plangan amortizatsiya</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСНакопленнаяАмортизацияБУКонтекстноеМеню" id="73"/>
+											<ExtendedTooltip name="ОСНакопленнаяАмортизацияБУРасширеннаяПодсказка" id="74"/>
+										</InputField>
+										<InputField name="ОСНакопленнаяПереоценка" id="78">
+											<DataPath>Объект.ОС.НакопленнаяПереоценка</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Накопленная переоценка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'plangan qayta baholash</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСНакопленнаяПереоценкаКонтекстноеМеню" id="79"/>
+											<ExtendedTooltip name="ОСНакопленнаяПереоценкаРасширеннаяПодсказка" id="80"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ОСОстаточнаяСтоимость" id="87">
+									<DataPath>Объект.ОС.ОстаточнаяСтоимость</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОСОстаточнаяСтоимостьКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ОСОстаточнаяСтоимостьРасширеннаяПодсказка" id="89"/>
+								</InputField>
+								<InputField name="ОСПереоцененнаяСтоимость" id="408">
+									<DataPath>Объект.ОС.ПереоцененнаяСтоимость</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОСПереоцененнаяСтоимостьКонтекстноеМеню" id="409"/>
+									<ExtendedTooltip name="ОСПереоцененнаяСтоимостьРасширеннаяПодсказка" id="410"/>
+								</InputField>
+								<InputField name="ОСЛиквидационнаяСтоимость" id="411">
+									<DataPath>Объект.ОС.ЛиквидационнаяСтоимость</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Likvidatsiya qiymati</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОСЛиквидационнаяСтоимостьКонтекстноеМеню" id="412"/>
+									<ExtendedTooltip name="ОСЛиквидационнаяСтоимостьРасширеннаяПодсказка" id="413"/>
+								</InputField>
+								<ColumnGroup name="ОСГруппаКоэффициенты" id="319">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа коэффициенты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruhi koeffitsientlar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа коэффициенты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruhi koeffitsientlar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаКоэффициентыРасширеннаяПодсказка" id="320"/>
+									<ChildItems>
+										<InputField name="ОСКоэффициент3" id="69">
+											<DataPath>Объект.ОС.Коэффициент3</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСКоэффициент3КонтекстноеМеню" id="70"/>
+											<ExtendedTooltip name="ОСКоэффициент3РасширеннаяПодсказка" id="71"/>
+											<Events>
+												<Event name="OnChange">ОСКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ОСКоэффициент2" id="66">
+											<DataPath>Объект.ОС.Коэффициент2</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСКоэффициент2КонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="ОСКоэффициент2РасширеннаяПодсказка" id="68"/>
+											<Events>
+												<Event name="OnChange">ОСКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ОСКоэффициент" id="63">
+											<DataPath>Объект.ОС.Коэффициент</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСКоэффициентКонтекстноеМеню" id="64"/>
+											<ExtendedTooltip name="ОСКоэффициентРасширеннаяПодсказка" id="65"/>
+											<Events>
+												<Event name="OnChange">ОСКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ОСОстаточнаяСтоимостьПосле" id="90">
+									<DataPath>Объект.ОС.ОстаточнаяСтоимостьПосле</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОСОстаточнаяСтоимостьПослеКонтекстноеМеню" id="91"/>
+									<ExtendedTooltip name="ОСОстаточнаяСтоимостьПослеРасширеннаяПодсказка" id="92"/>
+									<Events>
+										<Event name="OnChange">ОСОстаточнаяСтоимостьПослеПриИзменении</Event>
+									</Events>
+								</InputField>
+								<ColumnGroup name="ОСГруппаНакоплениеПослеПереоценки" id="321">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа накопление после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruhi qayta baholashdan so‘ng to'plash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа накопление после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruhi qayta baholashdan so‘ng to'plash</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаНакоплениеПослеПереоценкиРасширеннаяПодсказка" id="322"/>
+									<ChildItems>
+										<InputField name="ОСПервоначальнаяСтоимостьБУПосле" id="96">
+											<DataPath>Объект.ОС.ПервоначальнаяСтоимостьБУПосле</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Восстановительная стоимость (после переоценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tiklash qiymati (qayta baholashdan keyin)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСПервоначальнаяСтоимостьБУПослеКонтекстноеМеню" id="97"/>
+											<ExtendedTooltip name="ОСПервоначальнаяСтоимостьБУПослеРасширеннаяПодсказка" id="98"/>
+										</InputField>
+										<InputField name="ОСНакопленнаяАмортизацияПосле" id="75">
+											<DataPath>Объект.ОС.НакопленнаяАмортизацияПосле</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Накопленная амортизация  (после переоценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'plangan amortizatsiya  (qayta baholashdan keyin)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСНакопленнаяАмортизацияПослеКонтекстноеМеню" id="76"/>
+											<ExtendedTooltip name="ОСНакопленнаяАмортизацияПослеРасширеннаяПодсказка" id="77"/>
+										</InputField>
+										<InputField name="ОССтоимостьПереоценки" id="99">
+											<DataPath>Объект.ОС.СтоимостьПереоценки</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Изменение остаточной стоимости</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qoldiq qiymatni o'zgartirish</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССтоимостьПереоценкиКонтекстноеМеню" id="100"/>
+											<ExtendedTooltip name="ОССтоимостьПереоценкиРасширеннаяПодсказка" id="101"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОСГруппаЗатрат" id="323">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVXarajatlar guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVXarajatlar guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаЗатратРасширеннаяПодсказка" id="324"/>
+									<ChildItems>
+										<InputField name="ОССтатьяЗатрат" id="117">
+											<DataPath>Объект.ОС.СтатьяЗатрат</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССтатьяЗатратКонтекстноеМеню" id="118"/>
+											<ExtendedTooltip name="ОССтатьяЗатратРасширеннаяПодсказка" id="119"/>
+										</InputField>
+										<InputField name="ОССуммаЗатрат" id="102">
+											<DataPath>Объект.ОС.СуммаЗатрат</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма затрат (при привышении уценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Xarajatlar miqdori (qimmatni tushirish oshib ketganda)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССуммаЗатратКонтекстноеМеню" id="103"/>
+											<ExtendedTooltip name="ОССуммаЗатратРасширеннаяПодсказка" id="104"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<CheckBoxField name="ОСНачислятьАмортизациюБУ" id="81">
+									<DataPath>Объект.ОС.НачислятьАмортизациюБУ</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ОСНачислятьАмортизациюБУКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ОСНачислятьАмортизациюБУРасширеннаяПодсказка" id="83"/>
+								</CheckBoxField>
+								<InputField name="ОССчетЗатрат" id="108">
+									<DataPath>Объект.ОС.СчетЗатрат</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОССчетЗатратКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ОССчетЗатратРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="ОСПодразделение" id="405">
+									<DataPath>Объект.ОС.Подразделение</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОСПодразделениеКонтекстноеМеню" id="406"/>
+									<ExtendedTooltip name="ОСПодразделениеРасширеннаяПодсказка" id="407"/>
+								</InputField>
+								<ColumnGroup name="ОСГруппаПараметрыНУ" id="420">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа параметры НУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruh parametrlar SH</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа параметры НУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruh parametrlar SH</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаПараметрыНУРасширеннаяПодсказка" id="421"/>
+									<ChildItems>
+										<CheckBoxField name="ОСНачислятьАмортизациюНУ" id="428">
+											<DataPath>Объект.ОС.НачислятьАмортизациюНУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ОСНачислятьАмортизациюНУКонтекстноеМеню" id="429"/>
+											<ExtendedTooltip name="ОСНачислятьАмортизациюНУРасширеннаяПодсказка" id="430"/>
+										</CheckBoxField>
+										<InputField name="ОССрокПолезногоИспользованияНУ" id="422">
+											<DataPath>Объект.ОС.СрокПолезногоИспользованияНУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССрокПолезногоИспользованияНУКонтекстноеМеню" id="423"/>
+											<ExtendedTooltip name="ОССрокПолезногоИспользованияНУРасширеннаяПодсказка" id="424"/>
+										</InputField>
+										<InputField name="ОСКоэффициентАмортизацииНУ" id="425">
+											<DataPath>Объект.ОС.КоэффициентАмортизацииНУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСКоэффициентАмортизацииНУКонтекстноеМеню" id="426"/>
+											<ExtendedTooltip name="ОСКоэффициентАмортизацииНУРасширеннаяПодсказка" id="427"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОСГруппаСуммыНУ" id="431">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа суммы НУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruhi SH miqdorlari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ОСГруппа суммы НУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>AVGuruhi SH miqdorlari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОСГруппаСуммыНУРасширеннаяПодсказка" id="432"/>
+									<ChildItems>
+										<InputField name="ОСАмортизацияНУ" id="436">
+											<DataPath>Объект.ОС.АмортизацияНУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОСАмортизацияНУКонтекстноеМеню" id="437"/>
+											<ExtendedTooltip name="ОСАмортизацияНУРасширеннаяПодсказка" id="438"/>
+										</InputField>
+										<InputField name="ОССтоимостьДляВычисленияАмортизацииНУ" id="433">
+											<DataPath>Объект.ОС.СтоимостьДляВычисленияАмортизацииНУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОССтоимостьДляВычисленияАмортизацииНУКонтекстноеМеню" id="434"/>
+											<ExtendedTooltip name="ОССтоимостьДляВычисленияАмортизацииНУРасширеннаяПодсказка" id="435"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНМА" id="120">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нематериальные активы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Nomoddiy aktivlar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Номоддий активлар</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНМАРасширеннаяПодсказка" id="121"/>
+					<ChildItems>
+						<Table name="НМА" id="122">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НМА</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НМАКонтекстноеМеню" id="123"/>
+							<AutoCommandBar name="НМАКоманднаяПанель" id="124">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="НМАКнопкаДобавить" id="379">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.НМА.StandardCommand.Add</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Добавить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Qo‘shish</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Qo'shish</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="НМАКнопкаДобавитьРасширеннаяПодсказка" id="380"/>
+									</Button>
+									<Popup name="НМАГруппаЗаполнить" id="383">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>НМАГруппа заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>NMA Guruh to'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="НМАГруппаЗаполнитьРасширеннаяПодсказка" id="384"/>
+										<ChildItems>
+											<Button name="НМАЗаполнить" id="385">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.НМАЗаполнить</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить НМА</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>NMA ni to'ldirish</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="НМАЗаполнитьРасширеннаяПодсказка" id="386"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<ButtonGroup name="НМАКнопкиКоманднойПанели" id="381">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>НМА - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>NMA - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Товары - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Tovarlar - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Маҳсулотлар - буйруқлар панели тугмалари</v8:content>
+											</v8:item>
+										</ToolTip>
+										<CommandSource>Item.НМА</CommandSource>
+										<ExtendedTooltip name="НМАКнопкиКоманднойПанелиРасширеннаяПодсказка" id="382"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="НМАРасширеннаяПодсказка" id="125"/>
+							<SearchStringAddition name="НМАСтрокаПоиска" id="126">
+								<AdditionSource>
+									<Item>НМА</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НМАСтрокаПоискаКонтекстноеМеню" id="127"/>
+								<ExtendedTooltip name="НМАСтрокаПоискаРасширеннаяПодсказка" id="128"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НМАСостояниеПросмотра" id="129">
+								<AdditionSource>
+									<Item>НМА</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НМАСостояниеПросмотраКонтекстноеМеню" id="130"/>
+								<ExtendedTooltip name="НМАСостояниеПросмотраРасширеннаяПодсказка" id="131"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НМАУправлениеПоиском" id="132">
+								<AdditionSource>
+									<Item>НМА</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НМАУправлениеПоискомКонтекстноеМеню" id="133"/>
+								<ExtendedTooltip name="НМАУправлениеПоискомРасширеннаяПодсказка" id="134"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="НМАНомерСтроки" id="135">
+									<DataPath>Объект.НМА.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НМАНомерСтрокиКонтекстноеМеню" id="136"/>
+									<ExtendedTooltip name="НМАНомерСтрокиРасширеннаяПодсказка" id="137"/>
+								</LabelField>
+								<ColumnGroup name="НМАГруппаДатаНМА" id="325">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа дата НМА</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh sana NMA</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа дата НМА</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh sana NMA</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НМАГруппаДатаНМАРасширеннаяПодсказка" id="326"/>
+									<ChildItems>
+										<InputField name="НМАДатаПринятияКУчетуРегл" id="138">
+											<DataPath>Объект.НМА.ДатаПринятияКУчетуРегл</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАДатаПринятияКУчетуРеглКонтекстноеМеню" id="139"/>
+											<ExtendedTooltip name="НМАДатаПринятияКУчетуРеглРасширеннаяПодсказка" id="140"/>
+										</InputField>
+										<InputField name="НМАНематериальныйАктив" id="144">
+											<DataPath>Объект.НМА.НематериальныйАктив</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАНематериальныйАктивКонтекстноеМеню" id="145"/>
+											<ExtendedTooltip name="НМАНематериальныйАктивРасширеннаяПодсказка" id="146"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НМАГруппаСчетаБУ" id="327">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа счета БУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh schyotlari BH</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа счета БУ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh schyotlari BH</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НМАГруппаСчетаБУРасширеннаяПодсказка" id="328"/>
+									<ChildItems>
+										<InputField name="НМАСчетУчетаБУ" id="153">
+											<DataPath>Объект.НМА.СчетУчетаБУ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Счет учета (БУ)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisob schyoti (BH)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАСчетУчетаБУКонтекстноеМеню" id="154"/>
+											<ExtendedTooltip name="НМАСчетУчетаБУРасширеннаяПодсказка" id="155"/>
+										</InputField>
+										<InputField name="НМАСчетАмортизацииБУ" id="150">
+											<DataPath>Объект.НМА.СчетАмортизацииБУ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Счет амортизации (БУ)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Amortizatsiya schyoti (BH)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАСчетАмортизацииБУКонтекстноеМеню" id="151"/>
+											<ExtendedTooltip name="НМАСчетАмортизацииБУРасширеннаяПодсказка" id="152"/>
+										</InputField>
+										<InputField name="НМАСчетПереоценки" id="159">
+											<DataPath>Объект.НМА.СчетПереоценки</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Счет переоценки</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qayta baholash schyoti</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАСчетПереоценкиКонтекстноеМеню" id="160"/>
+											<ExtendedTooltip name="НМАСчетПереоценкиРасширеннаяПодсказка" id="161"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НМАГруппаНакоплениеДоПереоценки" id="329">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа накопление до переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh qayta baholashgacha to'plash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа накопление до переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh qayta baholashgacha to'plash</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НМАГруппаНакоплениеДоПереоценкиРасширеннаяПодсказка" id="330"/>
+									<ChildItems>
+										<InputField name="НМАПервоначальнаяСтоимостьБУ" id="147">
+											<DataPath>Объект.НМА.ПервоначальнаяСтоимостьБУ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Первоначальная стоимость (БУ)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Dastlabki qiymat (BH)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Бошланғич таннарх (БҲ)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАПервоначальнаяСтоимостьБУКонтекстноеМеню" id="148"/>
+											<ExtendedTooltip name="НМАПервоначальнаяСтоимостьБУРасширеннаяПодсказка" id="149"/>
+										</InputField>
+										<InputField name="НМАНакопленнаяАмортизацияБУ" id="141">
+											<DataPath>Объект.НМА.НакопленнаяАмортизацияБУ</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Накопленная амортизация (БУ)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'plangan amortizatsiya (BH)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАНакопленнаяАмортизацияБУКонтекстноеМеню" id="142"/>
+											<ExtendedTooltip name="НМАНакопленнаяАмортизацияБУРасширеннаяПодсказка" id="143"/>
+										</InputField>
+										<InputField name="НМАНакопленнаяПереоценка" id="177">
+											<DataPath>Объект.НМА.НакопленнаяПереоценка</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Накопленная переоценка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'plangan qayta baholash</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАНакопленнаяПереоценкаКонтекстноеМеню" id="178"/>
+											<ExtendedTooltip name="НМАНакопленнаяПереоценкаРасширеннаяПодсказка" id="179"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НМАГруппаОстаточнаяСтоимостьИКоеффициент" id="331">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа остаточная стоимость и коеффициент</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh qolgan qiymat va koeffitsient</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа остаточная стоимость и коеффициент</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Guruh qolgan qiymat va koeffitsient</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НМАГруппаОстаточнаяСтоимостьИКоеффициентРасширеннаяПодсказка" id="332"/>
+									<ChildItems>
+										<InputField name="НМАОстаточнаяСтоимость" id="162">
+											<DataPath>Объект.НМА.ОстаточнаяСтоимость</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Остаточная стоимость (до переоценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qoldiq qiymat (qayta baholashgacha)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАОстаточнаяСтоимостьКонтекстноеМеню" id="163"/>
+											<ExtendedTooltip name="НМАОстаточнаяСтоимостьРасширеннаяПодсказка" id="164"/>
+											<Events>
+												<Event name="OnChange">НМАКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="НМАКоэффициент" id="165">
+											<DataPath>Объект.НМА.Коэффициент</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Коэффициент переоценки</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qayta baholash koeffitsienti</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАКоэффициентКонтекстноеМеню" id="166"/>
+											<ExtendedTooltip name="НМАКоэффициентРасширеннаяПодсказка" id="167"/>
+											<Events>
+												<Event name="OnChange">НМАКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="НМАОстаточнаяСтоимостьПосле" id="168">
+											<DataPath>Объект.НМА.ОстаточнаяСтоимостьПосле</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Остаточная стоимость (после переоценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qoldiq qiymat (qayta baholagandan keyin)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАОстаточнаяСтоимостьПослеКонтекстноеМеню" id="169"/>
+											<ExtendedTooltip name="НМАОстаточнаяСтоимостьПослеРасширеннаяПодсказка" id="170"/>
+											<Events>
+												<Event name="OnChange">НМАОстаточнаяСтоимостьПослеПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НМАГруппаПослеПереоценки" id="333">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Qayta baholashdan keyin guruh</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Qayta baholashdan keyin guruh</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НМАГруппаПослеПереоценкиРасширеннаяПодсказка" id="334"/>
+									<ChildItems>
+										<InputField name="НМАПервоначальнаяСтоимостьБУПосле" id="174">
+											<DataPath>Объект.НМА.ПервоначальнаяСтоимостьБУПосле</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Восстановительная стоимость (после переоценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tiklash qiymati (qayta baholashdan keyin)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАПервоначальнаяСтоимостьБУПослеКонтекстноеМеню" id="175"/>
+											<ExtendedTooltip name="НМАПервоначальнаяСтоимостьБУПослеРасширеннаяПодсказка" id="176"/>
+										</InputField>
+										<InputField name="НМАНакопленнаяАмортизацияПосле" id="171">
+											<DataPath>Объект.НМА.НакопленнаяАмортизацияПосле</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Накопленная амортизация  (после переоценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'plangan amortizatsiya  (qayta baholashdan keyin)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАНакопленнаяАмортизацияПослеКонтекстноеМеню" id="172"/>
+											<ExtendedTooltip name="НМАНакопленнаяАмортизацияПослеРасширеннаяПодсказка" id="173"/>
+										</InputField>
+										<InputField name="НМАСтоимостьПереоценки" id="156">
+											<DataPath>Объект.НМА.СтоимостьПереоценки</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Изменение остаточной стоимости</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qoldiq qiymatni o'zgartirish</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАСтоимостьПереоценкиКонтекстноеМеню" id="157"/>
+											<ExtendedTooltip name="НМАСтоимостьПереоценкиРасширеннаяПодсказка" id="158"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="НМАГруппаЗатрат" id="335">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Xarajatlar guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>НМАГруппа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>NMA Xarajatlar guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="НМАГруппаЗатратРасширеннаяПодсказка" id="336"/>
+									<ChildItems>
+										<InputField name="НМАСтатьяЗатрат" id="183">
+											<DataPath>Объект.НМА.СтатьяЗатрат</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАСтатьяЗатратКонтекстноеМеню" id="184"/>
+											<ExtendedTooltip name="НМАСтатьяЗатратРасширеннаяПодсказка" id="185"/>
+										</InputField>
+										<InputField name="НМАСуммаЗатрат" id="180">
+											<DataPath>Объект.НМА.СуммаЗатрат</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма затрат (при привышении уценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Xarajatlar miqdori (qimmatni tushirish oshib ketganda)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НМАСуммаЗатратКонтекстноеМеню" id="181"/>
+											<ExtendedTooltip name="НМАСуммаЗатратРасширеннаяПодсказка" id="182"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаОборудование" id="186">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оборудование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Uskunalar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ускуналар</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОборудованиеРасширеннаяПодсказка" id="187"/>
+					<ChildItems>
+						<Table name="Оборудование" id="188">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Оборудование</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОборудованиеКонтекстноеМеню" id="189"/>
+							<AutoCommandBar name="ОборудованиеКоманднаяПанель" id="190">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ОборудованиеКнопкаДобавить" id="387">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Оборудование.StandardCommand.Add</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Добавить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Qo‘shish</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Qo'shish</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="ОборудованиеКнопкаДобавитьРасширеннаяПодсказка" id="388"/>
+									</Button>
+									<Popup name="ОборудованиеГруппаЗаполнить" id="391">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>НМАГруппа заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>NMA Guruh to'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="ОборудованиеГруппаЗаполнитьРасширеннаяПодсказка" id="392"/>
+										<ChildItems>
+											<Button name="ОборудованиеЗаполнитьПоОстаткам" id="393">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ОборудованиеЗаполнитьПоОстаткам</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить по остаткам</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Qoldiqlar bo'yicha to'ldirish</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>уз</v8:lang>
+														<v8:content>Қолдиқлар бўйича тўлдириш</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="ОборудованиеЗаполнитьПоОстаткамРасширеннаяПодсказка" id="394"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<ButtonGroup name="ОборудованиеКнопкиКоманднойПанели" id="389">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Оборудование - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Uskuna - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Товары - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Tovarlar - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Маҳсулотлар - буйруқлар панели тугмалари</v8:content>
+											</v8:item>
+										</ToolTip>
+										<CommandSource>Item.Оборудование</CommandSource>
+										<ExtendedTooltip name="ОборудованиеКнопкиКоманднойПанелиРасширеннаяПодсказка" id="390"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ОборудованиеРасширеннаяПодсказка" id="191"/>
+							<SearchStringAddition name="ОборудованиеСтрокаПоиска" id="192">
+								<AdditionSource>
+									<Item>Оборудование</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОборудованиеСтрокаПоискаКонтекстноеМеню" id="193"/>
+								<ExtendedTooltip name="ОборудованиеСтрокаПоискаРасширеннаяПодсказка" id="194"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОборудованиеСостояниеПросмотра" id="195">
+								<AdditionSource>
+									<Item>Оборудование</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОборудованиеСостояниеПросмотраКонтекстноеМеню" id="196"/>
+								<ExtendedTooltip name="ОборудованиеСостояниеПросмотраРасширеннаяПодсказка" id="197"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОборудованиеУправлениеПоиском" id="198">
+								<AdditionSource>
+									<Item>Оборудование</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОборудованиеУправлениеПоискомКонтекстноеМеню" id="199"/>
+								<ExtendedTooltip name="ОборудованиеУправлениеПоискомРасширеннаяПодсказка" id="200"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОборудованиеНомерСтроки" id="201">
+									<DataPath>Объект.Оборудование.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборудованиеНомерСтрокиКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="ОборудованиеНомерСтрокиРасширеннаяПодсказка" id="203"/>
+								</LabelField>
+								<ColumnGroup name="ОборудованиеГруппаНоменклатура" id="337">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа номенклатура</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh nomenklatura</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа номенклатура</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh nomenklatura</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОборудованиеГруппаНоменклатураРасширеннаяПодсказка" id="338"/>
+									<ChildItems>
+										<InputField name="ОборудованиеНоменклатура" id="207">
+											<DataPath>Объект.Оборудование.Номенклатура</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеНоменклатураКонтекстноеМеню" id="208"/>
+											<ExtendedTooltip name="ОборудованиеНоменклатураРасширеннаяПодсказка" id="209"/>
+										</InputField>
+										<InputField name="ОборудованиеПартия" id="246">
+											<DataPath>Объект.Оборудование.Партия</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеПартияКонтекстноеМеню" id="247"/>
+											<ExtendedTooltip name="ОборудованиеПартияРасширеннаяПодсказка" id="248"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ОборудованиеСклад" id="243">
+									<DataPath>Объект.Оборудование.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборудованиеСкладКонтекстноеМеню" id="244"/>
+									<ExtendedTooltip name="ОборудованиеСкладРасширеннаяПодсказка" id="245"/>
+								</InputField>
+								<InputField name="ОборудованиеКоличество" id="204">
+									<DataPath>Объект.Оборудование.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборудованиеКоличествоКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="ОборудованиеКоличествоРасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<ColumnGroup name="ОборудованиеГруппаСчетов" id="339">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа счетов</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna schotlar guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа счетов</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna schotlar guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОборудованиеГруппаСчетовРасширеннаяПодсказка" id="340"/>
+									<ChildItems>
+										<InputField name="ОборудованиеСчетУчетаБУ" id="213">
+											<DataPath>Объект.Оборудование.СчетУчетаБУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеСчетУчетаБУКонтекстноеМеню" id="214"/>
+											<ExtendedTooltip name="ОборудованиеСчетУчетаБУРасширеннаяПодсказка" id="215"/>
+										</InputField>
+										<InputField name="ОборудованиеСчетПереоценки" id="219">
+											<DataPath>Объект.Оборудование.СчетПереоценки</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеСчетПереоценкиКонтекстноеМеню" id="220"/>
+											<ExtendedTooltip name="ОборудованиеСчетПереоценкиРасширеннаяПодсказка" id="221"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОборудованиеГруппаНакоплениеДоПереоценки" id="341">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа накопление до переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh qayta baholashgacha to'plash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа накопление до переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh qayta baholashgacha to'plash</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОборудованиеГруппаНакоплениеДоПереоценкиРасширеннаяПодсказка" id="342"/>
+									<ChildItems>
+										<InputField name="ОборудованиеПервоначальнаяСтоимостьБУ" id="210">
+											<DataPath>Объект.Оборудование.ПервоначальнаяСтоимостьБУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеПервоначальнаяСтоимостьБУКонтекстноеМеню" id="211"/>
+											<ExtendedTooltip name="ОборудованиеПервоначальнаяСтоимостьБУРасширеннаяПодсказка" id="212"/>
+										</InputField>
+										<InputField name="ОборудованиеНакопленнаяПереоценка" id="234">
+											<DataPath>Объект.Оборудование.НакопленнаяПереоценка</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеНакопленнаяПереоценкаКонтекстноеМеню" id="235"/>
+											<ExtendedTooltip name="ОборудованиеНакопленнаяПереоценкаРасширеннаяПодсказка" id="236"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОборудованиеГруппаКоэффициенты" id="343">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа коэффициенты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh koeffitsientlar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа коэффициенты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh koeffitsientlar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОборудованиеГруппаКоэффициентыРасширеннаяПодсказка" id="344"/>
+									<ChildItems>
+										<InputField name="ОборудованиеКоэффициент3" id="228">
+											<DataPath>Объект.Оборудование.Коэффициент3</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеКоэффициент3КонтекстноеМеню" id="229"/>
+											<ExtendedTooltip name="ОборудованиеКоэффициент3РасширеннаяПодсказка" id="230"/>
+											<Events>
+												<Event name="OnChange">ОборудованиеКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ОборудованиеКоэффициент2" id="225">
+											<DataPath>Объект.Оборудование.Коэффициент2</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеКоэффициент2КонтекстноеМеню" id="226"/>
+											<ExtendedTooltip name="ОборудованиеКоэффициент2РасширеннаяПодсказка" id="227"/>
+											<Events>
+												<Event name="OnChange">ОборудованиеКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ОборудованиеКоэффициент" id="222">
+											<DataPath>Объект.Оборудование.Коэффициент</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеКоэффициентКонтекстноеМеню" id="223"/>
+											<ExtendedTooltip name="ОборудованиеКоэффициентРасширеннаяПодсказка" id="224"/>
+											<Events>
+												<Event name="OnChange">ОборудованиеКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОборудованиеГруппаНакоплениеПослеПереоценки" id="345">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа накопление после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh qayta baholashdan keyin yigʻish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа накопление после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna guruh qayta baholashdan keyin yigʻish</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОборудованиеГруппаНакоплениеПослеПереоценкиРасширеннаяПодсказка" id="346"/>
+									<ChildItems>
+										<InputField name="ОборудованиеПервоначальнаяСтоимостьБУПосле" id="231">
+											<DataPath>Объект.Оборудование.ПервоначальнаяСтоимостьБУПосле</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеПервоначальнаяСтоимостьБУПослеКонтекстноеМеню" id="232"/>
+											<ExtendedTooltip name="ОборудованиеПервоначальнаяСтоимостьБУПослеРасширеннаяПодсказка" id="233"/>
+										</InputField>
+										<InputField name="ОборудованиеСтоимостьПереоценки" id="216">
+											<DataPath>Объект.Оборудование.СтоимостьПереоценки</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеСтоимостьПереоценкиКонтекстноеМеню" id="217"/>
+											<ExtendedTooltip name="ОборудованиеСтоимостьПереоценкиРасширеннаяПодсказка" id="218"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="ОборудованиеГруппаЗатрат" id="347">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna xarajatlar guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Оборудование группа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Uskuna xarajatlar guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОборудованиеГруппаЗатратРасширеннаяПодсказка" id="348"/>
+									<ChildItems>
+										<InputField name="ОборудованиеСтатьяЗатрат" id="240">
+											<DataPath>Объект.Оборудование.СтатьяЗатрат</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеСтатьяЗатратКонтекстноеМеню" id="241"/>
+											<ExtendedTooltip name="ОборудованиеСтатьяЗатратРасширеннаяПодсказка" id="242"/>
+										</InputField>
+										<InputField name="ОборудованиеСуммаЗатрат" id="237">
+											<DataPath>Объект.Оборудование.СуммаЗатрат</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма затрат (при привышении уценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Xarajatlar miqdori (qimmatni tushirish oshib ketganda)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ОборудованиеСуммаЗатратКонтекстноеМеню" id="238"/>
+											<ExtendedTooltip name="ОборудованиеСуммаЗатратРасширеннаяПодсказка" id="239"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтроительство" id="249">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Незавершенное строительство</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tugallanmagan qurilish</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСтроительствоРасширеннаяПодсказка" id="250"/>
+					<ChildItems>
+						<Table name="Строительство" id="251">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Строительство</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СтроительствоКонтекстноеМеню" id="252"/>
+							<AutoCommandBar name="СтроительствоКоманднаяПанель" id="253">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="СтроительствоКнопкаДобавить" id="395">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.Строительство.StandardCommand.Add</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Добавить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Qo‘shish</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Qo'shish</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="СтроительствоКнопкаДобавитьРасширеннаяПодсказка" id="396"/>
+									</Button>
+									<Popup name="СтроительствоГруппаЗаполнить" id="399">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>To'ldirish</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>НМАГруппа заполнить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>NMA Guruh to'ldirish</v8:content>
+											</v8:item>
+										</ToolTip>
+										<ExtendedTooltip name="СтроительствоГруппаЗаполнитьРасширеннаяПодсказка" id="400"/>
+										<ChildItems>
+											<Button name="СтроительствоЗаполнить" id="401">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.СтроительствоЗаполнить</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Заполнить по строительству</v8:content>
+													</v8:item>
+													<v8:item>
+														<v8:lang>uz</v8:lang>
+														<v8:content>Qurilish boʻyicha toʻldirish</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СтроительствоЗаполнитьРасширеннаяПодсказка" id="402"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<ButtonGroup name="СтроительствоКнопкиКоманднойПанели" id="397">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Строительство - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Qurilish - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+										</Title>
+										<ToolTip>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Товары - кнопки командной панели</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Tovarlar - buyruqlar paneli tugmalari</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>уз</v8:lang>
+												<v8:content>Маҳсулотлар - буйруқлар панели тугмалари</v8:content>
+											</v8:item>
+										</ToolTip>
+										<CommandSource>Item.Строительство</CommandSource>
+										<ExtendedTooltip name="СтроительствоКнопкиКоманднойПанелиРасширеннаяПодсказка" id="398"/>
+									</ButtonGroup>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СтроительствоРасширеннаяПодсказка" id="254"/>
+							<SearchStringAddition name="СтроительствоСтрокаПоиска" id="255">
+								<AdditionSource>
+									<Item>Строительство</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтроительствоСтрокаПоискаКонтекстноеМеню" id="256"/>
+								<ExtendedTooltip name="СтроительствоСтрокаПоискаРасширеннаяПодсказка" id="257"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СтроительствоСостояниеПросмотра" id="258">
+								<AdditionSource>
+									<Item>Строительство</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СтроительствоСостояниеПросмотраКонтекстноеМеню" id="259"/>
+								<ExtendedTooltip name="СтроительствоСостояниеПросмотраРасширеннаяПодсказка" id="260"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СтроительствоУправлениеПоиском" id="261">
+								<AdditionSource>
+									<Item>Строительство</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СтроительствоУправлениеПоискомКонтекстноеМеню" id="262"/>
+								<ExtendedTooltip name="СтроительствоУправлениеПоискомРасширеннаяПодсказка" id="263"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СтроительствоНомерСтроки" id="264">
+									<DataPath>Объект.Строительство.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СтроительствоНомерСтрокиКонтекстноеМеню" id="265"/>
+									<ExtendedTooltip name="СтроительствоНомерСтрокиРасширеннаяПодсказка" id="266"/>
+								</LabelField>
+								<InputField name="СтроительствоОбъект" id="267">
+									<DataPath>Объект.Строительство.Объект</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СтроительствоОбъектКонтекстноеМеню" id="268"/>
+									<ExtendedTooltip name="СтроительствоОбъектРасширеннаяПодсказка" id="269"/>
+								</InputField>
+								<ColumnGroup name="СтроительствоГруппаСчетИпервоначальнаяСтоимость" id="349">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа счет ипервоначальная стоимость</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish schyotlar guruhi iboshlang'ich qiymat</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа счет ипервоначальная стоимость</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish schyotlar guruhi iboshlang'ich qiymat</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СтроительствоГруппаСчетИпервоначальнаяСтоимостьРасширеннаяПодсказка" id="350"/>
+									<ChildItems>
+										<InputField name="СтроительствоСчетУчетаБУ" id="273">
+											<DataPath>Объект.Строительство.СчетУчетаБУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоСчетУчетаБУКонтекстноеМеню" id="274"/>
+											<ExtendedTooltip name="СтроительствоСчетУчетаБУРасширеннаяПодсказка" id="275"/>
+										</InputField>
+										<InputField name="СтроительствоПервоначальнаяСтоимостьБУ" id="270">
+											<DataPath>Объект.Строительство.ПервоначальнаяСтоимостьБУ</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоПервоначальнаяСтоимостьБУКонтекстноеМеню" id="271"/>
+											<ExtendedTooltip name="СтроительствоПервоначальнаяСтоимостьБУРасширеннаяПодсказка" id="272"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="СтроительствоГруппаСчетИНакопленияПереоценки" id="351">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа счет и накопления переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish schyot guruhi va qayta baholashlar jamgʻarmasi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа счет и накопления переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish schyot guruhi va qayta baholashlar jamgʻarmasi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СтроительствоГруппаСчетИНакопленияПереоценкиРасширеннаяПодсказка" id="352"/>
+									<ChildItems>
+										<InputField name="СтроительствоСчетПереоценки" id="279">
+											<DataPath>Объект.Строительство.СчетПереоценки</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоСчетПереоценкиКонтекстноеМеню" id="280"/>
+											<ExtendedTooltip name="СтроительствоСчетПереоценкиРасширеннаяПодсказка" id="281"/>
+										</InputField>
+										<InputField name="СтроительствоНакопленнаяПереоценка" id="294">
+											<DataPath>Объект.Строительство.НакопленнаяПереоценка</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоНакопленнаяПереоценкаКонтекстноеМеню" id="295"/>
+											<ExtendedTooltip name="СтроительствоНакопленнаяПереоценкаРасширеннаяПодсказка" id="296"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="СтроительствоГруппаКоэффициенты" id="353">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа коэффициенты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish guruh koeffitsientlar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа коэффициенты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish guruh koeffitsientlar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СтроительствоГруппаКоэффициентыРасширеннаяПодсказка" id="354"/>
+									<ChildItems>
+										<InputField name="СтроительствоКоэффициент3" id="288">
+											<DataPath>Объект.Строительство.Коэффициент3</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоКоэффициент3КонтекстноеМеню" id="289"/>
+											<ExtendedTooltip name="СтроительствоКоэффициент3РасширеннаяПодсказка" id="290"/>
+											<Events>
+												<Event name="OnChange">СтроительствоКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="СтроительствоКоэффициент2" id="285">
+											<DataPath>Объект.Строительство.Коэффициент2</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоКоэффициент2КонтекстноеМеню" id="286"/>
+											<ExtendedTooltip name="СтроительствоКоэффициент2РасширеннаяПодсказка" id="287"/>
+											<Events>
+												<Event name="OnChange">СтроительствоКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="СтроительствоКоэффициент" id="282">
+											<DataPath>Объект.Строительство.Коэффициент</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоКоэффициентКонтекстноеМеню" id="283"/>
+											<ExtendedTooltip name="СтроительствоКоэффициентРасширеннаяПодсказка" id="284"/>
+											<Events>
+												<Event name="OnChange">СтроительствоКоэффициентПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="СтроительствоГруппаСтоимостьПослеПереоценки" id="355">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа стоимость после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish guruh qayta baholashdan keyingi qiymat</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа стоимость после переоценки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish guruh qayta baholashdan keyingi qiymat</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СтроительствоГруппаСтоимостьПослеПереоценкиРасширеннаяПодсказка" id="356"/>
+									<ChildItems>
+										<InputField name="СтроительствоПервоначальнаяСтоимостьБУПосле" id="291">
+											<DataPath>Объект.Строительство.ПервоначальнаяСтоимостьБУПосле</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоПервоначальнаяСтоимостьБУПослеКонтекстноеМеню" id="292"/>
+											<ExtendedTooltip name="СтроительствоПервоначальнаяСтоимостьБУПослеРасширеннаяПодсказка" id="293"/>
+											<Events>
+												<Event name="OnChange">СтроительствоПервоначальнаяСтоимостьБУПослеПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="СтроительствоСтоимостьПереоценки" id="276">
+											<DataPath>Объект.Строительство.СтоимостьПереоценки</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Изменение балансовой стоимости</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Balans qiymatini o'zgartirish</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоСтоимостьПереоценкиКонтекстноеМеню" id="277"/>
+											<ExtendedTooltip name="СтроительствоСтоимостьПереоценкиРасширеннаяПодсказка" id="278"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<ColumnGroup name="СтроительствоГруппаЗатрат" id="357">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish xarajatlar guruhi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Строительство группа затрат</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qurilish xarajatlar guruhi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="СтроительствоГруппаЗатратРасширеннаяПодсказка" id="358"/>
+									<ChildItems>
+										<InputField name="СтроительствоСтатьяЗатрат" id="297">
+											<DataPath>Объект.Строительство.СтатьяЗатрат</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоСтатьяЗатратКонтекстноеМеню" id="298"/>
+											<ExtendedTooltip name="СтроительствоСтатьяЗатратРасширеннаяПодсказка" id="299"/>
+										</InputField>
+										<InputField name="СтроительствоСуммаЗатрат" id="300">
+											<DataPath>Объект.Строительство.СуммаЗатрат</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сумма затрат (при привышении уценки)</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Xarajatlar miqdori (qimmatni tushirish oshib ketganda)</v8:content>
+												</v8:item>
+											</Title>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СтроительствоСуммаЗатратКонтекстноеМеню" id="301"/>
+											<ExtendedTooltip name="СтроительствоСуммаЗатратРасширеннаяПодсказка" id="302"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаКомментарийОтветственный" id="311">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа комментарий ответственный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh izoh mas'ul</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Изоҳ учун жавобгарлар гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа комментарий ответственный</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh izoh mas'ul</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Изоҳ учун жавобгарлар гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомментарийОтветственныйРасширеннаяПодсказка" id="312"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="10">
+					<DataPath>Объект.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="Ответственный" id="7">
+					<DataPath>Объект.Ответственный</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПереоценкаОСМСФО</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="ГруппаОС" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ОС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ГруппыОС</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоГруппам" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По группам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruhlar boʻyicha</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ОССрокПолезногоИспользованияНУ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ОСКоэффициентАмортизацииНУ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ОССтоимостьДляВычисленияАмортизацииНУ</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ОСАмортизацияНУ</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ОС.НачислятьАмортизациюНУ</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Доступность</dcscor:parameter>
+						<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ОСЗаполнитьВсе" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОС заполнить все</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV barchasini to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОСЗаполнить все</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AVHBarchasini to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОСЗаполнитьВсе</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ОСЗаполнить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОС заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОСЗаполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AVTo'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОСЗаполнить</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="ОСКнопкаКоэффициента" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОС кнопка коэффициента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV koeffitsient tugmasi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОСКнопка коэффициента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AVKoʻrsatkich tugmasi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОСКнопкаКоэффициента</Action>
+		</Command>
+		<Command name="ОСЗагрузитьКоэффициенты" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОС загрузить коэффициенты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV yuklash koeffitsiyentlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОСЗагрузить коэффициенты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AVKo'rsatkichlarni yuklash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОСЗагрузитьКоэффициенты</Action>
+		</Command>
+		<Command name="ОСЗагрузитьКоэффициентыФайл" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОС загрузить коэффициенты файл</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV koeffitsientlarni fayl yuklash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОСЗагрузить коэффициенты файл</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AV yuklash koeffitsientlar fayl</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОСЗагрузитьКоэффициентыФайл</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="НМАЗаполнить" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>НМАЗаполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>NMA To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>НМАЗаполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>NMA To'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НМАЗаполнить</Action>
+		</Command>
+		<Command name="ОборудованиеЗаполнитьПоОстаткам" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оборудование заполнить по остаткам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Uskuna qoldiqlar bo'yicha to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оборудование заполнить по остаткам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Uskuna qoldiqlar bo'yicha to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОборудованиеЗаполнитьПоОстаткам</Action>
+		</Command>
+		<Command name="СтроительствоЗаполнить" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строительство заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qurilish to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Строительство заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qurilish to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СтроительствоЗаполнить</Action>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>AccountingRegister.Хозрасчетный.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>InformationRegister.ПараметрыАмортизацииОСБухгалтерскийУчет.StandardCommand.OpenByRecorder</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

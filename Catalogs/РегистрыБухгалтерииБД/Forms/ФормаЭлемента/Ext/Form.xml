@@ -1,0 +1,509 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбновитьПоДаннымВИБ" id="47">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОбновитьПоДаннымВИБ</CommandName>
+				<ExtendedTooltip name="ФормаОбновитьПоДаннымВИБРасширеннаяПодсказка" id="60"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="ОтсутствуетВКонфигурацииНадпись" id="125">
+			<TextColor>style:SpecialTextColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отсутствует в конфигурации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Konfiguratsiyada yo‘q</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ОтсутствуетВКонфигурацииНадписьКонтекстноеМеню" id="126"/>
+			<ExtendedTooltip name="ОтсутствуетВКонфигурацииНадписьРасширеннаяПодсказка" id="127"/>
+		</LabelDecoration>
+		<UsualGroup name="Шапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shapka</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="61"/>
+			<ChildItems>
+				<UsualGroup name="ЛеваяКолонка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Левая колонка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Chap ustun</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ЛеваяКолонкаРасширеннаяПодсказка" id="62"/>
+					<ChildItems>
+						<InputField name="Владелец" id="5">
+							<DataPath>Объект.Owner</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип ВИБ</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>TAB</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВладелецКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="63"/>
+						</InputField>
+						<InputField name="Наименование" id="3">
+							<DataPath>Объект.Description</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="64"/>
+						</InputField>
+						<CheckBoxField name="Корреспонденция" id="7">
+							<DataPath>Объект.Корреспонденция</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="КорреспонденцияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="КорреспонденцияРасширеннаяПодсказка" id="65"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ПраваяКолонка" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Правая колонка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>O'ng ustun</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ПраваяКолонкаРасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<InputField name="ПланСчетов" id="10">
+							<DataPath>Объект.ПланСчетов</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПланСчетовКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ПланСчетовРасширеннаяПодсказка" id="67"/>
+						</InputField>
+						<InputField name="Синоним" id="12">
+							<DataPath>Объект.Синоним</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СинонимКонтекстноеМеню" id="13"/>
+							<ExtendedTooltip name="СинонимРасширеннаяПодсказка" id="68"/>
+						</InputField>
+						<InputField name="Регистраторы" id="119">
+							<DataPath>Объект.Регистраторы</DataPath>
+							<ChoiceButton>true</ChoiceButton>
+							<TextEdit>false</TextEdit>
+							<ContextMenu name="РегистраторыКонтекстноеМеню" id="120"/>
+							<ExtendedTooltip name="РегистраторыРасширеннаяПодсказка" id="121"/>
+							<Events>
+								<Event name="StartChoice">РегистраторыНачалоВыбора</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="69"/>
+			<ChildItems>
+				<Page name="ГруппаИзмерения" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Измерения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>O'lchovlar</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаИзмеренияРасширеннаяПодсказка" id="70"/>
+					<ChildItems>
+						<Table name="Измерения" id="16">
+							<Representation>List</Representation>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Измерения</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ИзмеренияКонтекстноеМеню" id="17"/>
+							<AutoCommandBar name="ИзмеренияКоманднаяПанель" id="18">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ИзмеренияРасширеннаяПодсказка" id="71"/>
+							<SearchStringAddition name="ИзмеренияСтрокаПоиска" id="72">
+								<AdditionSource>
+									<Item>Измерения</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИзмеренияСтрокаПоискаКонтекстноеМеню" id="73"/>
+								<ExtendedTooltip name="ИзмеренияСтрокаПоискаРасширеннаяПодсказка" id="74"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ИзмеренияСостояниеПросмотра" id="75">
+								<AdditionSource>
+									<Item>Измерения</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИзмеренияСостояниеПросмотраКонтекстноеМеню" id="76"/>
+								<ExtendedTooltip name="ИзмеренияСостояниеПросмотраРасширеннаяПодсказка" id="77"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ИзмеренияУправлениеПоиском" id="78">
+								<AdditionSource>
+									<Item>Измерения</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ИзмеренияУправлениеПоискомКонтекстноеМеню" id="79"/>
+								<ExtendedTooltip name="ИзмеренияУправлениеПоискомРасширеннаяПодсказка" id="80"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ИзмеренияВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="ИзмеренияНомерСтроки" id="19">
+									<DataPath>Объект.Измерения.LineNumber</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИзмеренияНомерСтрокиКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ИзмеренияНомерСтрокиРасширеннаяПодсказка" id="81"/>
+								</LabelField>
+								<InputField name="ИзмеренияИмя" id="21">
+									<DataPath>Объект.Измерения.Имя</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>30</Width>
+									<ContextMenu name="ИзмеренияИмяКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="ИзмеренияИмяРасширеннаяПодсказка" id="82"/>
+								</InputField>
+								<InputField name="ИзмеренияСиноним" id="23">
+									<DataPath>Объект.Измерения.Синоним</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИзмеренияСинонимКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ИзмеренияСинонимРасширеннаяПодсказка" id="83"/>
+								</InputField>
+								<CheckBoxField name="ИзмеренияБалансовый" id="25">
+									<DataPath>Объект.Измерения.Балансовый</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИзмеренияБалансовыйКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="ИзмеренияБалансовыйРасширеннаяПодсказка" id="84"/>
+								</CheckBoxField>
+								<CheckBoxField name="ИзмеренияНеЯвляетсяРазделителемДанных" id="58">
+									<DataPath>Объект.Измерения.НеЯвляетсяРазделителемДанных</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИзмеренияНеЯвляетсяРазделителемДанныхКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ИзмеренияНеЯвляетсяРазделителемДанныхРасширеннаяПодсказка" id="85"/>
+								</CheckBoxField>
+								<InputField name="ИзмеренияПризнакУчета" id="27">
+									<DataPath>Объект.Измерения.ПризнакУчета</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИзмеренияПризнакУчетаКонтекстноеМеню" id="28"/>
+									<ExtendedTooltip name="ИзмеренияПризнакУчетаРасширеннаяПодсказка" id="86"/>
+								</InputField>
+								<InputField name="ИзмеренияТипДанных" id="29">
+									<DataPath>Объект.Измерения.ТипДанных</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИзмеренияТипДанныхКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="ИзмеренияТипДанныхРасширеннаяПодсказка" id="87"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаРесурсы" id="31">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ресурсы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Resurslar</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаРесурсыРасширеннаяПодсказка" id="88"/>
+					<ChildItems>
+						<Table name="Ресурсы" id="32">
+							<Representation>List</Representation>
+							<ReadOnly>true</ReadOnly>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Ресурсы</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РесурсыКонтекстноеМеню" id="33"/>
+							<AutoCommandBar name="РесурсыКоманднаяПанель" id="34">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РесурсыРасширеннаяПодсказка" id="89"/>
+							<SearchStringAddition name="РесурсыСтрокаПоиска" id="90">
+								<AdditionSource>
+									<Item>Ресурсы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РесурсыСтрокаПоискаКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="РесурсыСтрокаПоискаРасширеннаяПодсказка" id="92"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РесурсыСостояниеПросмотра" id="93">
+								<AdditionSource>
+									<Item>Ресурсы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РесурсыСостояниеПросмотраКонтекстноеМеню" id="94"/>
+								<ExtendedTooltip name="РесурсыСостояниеПросмотраРасширеннаяПодсказка" id="95"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РесурсыУправлениеПоиском" id="96">
+								<AdditionSource>
+									<Item>Ресурсы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РесурсыУправлениеПоискомКонтекстноеМеню" id="97"/>
+								<ExtendedTooltip name="РесурсыУправлениеПоискомРасширеннаяПодсказка" id="98"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="РесурсыНомерСтроки" id="35">
+									<DataPath>Объект.Ресурсы.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РесурсыНомерСтрокиКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="РесурсыНомерСтрокиРасширеннаяПодсказка" id="99"/>
+								</LabelField>
+								<InputField name="РесурсыИмя" id="37">
+									<DataPath>Объект.Ресурсы.Имя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РесурсыИмяКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="РесурсыИмяРасширеннаяПодсказка" id="100"/>
+								</InputField>
+								<InputField name="РесурсыСиноним" id="39">
+									<DataPath>Объект.Ресурсы.Синоним</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РесурсыСинонимКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="РесурсыСинонимРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<CheckBoxField name="РесурсыБалансовый" id="41">
+									<DataPath>Объект.Ресурсы.Балансовый</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РесурсыБалансовыйКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="РесурсыБалансовыйРасширеннаяПодсказка" id="102"/>
+								</CheckBoxField>
+								<InputField name="РесурсыПризнакУчета" id="43">
+									<DataPath>Объект.Ресурсы.ПризнакУчета</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РесурсыПризнакУчетаКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="РесурсыПризнакУчетаРасширеннаяПодсказка" id="103"/>
+								</InputField>
+								<InputField name="РесурсыПризнакУчетаСубконто" id="45">
+									<DataPath>Объект.Ресурсы.ПризнакУчетаСубконто</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РесурсыПризнакУчетаСубконтоКонтекстноеМеню" id="46"/>
+									<ExtendedTooltip name="РесурсыПризнакУчетаСубконтоРасширеннаяПодсказка" id="104"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаРеквизиты" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизиты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Rekvizitlar</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа реквизиты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh rekvizitlar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаРеквизитыРасширеннаяПодсказка" id="105"/>
+					<ChildItems>
+						<Table name="Реквизиты" id="49">
+							<ReadOnly>true</ReadOnly>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Реквизиты</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РеквизитыКонтекстноеМеню" id="50"/>
+							<AutoCommandBar name="РеквизитыКоманднаяПанель" id="51">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РеквизитыРасширеннаяПодсказка" id="106"/>
+							<SearchStringAddition name="РеквизитыСтрокаПоиска" id="107">
+								<AdditionSource>
+									<Item>Реквизиты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыСтрокаПоискаКонтекстноеМеню" id="108"/>
+								<ExtendedTooltip name="РеквизитыСтрокаПоискаРасширеннаяПодсказка" id="109"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РеквизитыСостояниеПросмотра" id="110">
+								<AdditionSource>
+									<Item>Реквизиты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыСостояниеПросмотраКонтекстноеМеню" id="111"/>
+								<ExtendedTooltip name="РеквизитыСостояниеПросмотраРасширеннаяПодсказка" id="112"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РеквизитыУправлениеПоиском" id="113">
+								<AdditionSource>
+									<Item>Реквизиты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыУправлениеПоискомКонтекстноеМеню" id="114"/>
+								<ExtendedTooltip name="РеквизитыУправлениеПоискомРасширеннаяПодсказка" id="115"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">РеквизитыВыбор</Event>
+							</Events>
+							<ChildItems>
+								<LabelField name="РеквизитыНомерСтроки" id="52">
+									<DataPath>Объект.Реквизиты.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеквизитыНомерСтрокиКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="РеквизитыНомерСтрокиРасширеннаяПодсказка" id="116"/>
+								</LabelField>
+								<InputField name="РеквизитыИмя" id="54">
+									<DataPath>Объект.Реквизиты.Имя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеквизитыИмяКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="РеквизитыИмяРасширеннаяПодсказка" id="117"/>
+								</InputField>
+								<InputField name="РеквизитыСиноним" id="56">
+									<DataPath>Объект.Реквизиты.Синоним</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеквизитыСинонимКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="РеквизитыСинонимРасширеннаяПодсказка" id="118"/>
+								</InputField>
+								<InputField name="РеквизитыТипДанных" id="122">
+									<DataPath>Объект.Реквизиты.ТипДанных</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеквизитыТипДанныхКонтекстноеМеню" id="123"/>
+									<ExtendedTooltip name="РеквизитыТипДанныхРасширеннаяПодсказка" id="124"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.РегистрыБухгалтерииБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОбновитьПоДаннымВИБ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить по данным ВИБ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>TAB ma'lumotlari bo'yicha yangilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить по данным ВИБ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>TAB ma'lumotlari bo'yicha yangilash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗагрузитьСписок</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="13" y="6"/>
+			</Picture>
+			<Action>ОбновитьПоДаннымВИБ</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

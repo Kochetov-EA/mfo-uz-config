@@ -1,0 +1,5008 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<ButtonGroup name="ГруппаКнопкиКоманднойПанели" id="445">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Кнопки командной панели</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Buyruqlar paneli tugmalari</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Буйруқлар панели тугмалари</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Кнопки командной панели</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>uz</v8:lang>
+						<v8:content>Buyruqlar paneli tugmalari</v8:content>
+					</v8:item>
+					<v8:item>
+						<v8:lang>уз</v8:lang>
+						<v8:content>Буйруқлар панели тугмалари</v8:content>
+					</v8:item>
+				</ToolTip>
+				<CommandSource>Form</CommandSource>
+				<ExtendedTooltip name="ГруппаКнопкиКоманднойПанелиРасширеннаяПодсказка" id="446"/>
+				<ChildItems>
+					<ButtonGroup name="ГруппаВажныеКоманды" id="447">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Важные команды</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Muhim buyruqlar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Зарур буйруқлар</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Важные команды</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Muhim buyruqlar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Зарур буйруқлар</v8:content>
+							</v8:item>
+						</ToolTip>
+						<ExtendedTooltip name="ГруппаВажныеКомандыРасширеннаяПодсказка" id="448"/>
+						<ChildItems>
+							<Button name="ФормаОбщаяКомандаПоказатьДвиженияДокумента" id="457">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.ПоказатьДвиженияДокумента</CommandName>
+								<DataPath>Объект.Ref</DataPath>
+								<ExtendedTooltip name="ФормаОбщаяКомандаПоказатьДвиженияДокументаРасширеннаяПодсказка" id="458"/>
+							</Button>
+							<Button name="РеестрУплатыНДФЛ" id="673">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.РеестрУплатыНДФЛ</CommandName>
+								<ExtendedTooltip name="РеестрУплатыНДФЛРасширеннаяПодсказка" id="674"/>
+							</Button>
+							<Button name="ФормаПрочиеПлатежиВБюджет" id="610">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ПрочиеПлатежиВБюджет</CommandName>
+								<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ФормаПрочиеПлатежиВБюджетРасширеннаяПодсказка" id="611"/>
+							</Button>
+							<Popup name="ПодменюПечать" id="629">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Печать</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Chop etish</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>уз</v8:lang>
+										<v8:content>Чоп етиш</v8:content>
+									</v8:item>
+								</Title>
+								<Picture>
+									<xr:Ref>StdPicture.Print</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ExtendedTooltip name="ПодменюПечатьРасширеннаяПодсказка" id="630"/>
+							</Popup>
+						</ChildItems>
+					</ButtonGroup>
+					<ButtonGroup name="ГруппаГлобальныеКоманды" id="449">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Глобальные команды</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Global buyruqlar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Умумий буйруқлар</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Глобальные команды</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Global buyruqlar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Умумий буйруқлар</v8:content>
+							</v8:item>
+						</ToolTip>
+						<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+						<ExtendedTooltip name="ГруппаГлобальныеКомандыРасширеннаяПодсказка" id="450"/>
+						<ChildItems>
+							<Button name="ОбщаяКомандаСтруктураПодчиненности" id="451">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.СвязанныеДокументы</CommandName>
+								<DataPath>Объект.Ref</DataPath>
+								<ExtendedTooltip name="ОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="452"/>
+							</Button>
+							<Button name="ОбщаяКомандаПрисоединенныеФайлы" id="686">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.ПрисоединенныеФайлыБП</CommandName>
+								<DataPath>Объект.Ref</DataPath>
+								<ExtendedTooltip name="ОбщаяКомандаПрисоединенныеФайлыРасширеннаяПодсказка" id="687"/>
+							</Button>
+							<Button name="ОбщаяКомандаДополнительныеСведенияКоманднаяПанель" id="453">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.ДополнительныеСведенияКоманднаяПанель</CommandName>
+								<DataPath>Объект.Ref</DataPath>
+								<ExtendedTooltip name="ОбщаяКомандаДополнительныеСведенияКоманднаяПанельРасширеннаяПодсказка" id="454"/>
+							</Button>
+							<Button name="ОбщаяКомандаИсторияИзменений" id="510">
+								<Type>CommandBarButton</Type>
+								<CommandName>CommonCommand.ИсторияИзменений</CommandName>
+								<DataPath>Объект.Ref</DataPath>
+								<ExtendedTooltip name="ОбщаяКомандаИсторияИзмененийРасширеннаяПодсказка" id="511"/>
+							</Button>
+							<Button name="НапечататьЧек" id="712">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.НапечататьЧек</CommandName>
+								<ExtendedTooltip name="НапечататьЧекРасширеннаяПодсказка" id="713"/>
+							</Button>
+							<Popup name="ПодменюЗаполнить" id="821">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Заполнить</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>To'ldirish</v8:content>
+									</v8:item>
+								</Title>
+								<Picture>
+									<xr:Ref>CommonPicture.ЗаполнитьФорму</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ExtendedTooltip name="ПодменюДополнительныхОбработокЗаполненияРасширеннаяПодсказка" id="822"/>
+							</Popup>
+							<Popup name="ПодменюОтчеты" id="819">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Отчеты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hisobotlar</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>уз</v8:lang>
+										<v8:content>Ҳисоботлар</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Подменю отчеты</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hisobotlar ichki menyusi</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>уз</v8:lang>
+										<v8:content>Ҳисоботлар пастки менюси</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Picture>
+									<xr:Ref>CommonPicture.Отчеты</xr:Ref>
+									<xr:LoadTransparent>true</xr:LoadTransparent>
+								</Picture>
+								<Representation>PictureAndText</Representation>
+								<ExtendedTooltip name="ПодменюОтчетыРасширеннаяПодсказка" id="820"/>
+							</Popup>
+						</ChildItems>
+					</ButtonGroup>
+					<Button name="ФормаПоказатьКонтекстныеНовости" id="699">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПоказатьКонтекстныеНовости</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ФормаПоказатьКонтекстныеНовостиРасширеннаяПодсказка" id="700"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<Button name="ФормаСправка" id="455">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.Help</CommandName>
+				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаСправкаРасширеннаяПодсказка" id="456"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ПредупреждениеОЗаполненииРеквизитовСчета" id="707">
+			<Visible>false</Visible>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предупреждение о заполнении реквизитов счета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob rekvizitlarini to'ldirish toʻgʻrisida ogohlantirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳисоб реквизитларини тўлдириш ҳақида огоҳлантириш</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>style:ЦветФонаНекорректногоЗначенияБИП</BackColor>
+			<ExtendedTooltip name="ПредупреждениеОЗаполненииРеквизитовСчетаРасширеннаяПодсказка" id="708"/>
+			<ChildItems>
+				<LabelField name="РеквизитыОрганизацииСсылка" id="709">
+					<DataPath>РеквизитыОрганизацииСсылка</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="РеквизитыОрганизацииСсылкаКонтекстноеМеню" id="710"/>
+					<ExtendedTooltip name="РеквизитыОрганизацииСсылкаРасширеннаяПодсказка" id="711"/>
+					<Events>
+						<Event name="URLProcessing">РеквизитыОрганизацииСсылкаОбработкаНавигационнойСсылки</Event>
+					</Events>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаШапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shapka</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаExtendedTooltip" id="317"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаШапкаЛевая" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка (левая колонка)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka (chap ustun)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Шапка (чап устун)</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаЛеваяExtendedTooltip" id="318"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаВидОперации" id="441">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид операции</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Amaliyot turi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Операция тури</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<BackColor>style:ФонУправляющегоПоля</BackColor>
+							<ExtendedTooltip name="ГруппаВидОперацииРасширеннаяПодсказка" id="442"/>
+							<ChildItems>
+								<InputField name="ВидОперации" id="3">
+									<DataPath>Объект.ВидОперации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<IncompleteChoiceMode>OnActivate</IncompleteChoiceMode>
+									<TextEdit>false</TextEdit>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.Организация</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+											<xr:ValueChange>DontChange</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ContextMenu name="ВидОперацииКонтекстноеМеню" id="4"/>
+									<ExtendedTooltip name="ВидОперацииExtendedTooltip" id="319"/>
+									<Events>
+										<Event name="OnChange">ВидОперацииПриИзменении</Event>
+										<Event name="AutoComplete">ВидОперацииАвтоПодбор</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаНомерДата" id="5">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номер/дата</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Raqam/sana</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Рақам/сана</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаExtendedTooltip" id="320"/>
+							<ChildItems>
+								<InputField name="Номер" id="6">
+									<DataPath>Объект.Number</DataPath>
+									<SkipOnInput>true</SkipOnInput>
+									<EditMode>EnterOnInput</EditMode>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+									<ExtendedTooltip name="НомерExtendedTooltip" id="321"/>
+								</InputField>
+								<InputField name="Дата" id="8">
+									<DataPath>Объект.Date</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>от</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>dan</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>sana</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="9"/>
+									<ExtendedTooltip name="ДатаExtendedTooltip" id="322"/>
+									<Events>
+										<Event name="OnChange">ДатаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<PictureField name="СостояниеДокумента" id="504">
+									<DataPath>СостояниеДокумента</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<GroupVerticalAlign>Center</GroupVerticalAlign>
+									<Width>2</Width>
+									<Height>1</Height>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.СостоянияДокумента</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<Border width="1">
+										<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+									</Border>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="СостояниеДокументаКонтекстноеМеню" id="505">
+										<Autofill>false</Autofill>
+									</ContextMenu>
+									<ExtendedTooltip name="СостояниеДокументаРасширеннаяПодсказка" id="506"/>
+								</PictureField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ТипВыплатыДивидендовИлиПроцентов" id="859">
+							<DataPath>Объект.ТипВыплатыДивидендовИлиПроцентов</DataPath>
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип выплаты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>To'lov tipi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Тўлов тури</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ТипВыплатыДивидендовИлиПроцентовКонтекстноеМеню" id="860"/>
+							<ExtendedTooltip name="ТипВыплатыДивидендовИлиПроцентовРасширеннаяПодсказка" id="861"/>
+						</InputField>
+						<InputField name="СпособВыплаты" id="862">
+							<DataPath>Объект.СпособВыплаты</DataPath>
+							<Visible>false</Visible>
+							<ContextMenu name="СпособВыплатыКонтекстноеМеню" id="863"/>
+							<ExtendedTooltip name="СпособВыплатыРасширеннаяПодсказка" id="864"/>
+						</InputField>
+						<InputField name="Налог" id="652">
+							<DataPath>Объект.Налог</DataPath>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Наименование, счет учета или КБК</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Nomi, hisob schyoti yoki BTK</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Бухгалтерия ҳисоби ёки БТК номи</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="НалогКонтекстноеМеню" id="653"/>
+							<ExtendedTooltip name="НалогРасширеннаяПодсказка" id="654"/>
+							<Events>
+								<Event name="OnChange">НалогПриИзменении</Event>
+								<Event name="AutoComplete">НалогАвтоПодбор</Event>
+								<Event name="TextEditEnd">НалогОкончаниеВводаТекста</Event>
+							</Events>
+						</InputField>
+						<UsualGroup name="ГруппаВидНалоговогоОбязательстваПериод" id="714">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид налогового обязательства и Период</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Soliq majburiyati turi va Davr</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Солиқ мажбурияти тури ва даври</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВидНалоговогоОбязательстваПериодРасширеннаяПодсказка" id="715"/>
+							<ChildItems>
+								<InputField name="ВидНалоговогоОбязательства" id="655">
+									<DataPath>Объект.ВидНалоговогоОбязательства</DataPath>
+									<Width>23</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ChoiceButton>false</ChoiceButton>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ContextMenu name="ВидНалоговогоОбязательстваКонтекстноеМеню" id="656"/>
+									<ExtendedTooltip name="ВидНалоговогоОбязательстваРасширеннаяПодсказка" id="657"/>
+									<Events>
+										<Event name="OnChange">ВидНалоговогоОбязательстваПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="НалоговыйПериод" id="670">
+									<DataPath>НалоговыйПериодСтрока</DataPath>
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>за</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>uchun</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Период, за который отражается уплата налога</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Soliq toʻlovi aks ettiriladigan davr</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Солиқ тўлашни акс эттириш даври</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+									<Width>13</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ChoiceButton>true</ChoiceButton>
+									<SpinButton>true</SpinButton>
+									<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<TextEdit>false</TextEdit>
+									<ContextMenu name="НалоговыйПериодКонтекстноеМеню" id="671"/>
+									<ExtendedTooltip name="НалоговыйПериодExtendedTooltip" id="672"/>
+									<Events>
+										<Event name="OnChange">НалоговыйПериодПриИзменении</Event>
+										<Event name="StartChoice">НалоговыйПериодНачалоВыбора</Event>
+										<Event name="Tuning">НалоговыйПериодРегулирование</Event>
+									</Events>
+								</InputField>
+								<InputField name="СтраховойПериод" id="677">
+									<DataPath>Объект.НалоговыйПериод</DataPath>
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>за</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>uchun</v8:content>
+										</v8:item>
+									</Title>
+									<Width>13</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ChoiceButton>false</ChoiceButton>
+									<SpinButton>true</SpinButton>
+									<EditFormat>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Л=ru; ДФ=yyyy</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Л=ru; ДФ=yyyy</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Л=ру; ДФ=йййй</v8:content>
+										</v8:item>
+									</EditFormat>
+									<ContextMenu name="СтраховойПериодКонтекстноеМеню" id="678"/>
+									<ExtendedTooltip name="СтраховойПериодРасширеннаяПодсказка" id="679"/>
+									<Events>
+										<Event name="OnChange">СтраховойПериодПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="Контрагент" id="43">
+							<DataPath>Объект.Контрагент</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<OpenButton>true</OpenButton>
+							<ChooseType>false</ChooseType>
+							<HeightControlVariant>UseContentHeight</HeightControlVariant>
+							<ContextMenu name="КонтрагентКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="КонтрагентExtendedTooltip" id="327"/>
+							<Events>
+								<Event name="OnChange">КонтрагентПриИзменении</Event>
+								<Event name="AutoComplete">КонтрагентАвтоПодбор</Event>
+								<Event name="TextEditEnd">КонтрагентОкончаниеВводаТекста</Event>
+								<Event name="ChoiceProcessing">КонтрагентОбработкаВыбора</Event>
+							</Events>
+						</InputField>
+						<UsualGroup name="ГруппаДивидендыПроценты" id="865">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дивиденды проценты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh dividendlar foizlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Дивидентлар ва фоизлар гуруҳи</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дивиденды проценты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh dividendlar foizlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Дивидентлар ва фоизлар гуруҳи</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДивидендыПроцентыРасширеннаяПодсказка" id="866"/>
+							<ChildItems>
+								<InputField name="СуммаВыплаты" id="884">
+									<DataPath>Объект.СуммаВыплаты</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сумма</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Miqdor</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Сумма</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СуммаВыплатыКонтекстноеМеню" id="885"/>
+									<ExtendedTooltip name="СуммаВыплатыРасширеннаяПодсказка" id="886"/>
+									<Events>
+										<Event name="OnChange">СуммаВыплатыПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ДоговорКонтрагентаДивиденды" id="867">
+									<DataPath>Объект.ДоговорКонтрагента</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Договор</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Shartnoma</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Шартнома</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДоговорКонтрагентаДивидендыКонтекстноеМеню" id="868"/>
+									<ExtendedTooltip name="ДоговорКонтрагентаДивидендыРасширеннаяПодсказка" id="869"/>
+								</InputField>
+								<InputField name="СчетРасчетовКонтрагентов" id="870">
+									<DataPath>Объект.СчетРасчетовКонтрагентов</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Счет расчетов</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Hisob-kitoblar schyoti</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ҳисобга олиш счети</v8:content>
+										</v8:item>
+									</Title>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="СчетРасчетовКонтрагентовКонтекстноеМеню" id="871"/>
+									<ExtendedTooltip name="СчетРасчетовКонтрагентовРасширеннаяПодсказка" id="872"/>
+								</InputField>
+								<UsualGroup name="ГруппаДивиденды" id="873">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дивиденды</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh dividendlar</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Дивидентлар гуруҳи</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа дивиденды</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh dividendlar</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Дивидентлар гуруҳи</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДивидендыРасширеннаяПодсказка" id="874"/>
+									<ChildItems>
+										<InputField name="СтатьяДДСДивидендов" id="875">
+											<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+											<ContextMenu name="СтатьяДДСДивидендовКонтекстноеМеню" id="876"/>
+											<ExtendedTooltip name="СтатьяДДСДивидендовРасширеннаяПодсказка" id="877"/>
+										</InputField>
+										<InputField name="СуммаНачисленияДивидендов" id="878">
+											<DataPath>Объект.СуммаНачисленияДивидендов</DataPath>
+											<ContextMenu name="СуммаНачисленияДивидендовКонтекстноеМеню" id="879"/>
+											<ExtendedTooltip name="СуммаНачисленияДивидендовРасширеннаяПодсказка" id="880"/>
+											<Events>
+												<Event name="OnChange">СуммаНачисленияДивидендовПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="ГруппаНалогДивидента" id="955">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа налог дивидента</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh divident soligʻi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Дивидентлар солиғИ гуруҳи</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа налог дивидента</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh divident soligʻi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Дивидентлар солиғИ гуруҳи</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаНалогДивидентаРасширеннаяПодсказка" id="956"/>
+											<ChildItems>
+												<InputField name="ПроцентСтавки" id="881">
+													<DataPath>Объект.ПроцентСтавки</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ставка</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Stavka</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Ставка</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПроцентСтавкиКонтекстноеМеню" id="882"/>
+													<ExtendedTooltip name="ПроцентСтавкиРасширеннаяПодсказка" id="883"/>
+													<Events>
+														<Event name="OnChange">ПроцентСтавкиПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="СуммаНалога" id="890">
+													<DataPath>Объект.СуммаНалога</DataPath>
+													<ContextMenu name="СуммаНалогаКонтекстноеМеню" id="891"/>
+													<ExtendedTooltip name="СуммаНалогаРасширеннаяПодсказка" id="892"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="СчетКонтрагента" id="607">
+							<DataPath>Объект.СчетКонтрагента</DataPath>
+							<ContextMenu name="СчетКонтрагентаКонтекстноеМеню" id="608"/>
+							<ExtendedTooltip name="СчетКонтрагентаРасширеннаяПодсказка" id="609"/>
+							<Events>
+								<Event name="OnChange">СчетКонтрагентаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<LabelField name="ДокументОснование" id="816">
+							<DataPath>ДокументОснование</DataPath>
+							<Hiperlink>true</Hiperlink>
+							<ContextMenu name="ДокументОснованиеКонтекстноеМеню" id="817"/>
+							<ExtendedTooltip name="ДокументОснованиеРасширеннаяПодсказка" id="818"/>
+							<Events>
+								<Event name="Click">ДокументОснованиеНажатие</Event>
+							</Events>
+						</LabelField>
+						<UsualGroup name="ГруппаПорядокОтраженияБУ" id="658">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Порядок отражения БУ</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>BH aks ettirish tartibi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>БҲни акс эттириш тартиби</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПорядокОтраженияБУРасширеннаяПодсказка" id="659"/>
+							<ChildItems>
+								<LabelField name="ПорядокОтраженияБУ" id="663">
+									<DataPath>ПорядокОтраженияБУ</DataPath>
+									<TitleTextColor>style:FormBackColor</TitleTextColor>
+									<Hiperlink>true</Hiperlink>
+									<ContextMenu name="ПорядокОтраженияБУКонтекстноеМеню" id="664"/>
+									<ExtendedTooltip name="ПорядокОтраженияБУРасширеннаяПодсказка" id="665"/>
+									<Events>
+										<Event name="Click">ПорядокОтраженияБУНажатие</Event>
+									</Events>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСуммаДокументаВалютаДокумента" id="12">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сумма/валюта</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Miqdor/valyuta</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Сумма/валюта</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа сумма документа валюта документа</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh hujjat miqdori hujjat valyutasi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Hujjat summasi hujjatning valyutasi guruhi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСуммаДокументаВалютаДокументаРасширеннаяПодсказка" id="328"/>
+							<ChildItems>
+								<InputField name="СуммаДокумента" id="13">
+									<DataPath>Объект.СуммаДокумента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>16</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="СуммаДокументаExtendedTooltip" id="329"/>
+									<Events>
+										<Event name="OnChange">СуммаДокументаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelField name="НадписьСуммаДокумента" id="805">
+									<DataPath>НадписьСуммаДокумента</DataPath>
+									<Visible>false</Visible>
+									<HorizontalStretch>false</HorizontalStretch>
+									<Hiperlink>true</Hiperlink>
+									<ContextMenu name="НадписьСуммаДокументаКонтекстноеМеню" id="806"/>
+									<ExtendedTooltip name="НадписьСуммаДокументаРасширеннаяПодсказка" id="807"/>
+									<Events>
+										<Event name="Click">НадписьСуммаДокументаНажатие</Event>
+									</Events>
+								</LabelField>
+								<InputField name="ВалютаДокумента" id="15">
+									<DataPath>Объект.ВалютаДокумента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Width>9</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ВалютаДокументаКонтекстноеМеню" id="16"/>
+									<ExtendedTooltip name="ВалютаДокументаExtendedTooltip" id="330"/>
+									<Events>
+										<Event name="OnChange">ВалютаДокументаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelDecoration name="НадписьРазбитьПлатеж" id="802">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Разбить платеж</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>To'lovni bo'lish</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Тўловни тақсимлаш</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="НадписьРазбитьПлатежКонтекстноеМеню" id="803"/>
+									<ExtendedTooltip name="НадписьРазбитьПлатежРасширеннаяПодсказка" id="804"/>
+									<Events>
+										<Event name="Click">НадписьРазбитьПлатежНажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаВзносНаличнымиВБанк" id="194">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Взнос наличными в банк</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Bankka naqd pul bilan kirim</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Банкдаги нақд пул ҳиссаси</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВзносНаличнымиВБанкExtendedTooltip" id="412"/>
+							<ChildItems>
+								<InputField name="СчетБанк" id="197">
+									<DataPath>Объект.СчетУчетаРасчетовСКонтрагентом</DataPath>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="СчетБанкКонтекстноеМеню" id="198"/>
+									<ExtendedTooltip name="СчетБанкExtendedTooltip" id="413"/>
+								</InputField>
+								<InputField name="СчетОрганизации" id="195">
+									<DataPath>Объект.СчетОрганизации</DataPath>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="СчетОрганизацииКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="СчетОрганизацииExtendedTooltip" id="414"/>
+									<Events>
+										<Event name="OnChange">СчетОрганизацииПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаРасчетыСПодотчетником" id="823">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа расчеты с подотчетником</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh hisoblar mas'ul shaxs bilan</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Hisobdor bilan hisob-kitoblar guruhi</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа расчеты с подотчетником</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh hisoblar mas'ul shaxs bilan</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Hisobdor bilan hisob-kitoblar guruhi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРасчетыСПодотчетникомРасширеннаяПодсказка" id="824"/>
+							<ChildItems>
+								<InputField name="СчетУчетаРасчетовСПодотчетником" id="825">
+									<DataPath>Объект.СчетУчетаРасчетовСКонтрагентом</DataPath>
+									<Visible>false</Visible>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ChoiceParameters>
+										<app:item name="Отбор.Забалансовый">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:boolean">false</Value>
+											</app:value>
+										</app:item>
+										<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xs:boolean">false</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="СчетУчетаРасчетовСПодотчетникомКонтекстноеМеню" id="826"/>
+									<ExtendedTooltip name="СчетУчетаРасчетовСПодотчетникомРасширеннаяПодсказка" id="827"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаШапкаПравая" id="17">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка (правая колонка)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka (o'ng ustun)</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Шапка (ўнг устун)</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>DontUse</ThroughAlign>
+					<ExtendedTooltip name="ГруппаШапкаПраваяExtendedTooltip" id="325"/>
+					<ChildItems>
+						<InputField name="СчетКасса" id="20">
+							<DataPath>Объект.СчетКасса</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="СчетКассаКонтекстноеМеню" id="21"/>
+							<ExtendedTooltip name="СчетКассаExtendedTooltip" id="326"/>
+							<Events>
+								<Event name="OnChange">СчетКассаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="КассаОрганизации" id="952">
+							<DataPath>Объект.КассаОрганизации</DataPath>
+							<ContextMenu name="КассаОрганизацииКонтекстноеМеню" id="953"/>
+							<ExtendedTooltip name="КассаОрганизацииРасширеннаяПодсказка" id="954"/>
+							<Events>
+								<Event name="OnChange">КассаОрганизацииПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="НомерВходящегоДокумента" id="612">
+							<DataPath>Объект.НомерВходящегоДокумента</DataPath>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="НомерВходящегоДокументаКонтекстноеМеню" id="613"/>
+							<ExtendedTooltip name="НомерВходящегоДокументаРасширеннаяПодсказка" id="614"/>
+						</InputField>
+						<InputField name="Организация" id="10">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="323"/>
+							<Events>
+								<Event name="OnChange">ОрганизацияПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПодразделениеОрганизации" id="22">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииExtendedTooltip" id="324"/>
+							<Events>
+								<Event name="OnChange">ПодразделениеОрганизацииПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ДатаНачисления" id="887">
+							<DataPath>Объект.ДатаНачисления</DataPath>
+							<ContextMenu name="ДатаНачисленияКонтекстноеМеню" id="888"/>
+							<ExtendedTooltip name="ДатаНачисленияРасширеннаяПодсказка" id="889"/>
+						</InputField>
+						<LabelField name="НадписьРеквизитыПлатежейВБюджет" id="539">
+							<DataPath>НадписьРеквизитыПлатежейВБюджет</DataPath>
+							<SkipOnInput>true</SkipOnInput>
+							<TitleLocation>None</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Реквизиты для перечисления налогов и иных платежей в бюджет</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Soliqlar va boshqa to'lovlarni byudjetga o'tkazish rekvizitlari</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Солиқлар ва бошқа тўловларни бюджетга ўтказиш учун реквизитлар</v8:content>
+								</v8:item>
+							</ToolTip>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Hiperlink>true</Hiperlink>
+							<ContextMenu name="НадписьРеквизитыПлатежейВБюджетКонтекстноеМеню" id="540"/>
+							<ExtendedTooltip name="НадписьРеквизитыПлатежейВБюджетExtendedTooltip" id="541"/>
+							<Events>
+								<Event name="Click">НадписьРеквизитыПлатежейВБюджетНажатие</Event>
+							</Events>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАналитика" id="726">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа аналитика</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh tahlil</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Таҳлил гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа аналитика</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh tahlil</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Таҳлил гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаАналитикаРасширеннаяПодсказка" id="727"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаРасчетыСКонтрагентами" id="41">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расчеты с контрагентами</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kontragentlar bilan hisob-kitoblar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Контрагентлар билан ҳисоб-китоблар</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаРасчетыСКонтрагентамиExtendedTooltip" id="332"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРасшифровкаПлатежаЛево" id="728">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расшифровка платежа лево</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>To'lovni tafsiloti chap</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Чап тўлов расшифрифкаси</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расшифровка платежа лево</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>To'lovni tafsiloti chap</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Чап тўлов расшифрифкаси</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<United>false</United>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРасшифровкаПлатежаЛевоРасширеннаяПодсказка" id="729"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаРасшифровкаПлатежаЛевоОбъединенная" id="730">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа лево</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh chap</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Чап гуруҳ</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа расшифровка платежа лево объединенная</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Chap birlashtirilgan to'lovni dekodlash guruhi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh to'lovni izohlash chap birlashtirilgan</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаРасшифровкаПлатежаЛевоОбъединеннаяРасширеннаяПодсказка" id="731"/>
+									<ChildItems>
+										<InputField name="РасшифровкаПлатежаДоговорКонтрагента" id="732">
+											<DataPath>РасшифровкаПлатежаДоговорКонтрагента</DataPath>
+											<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+											<AutoMarkIncomplete>true</AutoMarkIncomplete>
+											<ChoiceParameterLinks>
+												<xr:Link>
+													<xr:Name>Отбор.Владелец</xr:Name>
+													<xr:DataPath xsi:type="xs:string">Объект.Контрагент</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+												<xr:Link>
+													<xr:Name>Отбор.Организация</xr:Name>
+													<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+											</ChoiceParameterLinks>
+											<ContextMenu name="РасшифровкаПлатежаДоговорКонтрагентаКонтекстноеМеню" id="733"/>
+											<ExtendedTooltip name="РасшифровкаПлатежаДоговорКонтрагентаРасширеннаяПодсказка" id="734"/>
+											<Events>
+												<Event name="OnChange">РасшифровкаПлатежаДоговорКонтрагентаПриИзменении</Event>
+												<Event name="AutoComplete">РасшифровкаПлатежаДоговорКонтрагентаАвтоПодбор</Event>
+												<Event name="Opening">РасшифровкаПлатежаДоговорКонтрагентаОткрытие</Event>
+												<Event name="ChoiceProcessing">РасшифровкаПлатежаДоговорКонтрагентаОбработкаВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="РасшифровкаПлатежаСчетНаОплату" id="735">
+											<DataPath>РасшифровкаПлатежаСчетНаОплату</DataPath>
+											<ChoiceParameterLinks>
+												<xr:Link>
+													<xr:Name>Контрагент</xr:Name>
+													<xr:DataPath xsi:type="xs:string">Объект.Контрагент</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+												<xr:Link>
+													<xr:Name>Отбор.Организация</xr:Name>
+													<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+												<xr:Link>
+													<xr:Name>Отбор.ДоговорКонтрагента</xr:Name>
+													<xr:DataPath xsi:type="xs:string">РасшифровкаПлатежаДоговорКонтрагента</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+											</ChoiceParameterLinks>
+											<ContextMenu name="РасшифровкаПлатежаСчетНаОплатуКонтекстноеМеню" id="736"/>
+											<ExtendedTooltip name="РасшифровкаПлатежаСчетНаОплатуРасширеннаяПодсказка" id="737"/>
+										</InputField>
+										<InputField name="РасшифровкаПлатежаСтавкаНДС" id="738">
+											<DataPath>РасшифровкаПлатежаСтавкаНДС</DataPath>
+											<Width>16</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="РасшифровкаПлатежаСтавкаНДСКонтекстноеМеню" id="739"/>
+											<ExtendedTooltip name="РасшифровкаПлатежаСтавкаНДСРасширеннаяПодсказка" id="740"/>
+											<Events>
+												<Event name="OnChange">РасшифровкаПлатежаСтавкаНДСПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="РасшифровкаПлатежаСуммаНДС" id="741">
+											<DataPath>РасшифровкаПлатежаСуммаНДС</DataPath>
+											<Width>16</Width>
+											<ContextMenu name="РасшифровкаПлатежаСуммаНДСКонтекстноеМеню" id="742"/>
+											<ExtendedTooltip name="РасшифровкаПлатежаСуммаНДСРасширеннаяПодсказка" id="743"/>
+										</InputField>
+										<UsualGroup name="ГруппаРасчетыВУЕ" id="744">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Расчеты в у.е.</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Shartli birlikda hisob-kitoblar</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>а.б. да ҳисоб-китоблар</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаРасчетыВУЕРасширеннаяПодсказка" id="745"/>
+											<ChildItems>
+												<InputField name="РасшифровкаПлатежаКурсВзаиморасчетов" id="746">
+													<DataPath>РасшифровкаПлатежаКурсВзаиморасчетов</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Курс валюты расчетов с контрагентом</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Kontragent bilan hisob valyutasi kursi</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Kontragent bilan hisob-kitoblarning valyuta kursi</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Width>16</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ContextMenu name="РасшифровкаПлатежаКурсВзаиморасчетовКонтекстноеМеню" id="747"/>
+													<ExtendedTooltip name="РасшифровкаПлатежаКурсВзаиморасчетовРасширеннаяПодсказка" id="748"/>
+													<Events>
+														<Event name="OnChange">РасшифровкаПлатежаКурсВзаиморасчетовПриИзменении</Event>
+														<Event name="StartChoice">РасшифровкаПлатежаКурсВзаиморасчетовНачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<UsualGroup name="ГруппаСуммаВзаиморасчетов" id="749">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Расчеты в у.е.</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Shartli birlikda hisob-kitoblar</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>а.б. да ҳисоб-китоблар</v8:content>
+														</v8:item>
+													</Title>
+													<Group>Horizontal</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаСуммаВзаиморасчетовРасширеннаяПодсказка" id="750"/>
+													<ChildItems>
+														<InputField name="РасшифровкаПлатежаСуммаВзаиморасчетов" id="751">
+															<DataPath>РасшифровкаПлатежаСуммаВзаиморасчетов</DataPath>
+															<ToolTip>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Сумма в валюте расчетов с контрагентом</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>Kontragent bilan hisob-valyutadagi miqdor</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>уз</v8:lang>
+																	<v8:content>Контрагент билан ҳисоб-китобларнинг валютадаги суммаси</v8:content>
+																</v8:item>
+															</ToolTip>
+															<Width>16</Width>
+															<HorizontalStretch>false</HorizontalStretch>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="РасшифровкаПлатежаСуммаВзаиморасчетовКонтекстноеМеню" id="752"/>
+															<ExtendedTooltip name="РасшифровкаПлатежаСуммаВзаиморасчетовРасширеннаяПодсказка" id="753"/>
+															<Events>
+																<Event name="OnChange">РасшифровкаПлатежаСуммаВзаиморасчетовПриИзменении</Event>
+															</Events>
+														</InputField>
+														<LabelField name="РасшифровкаПлатежаДоговорКонтрагентаВалютаВзаиморасчетов" id="754">
+															<DataPath>РасшифровкаПлатежаДоговорКонтрагентаВалютаВзаиморасчетов</DataPath>
+															<TitleLocation>None</TitleLocation>
+															<Width>3</Width>
+															<HorizontalStretch>false</HorizontalStretch>
+															<ContextMenu name="РасшифровкаПлатежаДоговорКонтрагентаВалютаВзаиморасчетовКонтекстноеМеню" id="755"/>
+															<ExtendedTooltip name="РасшифровкаПлатежаДоговорКонтрагентаВалютаВзаиморасчетовРасширеннаяПодсказка" id="756"/>
+														</LabelField>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="РасшифровкаПлатежаВидПлатежаПоКредитамЗаймам" id="757">
+											<DataPath>РасшифровкаПлатежаВидПлатежаПоКредитамЗаймам</DataPath>
+											<AutoMarkIncomplete>true</AutoMarkIncomplete>
+											<ContextMenu name="РасшифровкаПлатежаВидПлатежаПоКредитамЗаймамКонтекстноеМеню" id="758"/>
+											<ExtendedTooltip name="РасшифровкаПлатежаВидПлатежаПоКредитамЗаймамРасширеннаяПодсказка" id="759"/>
+											<Events>
+												<Event name="OnChange">РасшифровкаПлатежаВидПлатежаПоКредитамЗаймамПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="РасшифровкаПлатежаСтатьяДвиженияДенежныхСредств" id="760">
+									<DataPath>РасшифровкаПлатежаСтатьяДвиженияДенежныхСредств</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статья ДДС</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>PO moddasi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>ПВҲ моддаси</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Left</TitleLocation>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статья движения денежных средств</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Pul harakati moddasi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Пул маблағлари ҳаракати турлари</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+									<ContextMenu name="РасшифровкаПлатежаСтатьяДвиженияДенежныхСредствКонтекстноеМеню" id="761"/>
+									<ExtendedTooltip name="РасшифровкаПлатежаСтатьяДвиженияДенежныхСредствРасширеннаяПодсказка" id="762"/>
+									<Events>
+										<Event name="OnChange">РасшифровкаПлатежаСтатьяДвиженияДенежныхСредствПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаРасшифровкаПлатежаПраво" id="763">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расшифровка платежа право</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>To'lovni tafsiloti o'ng</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ўнг тўлов расшифрофкаси</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Расшифровка платежа право</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>To'lovni tafsiloti o'ng</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ўнг тўлов расшифрофкаси</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<United>false</United>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРасшифровкаПлатежаПравоРасширеннаяПодсказка" id="764"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПравоОбъединенная" id="765">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа право</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh o'ng</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПравоОбъединеннаяРасширеннаяПодсказка" id="766"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаСчетаРасчетов" id="767">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Счета расчетов</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Hisoblar schyotlari</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Ҳисоб-китоблар ҳисоби</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа счета расчетов</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh hisob-kitoblar schyotlari</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Hisob-kitoblar guruhi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСчетаРасчетовРасширеннаяПодсказка" id="768"/>
+											<ChildItems>
+												<InputField name="РасшифровкаПлатежаСчетУчетаРасчетовСКонтрагентом" id="769">
+													<DataPath>РасшифровкаПлатежаСчетУчетаРасчетовСКонтрагентом</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Счет учета расчетов с контрагентом</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Kontragent bilan o‘zaro hisob-kitoblar hisob schyoti</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Контрагент билан ҳисоб-китобларнинг бухгалтерия ҳисоби</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Width>10</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChoiceParameters>
+														<app:item name="Отбор.Забалансовый">
+															<app:value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xs:boolean">false</Value>
+															</app:value>
+														</app:item>
+														<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+															<app:value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xs:boolean">false</Value>
+															</app:value>
+														</app:item>
+													</ChoiceParameters>
+													<ContextMenu name="РасшифровкаПлатежаСчетУчетаРасчетовСКонтрагентомКонтекстноеМеню" id="770"/>
+													<ExtendedTooltip name="РасшифровкаПлатежаСчетУчетаРасчетовСКонтрагентомРасширеннаяПодсказка" id="771"/>
+													<Events>
+														<Event name="OnChange">РасшифровкаПлатежаСчетУчетаРасчетовСКонтрагентомПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="РасшифровкаПлатежаСчетУчетаРасчетовПоАвансам" id="772">
+													<DataPath>РасшифровкаПлатежаСчетУчетаРасчетовПоАвансам</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Счет учета расчетов по авансам</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Avanslar boʻyicha hisob-kitoblar hisob schyoti </v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Аванс бўйича ҳисоб-китобларнинг бухгалтерия ҳисоби</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Width>10</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChoiceParameters>
+														<app:item name="Отбор.Забалансовый">
+															<app:value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xs:boolean">false</Value>
+															</app:value>
+														</app:item>
+														<app:item name="Отбор.ЗапретитьИспользоватьВПроводках">
+															<app:value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xs:boolean">false</Value>
+															</app:value>
+														</app:item>
+													</ChoiceParameters>
+													<ContextMenu name="РасшифровкаПлатежаСчетУчетаРасчетовПоАвансамКонтекстноеМеню" id="773"/>
+													<ExtendedTooltip name="РасшифровкаПлатежаСчетУчетаРасчетовПоАвансамРасширеннаяПодсказка" id="774"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаАналитикаПлатежаДополнительноСтраницы" id="775">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Аналитика платежа: дополнительно</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'lov analitikasi: qo'shimcha</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Тўлов аналитикаси: қўшимча</v8:content>
+												</v8:item>
+											</Title>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаАналитикаПлатежаДополнительноСтраницыРасширеннаяПодсказка" id="776"/>
+											<ChildItems>
+												<UsualGroup name="РасшифровкаПлатежаГруппаПогашениеЗадолженности" id="777">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Погашение задолженности</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Qarzini qoplash</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Қарзни тўлаш</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Расшифровка платежа группа погашение задолженности</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>To'lov tafsilotlari guruh qarzni yopish</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Қарзларни узиш гуруҳининг тўлов кенгайтмаси</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Vertical</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="РасшифровкаПлатежаГруппаПогашениеЗадолженностиРасширеннаяПодсказка" id="778"/>
+													<ChildItems>
+														<InputField name="РасшифровкаПлатежаСпособПогашенияЗадолженности" id="779">
+															<DataPath>РасшифровкаПлатежаСпособПогашенияЗадолженности</DataPath>
+															<TitleLocation>Left</TitleLocation>
+															<TitleHeight>2</TitleHeight>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ContextMenu name="РасшифровкаПлатежаСпособПогашенияЗадолженностиКонтекстноеМеню" id="780"/>
+															<ExtendedTooltip name="РасшифровкаПлатежаСпособПогашенияЗадолженностиРасширеннаяПодсказка" id="781"/>
+															<Events>
+																<Event name="OnChange">РасшифровкаПлатежаСпособПогашенияЗадолженностиПриИзменении</Event>
+															</Events>
+														</InputField>
+														<InputField name="РасшифровкаПлатежаСделка" id="784">
+															<DataPath>РасшифровкаПлатежаСделка</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Документ</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>Hujjat</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>уз</v8:lang>
+																	<v8:content>Ҳужжат</v8:content>
+																</v8:item>
+															</Title>
+															<AutoMarkIncomplete>true</AutoMarkIncomplete>
+															<ChoiceParameterLinks>
+																<xr:Link>
+																	<xr:Name>Отбор.Контрагент</xr:Name>
+																	<xr:DataPath xsi:type="xs:string">Объект.Контрагент</xr:DataPath>
+																	<xr:ValueChange>Clear</xr:ValueChange>
+																</xr:Link>
+																<xr:Link>
+																	<xr:Name>Отбор.Организация</xr:Name>
+																	<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+																	<xr:ValueChange>Clear</xr:ValueChange>
+																</xr:Link>
+															</ChoiceParameterLinks>
+															<ContextMenu name="РасшифровкаПлатежаСделкаКонтекстноеМеню" id="785"/>
+															<ExtendedTooltip name="РасшифровкаПлатежаСделкаРасширеннаяПодсказка" id="786"/>
+															<Events>
+																<Event name="StartChoice">РасшифровкаПлатежаСделкаНачалоВыбора</Event>
+															</Events>
+														</InputField>
+													</ChildItems>
+												</UsualGroup>
+												<UsualGroup name="РасшифровкаПлатежаГруппаОтражениеВУСН" id="787">
+													<Visible>false</Visible>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Отражение в УСН</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>SSTda aks ettirish</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>ССТ да акс эттириш</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Расшифровка платежа группа отражение ВУСН</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>To'lovni tafsiloti guruh SSTda aks ettirish</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>ССТда тўлов гуруҳининг акс эттириш</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Group>Vertical</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="РасшифровкаПлатежаГруппаОтражениеВУСНРасширеннаяПодсказка" id="788"/>
+													<ChildItems>
+														<UsualGroup name="ГруппаРасходыУСН" id="789">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Расходы УСН</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>SST xarajatlari</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>уз</v8:lang>
+																	<v8:content>ССТ харажатлари</v8:content>
+																</v8:item>
+															</Title>
+															<Group>Horizontal</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаРасходыУСНРасширеннаяПодсказка" id="790"/>
+															<ChildItems>
+																<InputField name="РасшифровкаПлатежаРасходыУСН" id="791">
+																	<DataPath>РасшифровкаПлатежаРасходыУСН</DataPath>
+																	<Width>12</Width>
+																	<HorizontalStretch>false</HorizontalStretch>
+																	<ContextMenu name="РасшифровкаПлатежаРасходыУСНКонтекстноеМеню" id="792"/>
+																	<ExtendedTooltip name="РасшифровкаПлатежаРасходыУСНРасширеннаяПодсказка" id="793"/>
+																	<Events>
+																		<Event name="OnChange">РасшифровкаПлатежаРасходыУСНПриИзменении</Event>
+																	</Events>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+														<UsualGroup name="ГруппаРаспределятьРасходыУСНРасшифровкаПлатежа" id="797">
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Распределять расходы УСН</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>SST xarajatlarini taqsimlash</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>уз</v8:lang>
+																	<v8:content>ССТ харажатларини тақсимлаш</v8:content>
+																</v8:item>
+															</Title>
+															<Group>Vertical</Group>
+															<Representation>None</Representation>
+															<ShowTitle>false</ShowTitle>
+															<ExtendedTooltip name="ГруппаРаспределятьРасходыУСНРасшифровкаПлатежаРасширеннаяПодсказка" id="798"/>
+															<ChildItems>
+																<InputField name="РасшифровкаПлатежаРаспределятьРасходыУСН" id="799">
+																	<DataPath>РасшифровкаПлатежаРаспределятьРасходыУСН</DataPath>
+																	<Title>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>Распределять  УСН  /  ЕНВД</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>uz</v8:lang>
+																			<v8:content>SST / BDYS ni taqsimlash</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>уз</v8:lang>
+																			<v8:content>ССТ/ҲДЙС тақсимлаш</v8:content>
+																		</v8:item>
+																	</Title>
+																	<TitleLocation>Left</TitleLocation>
+																	<TitleHeight>2</TitleHeight>
+																	<HorizontalStretch>true</HorizontalStretch>
+																	<ListChoiceMode>true</ListChoiceMode>
+																	<EditFormat>
+																		<v8:item>
+																			<v8:lang>ru</v8:lang>
+																			<v8:content>БЛ=Принимаются; БИ='Распределяются (УСН/ЕНВД)'</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>uz</v8:lang>
+																			<v8:content>БЛ=Qabul qilingan; БИ='Taqsimlangan (SST/HYDS)'</v8:content>
+																		</v8:item>
+																		<v8:item>
+																			<v8:lang>уз</v8:lang>
+																			<v8:content>БЛ=Қабул қилинган; БИ=ъТақсимланган (ССТ/ҲЙДС)ъ</v8:content>
+																		</v8:item>
+																	</EditFormat>
+																	<ChoiceList>
+																		<xr:Item>
+																			<xr:Presentation/>
+																			<xr:CheckState>0</xr:CheckState>
+																			<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																				<Presentation>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Принимаются</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>uz</v8:lang>
+																						<v8:content>Qabul qilinadi</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>уз</v8:lang>
+																						<v8:content>қабул қилинган</v8:content>
+																					</v8:item>
+																				</Presentation>
+																				<Value xsi:type="xs:boolean">false</Value>
+																			</xr:Value>
+																		</xr:Item>
+																		<xr:Item>
+																			<xr:Presentation/>
+																			<xr:CheckState>0</xr:CheckState>
+																			<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																				<Presentation>
+																					<v8:item>
+																						<v8:lang>ru</v8:lang>
+																						<v8:content>Распределяются (УСН/ЕНВД)</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>uz</v8:lang>
+																						<v8:content>Taqqoslanadi (SST/BDYS)</v8:content>
+																					</v8:item>
+																					<v8:item>
+																						<v8:lang>уз</v8:lang>
+																						<v8:content>Тақсимлаш (ССТ/ҲДЙС)</v8:content>
+																					</v8:item>
+																				</Presentation>
+																				<Value xsi:type="xs:boolean">true</Value>
+																			</xr:Value>
+																		</xr:Item>
+																	</ChoiceList>
+																	<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+																	<ContextMenu name="РасшифровкаПлатежаРаспределятьРасходыУСНКонтекстноеМеню" id="800"/>
+																	<ExtendedTooltip name="РасшифровкаПлатежаРаспределятьРасходыУСНРасширеннаяПодсказка" id="801"/>
+																</InputField>
+															</ChildItems>
+														</UsualGroup>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаВыплатаЗарплаты" id="119">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выплата зарплаты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Maosh toʻlovi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Иш ҳақини тўлаш</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВыплатаЗарплатыExtendedTooltip" id="365"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаВыплатаЗарплатыОперации" id="240">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Выплата зарплаты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Maosh toʻlovi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Иш ҳақини тўлаш</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаВыплатаЗарплатыОперацииExtendedTooltip" id="367"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаВыплатаЗарплатыПоВедомостям" id="121">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выплата зарплаты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Maosh toʻlovi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Иш ҳақини тўлаш</v8:content>
+										</v8:item>
+									</Title>
+									<Group>AlwaysHorizontal</Group>
+									<ExtendedTooltip name="ГруппаВыплатаЗарплатыПоВедомостямExtendedTooltip" id="369"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаВыплатаЗарплатыПоВедомостямЛево" id="834">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаВыплатаЗарплатыПоВедомостямЛевоРасширеннаяПодсказка" id="835"/>
+											<ChildItems>
+												<InputField name="ВыплатаЗарплатыВедомость" id="810">
+													<DataPath>ВыплатаЗаработнойПлатыВедомость</DataPath>
+													<AutoMarkIncomplete>true</AutoMarkIncomplete>
+													<ChooseType>false</ChooseType>
+													<ChoiceParameterLinks>
+														<xr:Link>
+															<xr:Name>Отбор.Организация</xr:Name>
+															<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+															<xr:ValueChange>Clear</xr:ValueChange>
+														</xr:Link>
+													</ChoiceParameterLinks>
+													<ContextMenu name="ВыплатаЗарплатыВедомостьКонтекстноеМеню" id="811"/>
+													<ExtendedTooltip name="ВыплатаЗарплатыВедомостьРасширеннаяПодсказка" id="812"/>
+													<Events>
+														<Event name="OnChange">ВыплатаЗаработнойПлатыВедомостьПриИзменении</Event>
+														<Event name="StartChoice">ВыплатаЗаработнойПлатыВедомостьНачалоВыбора</Event>
+														<Event name="Clearing">ВыплатаЗаработнойПлатыВедомостьОчистка</Event>
+														<Event name="ChoiceProcessing">ВыплатаЗаработнойПлатыВедомостьОбработкаВыбора</Event>
+													</Events>
+												</InputField>
+												<InputField name="СтатьяДвиженияДенежныхСредствЗарплатаПоВедомостям" id="131">
+													<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+													<ContextMenu name="СтатьяДвиженияДенежныхСредствЗарплатаПоВедомостямКонтекстноеМеню" id="132"/>
+													<ExtendedTooltip name="СтатьяДвиженияДенежныхСредствЗарплатаПоВедомостямExtendedTooltip" id="374"/>
+												</InputField>
+												<InputField name="СпособПогашенияЗадолженности" id="957">
+													<DataPath>Объект.СпособПогашенияЗадолженности</DataPath>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ChoiceList>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xr:DesignTimeRef">Enum.СпособыПогашенияЗадолженности.EnumValue.НеПогашать</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation/>
+																<Value xsi:type="xr:DesignTimeRef">Enum.СпособыПогашенияЗадолженности.EnumValue.Автоматически</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Выбрать кор. счет</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>uz</v8:lang>
+																		<v8:content>Kor. schyotni tanlash</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xr:DesignTimeRef">Enum.СпособыПогашенияЗадолженности.EnumValue.ПоДокументу</Value>
+															</xr:Value>
+														</xr:Item>
+													</ChoiceList>
+													<ContextMenu name="СпособПогашенияЗадолженностиКонтекстноеМеню" id="958"/>
+													<ExtendedTooltip name="СпособПогашенияЗадолженностиРасширеннаяПодсказка" id="959"/>
+													<Events>
+														<Event name="OnChange">СпособПогашенияЗадолженностиПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="КорСчет" id="960">
+													<DataPath>Объект.КорСчет</DataPath>
+													<ContextMenu name="КорСчетКонтекстноеМеню" id="961"/>
+													<ExtendedTooltip name="КорСчетРасширеннаяПодсказка" id="962"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаВыплатаЗарплатыПоВедомостямПраво" id="836">
+											<Group>AlwaysHorizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаВыплатаЗарплатыПоВедомостямПравоРасширеннаяПодсказка" id="837"/>
+											<ChildItems>
+												<InputField name="СчетУчетаВыплатыЗарплаты" id="838">
+													<DataPath>Объект.СчетУчетаВыплатыЗарплаты</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Счет дебета</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Debet schyoti</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Дебит счети</v8:content>
+														</v8:item>
+													</Title>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ContextMenu name="СчетУчетаВыплатыЗарплатыКонтекстноеМеню" id="839"/>
+													<ExtendedTooltip name="СчетУчетаВыплатыЗарплатыРасширеннаяПодсказка" id="840"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаВыплатаЗарплатыПоОдномуРаботнику" id="133">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выплата зарплаты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Maosh toʻlovi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Иш ҳақини тўлаш</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="ГруппаВыплатаЗарплатыПоОдномуРаботникуExtendedTooltip" id="375"/>
+									<ChildItems>
+										<RadioButtonField name="СпособВыплатыЧислом" id="831">
+											<DataPath>СпособВыплатыЧислом</DataPath>
+											<RadioButtonType>Auto</RadioButtonType>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Зарплата</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>Oylik</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>уз</v8:lang>
+																<v8:content>Иш ҳақи</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:decimal">0</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Аванс</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uz</v8:lang>
+																<v8:content>Avans</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>уз</v8:lang>
+																<v8:content>Аванс</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:decimal">1</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="СпособВыплатыЧисломКонтекстноеМеню" id="832"/>
+											<ExtendedTooltip name="СпособВыплатыЧисломРасширеннаяПодсказка" id="833"/>
+											<Events>
+												<Event name="OnChange">СпособВыплатыЧисломПриИзменении</Event>
+											</Events>
+										</RadioButtonField>
+										<UsualGroup name="ГруппаВыплатаЗарплатыПоОдномуРаботникуПериодВедомостиСчетДебета" id="843">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа выплата зарплаты по одному работнику период ведомости счет дебета</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh bitta xodim boʻyicha maosh toʻlovi davr roʻyxat debet schyoti</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Қайднома даврида дебет ҳисоби бўйича бир ишчигаиш ҳақи тўлови гуруҳи</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа выплата зарплаты по одному работнику период ведомости счет дебета</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh bitta xodim boʻyicha maosh toʻlovi davr roʻyxat debet schyoti</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Қайднома даврида дебет ҳисоби бўйича бир ишчигаиш ҳақи тўлови гуруҳи</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаВыплатаЗарплатыПоОдномуРаботникуПериодВедомостиСчетДебетаРасширеннаяПодсказка" id="844"/>
+											<ChildItems>
+												<InputField name="ПериодВедомости" id="828">
+													<DataPath>ПериодВедомостиСтрокой</DataPath>
+													<Width>15</Width>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ChoiceButton>true</ChoiceButton>
+													<SpinButton>true</SpinButton>
+													<TextEdit>false</TextEdit>
+													<ContextMenu name="ПериодВедомостиКонтекстноеМеню" id="829"/>
+													<ExtendedTooltip name="ПериодВедомостиРасширеннаяПодсказка" id="830"/>
+													<Events>
+														<Event name="OnChange">ПериодРегистрацииСтрокойПриИзменении</Event>
+														<Event name="AutoComplete">ПериодРегистрацииСтрокойАвтоПодбор</Event>
+														<Event name="StartChoice">ПериодРегистрацииСтрокойНачалоВыбора</Event>
+														<Event name="Tuning">ПериодРегистрацииСтрокойРегулирование</Event>
+														<Event name="TextEditEnd">ПериодРегистрацииСтрокойОкончаниеВводаТекста</Event>
+													</Events>
+												</InputField>
+												<InputField name="СчетУчетаВыплатыЗарплатыПоОдномуРаботнику" id="845">
+													<DataPath>Объект.СчетУчетаВыплатыЗарплаты</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Счет дебета</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Debet schyoti</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Дебит счети</v8:content>
+														</v8:item>
+													</Title>
+													<HorizontalStretch>false</HorizontalStretch>
+													<ChoiceButtonRepresentation>ShowInDropList</ChoiceButtonRepresentation>
+													<ContextMenu name="СчетУчетаВыплатыЗарплатыПоОдномуРаботникуКонтекстноеМеню" id="846"/>
+													<ExtendedTooltip name="СчетУчетаВыплатыЗарплатыПоОдномуРаботникуРасширеннаяПодсказка" id="847"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ВедомостьЗарплатаРаботнику" id="136">
+											<DataPath>Объект.ПлатежнаяВедомость</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ведомость</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Qaydnoma</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Қайднома</v8:content>
+												</v8:item>
+											</Title>
+											<DropListButton>true</DropListButton>
+											<ChoiceButtonRepresentation>ShowInDropList</ChoiceButtonRepresentation>
+											<OpenButton>true</OpenButton>
+											<ChooseType>false</ChooseType>
+											<ChoiceParameterLinks>
+												<xr:Link>
+													<xr:Name>Отбор.Организация</xr:Name>
+													<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+											</ChoiceParameterLinks>
+											<ContextMenu name="ВедомостьЗарплатаРаботникуКонтекстноеМеню" id="137"/>
+											<ExtendedTooltip name="ВедомостьЗарплатаРаботникуExtendedTooltip" id="376"/>
+											<Events>
+												<Event name="OnChange">ВедомостьЗарплатаРаботникуПриИзменении</Event>
+												<Event name="StartChoice">ВедомостьЗарплатаРаботникуНачалоВыбора</Event>
+												<Event name="Clearing">ВедомостьЗарплатаРаботникуОчистка</Event>
+											</Events>
+										</InputField>
+										<InputField name="СтатьяДвиженияДенежныхСредствЗарплатаРаботнику" id="138">
+											<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+											<TitleLocation>Left</TitleLocation>
+											<ContextMenu name="СтатьяДвиженияДенежныхСредствЗарплатаРаботникуКонтекстноеМеню" id="139"/>
+											<ExtendedTooltip name="СтатьяДвиженияДенежныхСредствЗарплатаРаботникуExtendedTooltip" id="377"/>
+										</InputField>
+										<UsualGroup name="ГруппаРаспределениеВыплатыЗП" id="893">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа распределение выплаты ЗП</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh IH to'lash taqsimoti</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Ish haqini taqsimlash guruhi</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа распределение выплаты ЗП</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh IH to'lash taqsimoti</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Ish haqini taqsimlash guruhi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаРаспределениеВыплатыЗПРасширеннаяПодсказка" id="894"/>
+											<ChildItems>
+												<Table name="РаспределениеВыплатыЗП" id="895">
+													<Representation>List</Representation>
+													<Height>3</Height>
+													<Footer>true</Footer>
+													<AutoInsertNewRow>true</AutoInsertNewRow>
+													<EnableStartDrag>true</EnableStartDrag>
+													<EnableDrag>true</EnableDrag>
+													<FileDragMode>AsFile</FileDragMode>
+													<DataPath>Объект.РаспределениеВыплатыЗП</DataPath>
+													<RowFilter xsi:nil="true"/>
+													<ContextMenu name="РаспределениеВыплатыЗПКонтекстноеМеню" id="896"/>
+													<AutoCommandBar name="РаспределениеВыплатыЗПКоманднаяПанель" id="897">
+														<Autofill>false</Autofill>
+														<ChildItems>
+															<Button name="РаспределениеВыплатыЗПЗаполнитьРаспределениеЗП" id="948">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.ЗаполнитьРаспределениеЗП</CommandName>
+																<ExtendedTooltip name="РаспределениеВыплатыЗПЗаполнитьРаспределениеЗПРасширеннаяПодсказка" id="949"/>
+															</Button>
+															<Button name="РаспределениеВыплатыЗПРаспределитьЗП" id="950">
+																<Type>CommandBarButton</Type>
+																<CommandName>Form.Command.РаспределитьЗП</CommandName>
+																<ExtendedTooltip name="РаспределениеВыплатыЗПРаспределитьЗПРасширеннаяПодсказка" id="951"/>
+															</Button>
+														</ChildItems>
+													</AutoCommandBar>
+													<ExtendedTooltip name="РаспределениеВыплатыЗПРасширеннаяПодсказка" id="898"/>
+													<SearchStringAddition name="РаспределениеВыплатыЗПСтрокаПоиска" id="899">
+														<AdditionSource>
+															<Item>РаспределениеВыплатыЗП</Item>
+															<Type>SearchStringRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="РаспределениеВыплатыЗПСтрокаПоискаКонтекстноеМеню" id="900"/>
+														<ExtendedTooltip name="РаспределениеВыплатыЗПСтрокаПоискаРасширеннаяПодсказка" id="901"/>
+													</SearchStringAddition>
+													<ViewStatusAddition name="РаспределениеВыплатыЗПСостояниеПросмотра" id="902">
+														<AdditionSource>
+															<Item>РаспределениеВыплатыЗП</Item>
+															<Type>ViewStatusRepresentation</Type>
+														</AdditionSource>
+														<ContextMenu name="РаспределениеВыплатыЗПСостояниеПросмотраКонтекстноеМеню" id="903"/>
+														<ExtendedTooltip name="РаспределениеВыплатыЗПСостояниеПросмотраРасширеннаяПодсказка" id="904"/>
+													</ViewStatusAddition>
+													<SearchControlAddition name="РаспределениеВыплатыЗПУправлениеПоиском" id="905">
+														<AdditionSource>
+															<Item>РаспределениеВыплатыЗП</Item>
+															<Type>SearchControl</Type>
+														</AdditionSource>
+														<ContextMenu name="РаспределениеВыплатыЗПУправлениеПоискомКонтекстноеМеню" id="906"/>
+														<ExtendedTooltip name="РаспределениеВыплатыЗПУправлениеПоискомРасширеннаяПодсказка" id="907"/>
+													</SearchControlAddition>
+													<ChildItems>
+														<LabelField name="РаспределениеВыплатыЗПНомерСтроки" id="930">
+															<DataPath>Объект.РаспределениеВыплатыЗП.LineNumber</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="РаспределениеВыплатыЗПНомерСтрокиКонтекстноеМеню" id="931"/>
+															<ExtendedTooltip name="РаспределениеВыплатыЗПНомерСтрокиРасширеннаяПодсказка" id="932"/>
+														</LabelField>
+														<InputField name="РаспределениеВыплатыЗПСотрудник" id="933">
+															<DataPath>Объект.РаспределениеВыплатыЗП.Сотрудник</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="РаспределениеВыплатыЗПСотрудникКонтекстноеМеню" id="934"/>
+															<ExtendedTooltip name="РаспределениеВыплатыЗПСотрудникРасширеннаяПодсказка" id="935"/>
+														</InputField>
+														<InputField name="РаспределениеВыплатыЗППодразделение" id="942">
+															<DataPath>Объект.РаспределениеВыплатыЗП.Подразделение</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="РаспределениеВыплатыЗППодразделениеКонтекстноеМеню" id="943"/>
+															<ExtendedTooltip name="РаспределениеВыплатыЗППодразделениеРасширеннаяПодсказка" id="944"/>
+														</InputField>
+														<InputField name="РаспределениеВыплатыЗПДолжность" id="945">
+															<DataPath>Объект.РаспределениеВыплатыЗП.Должность</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<ContextMenu name="РаспределениеВыплатыЗПДолжностьКонтекстноеМеню" id="946"/>
+															<ExtendedTooltip name="РаспределениеВыплатыЗПДолжностьРасширеннаяПодсказка" id="947"/>
+														</InputField>
+														<InputField name="РаспределениеВыплатыЗПОстаток" id="936">
+															<DataPath>Объект.РаспределениеВыплатыЗП.Остаток</DataPath>
+															<ReadOnly>true</ReadOnly>
+															<EditMode>EnterOnInput</EditMode>
+															<FooterDataPath>Объект.РаспределениеВыплатыЗП.TotalОстаток</FooterDataPath>
+															<ContextMenu name="РаспределениеВыплатыЗПОстатокКонтекстноеМеню" id="937"/>
+															<ExtendedTooltip name="РаспределениеВыплатыЗПОстатокРасширеннаяПодсказка" id="938"/>
+														</InputField>
+														<InputField name="РаспределениеВыплатыЗПСумма" id="939">
+															<DataPath>Объект.РаспределениеВыплатыЗП.Сумма</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<FooterDataPath>Объект.РаспределениеВыплатыЗП.TotalСумма</FooterDataPath>
+															<ContextMenu name="РаспределениеВыплатыЗПСуммаКонтекстноеМеню" id="940"/>
+															<ExtendedTooltip name="РаспределениеВыплатыЗПСуммаРасширеннаяПодсказка" id="941"/>
+														</InputField>
+													</ChildItems>
+												</Table>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаЗадержкаЗарплаты" id="142">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Компенсация за задержку зарплаты</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Oylikni kechiktirish uchun kompensatsiya</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаЗадержкаЗарплатыExtendedTooltip" id="378"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЗадержкаЗарплатыСчетСубконто" id="155">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Счет / субконто</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Schyot / subkonto</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ҳисоб / субонто</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<United>false</United>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>DontUse</ThroughAlign>
+									<ExtendedTooltip name="ГруппаЗадержкаЗарплатыСчетСубконтоРасширеннаяПодсказка" id="385"/>
+									<ChildItems>
+										<InputField name="СчетУчетаЗадержкаЗарплаты" id="156">
+											<DataPath>Объект.СчетУчетаРасчетовСКонтрагентом</DataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<ContextMenu name="СчетУчетаЗадержкаЗарплатыКонтекстноеМеню" id="157"/>
+											<ExtendedTooltip name="СчетУчетаЗадержкаЗарплатыExtendedTooltip" id="386"/>
+											<Events>
+												<Event name="OnChange">СчетУчетаЗадержкаЗарплатыПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="СубконтоДтЗадержкаЗарплаты1" id="158">
+											<DataPath>Объект.СубконтоДт1</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СубконтоДтЗадержкаЗарплаты1КонтекстноеМеню" id="159"/>
+											<ExtendedTooltip name="СубконтоДтЗадержкаЗарплаты1РасширеннаяПодсказка" id="387"/>
+											<Events>
+												<Event name="OnChange">СубконтоДтЗадержкаЗарплаты1ПриИзменении</Event>
+												<Event name="StartChoice">СубконтоДтЗадержкаЗарплаты1НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="СубконтоДтЗадержкаЗарплаты2" id="160">
+											<DataPath>Объект.СубконтоДт2</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СубконтоДтЗадержкаЗарплаты2КонтекстноеМеню" id="161"/>
+											<ExtendedTooltip name="СубконтоДтЗадержкаЗарплаты2РасширеннаяПодсказка" id="388"/>
+											<Events>
+												<Event name="OnChange">СубконтоДтЗадержкаЗарплаты2ПриИзменении</Event>
+												<Event name="StartChoice">СубконтоДтЗадержкаЗарплаты2НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="СубконтоДтЗадержкаЗарплаты3" id="162">
+											<DataPath>Объект.СубконтоДт3</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СубконтоДтЗадержкаЗарплаты3КонтекстноеМеню" id="163"/>
+											<ExtendedTooltip name="СубконтоДтЗадержкаЗарплаты3РасширеннаяПодсказка" id="389"/>
+											<Events>
+												<Event name="OnChange">СубконтоДтЗадержкаЗарплаты3ПриИзменении</Event>
+												<Event name="StartChoice">СубконтоДтЗадержкаЗарплаты3НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="ПодразделениеДтЗадержкаЗарплаты" id="164">
+											<DataPath>Объект.ПодразделениеДт</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подразделение</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Bo'lim</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Бўлим</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ПодразделениеДтЗадержкаЗарплатыКонтекстноеМеню" id="165"/>
+											<ExtendedTooltip name="ПодразделениеДтЗадержкаЗарплатыExtendedTooltip" id="390"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСтатьяДвиженияДенежныхСредств" id="254">
+					<Visible>false</Visible>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа статья движения денежных средств</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Mablag' oqimi maqolasi guruhi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh pul harakati moddasi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтатьяДвиженияДенежныхСредствРасширеннаяПодсказка" id="391"/>
+					<ChildItems>
+						<InputField name="СтатьяДвиженияДенежныхСредствОднаНаСтранице" id="257">
+							<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<ContextMenu name="СтатьяДвиженияДенежныхСредствОднаНаСтраницеКонтекстноеМеню" id="258"/>
+							<ExtendedTooltip name="СтатьяДвиженияДенежныхСредствОднаНаСтраницеРасширеннаяПодсказка" id="393"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПрочее" id="166">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прочее</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Boshqa</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Бошқалар</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПрочееExtendedTooltip" id="395"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОтражениеВБУ" id="278">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отражение в БУ</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>BHda aks ettirish</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>БҲда акс эттириш</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<ThroughAlign>DontUse</ThroughAlign>
+							<ExtendedTooltip name="ГруппаОтражениеВБУРасширеннаяПодсказка" id="396"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаСчетСубконто" id="573">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Счет / субконто</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Schyot / subkonto</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ҳисоб / субонто</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ThroughAlign>DontUse</ThroughAlign>
+									<ExtendedTooltip name="ГруппаСчетСубконтоРасширеннаяПодсказка" id="574"/>
+									<ChildItems>
+										<InputField name="СчетУчета" id="182">
+											<DataPath>Объект.СчетУчетаРасчетовСКонтрагентом</DataPath>
+											<HorizontalStretch>false</HorizontalStretch>
+											<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
+											<AutoMarkIncomplete>true</AutoMarkIncomplete>
+											<ContextMenu name="СчетУчетаКонтекстноеМеню" id="183"/>
+											<ExtendedTooltip name="СчетУчетаРасширеннаяПодсказка" id="405"/>
+											<Events>
+												<Event name="OnChange">СчетУчетаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="СубконтоДт1" id="184">
+											<DataPath>Объект.СубконтоДт1</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СубконтоДт1КонтекстноеМеню" id="185"/>
+											<ExtendedTooltip name="СубконтоДт1ExtendedTooltip" id="406"/>
+											<Events>
+												<Event name="OnChange">СубконтоДт1ПриИзменении</Event>
+												<Event name="StartChoice">СубконтоДт1НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="СубконтоДт2" id="186">
+											<DataPath>Объект.СубконтоДт2</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СубконтоДт2КонтекстноеМеню" id="187"/>
+											<ExtendedTooltip name="СубконтоДт2ExtendedTooltip" id="407"/>
+											<Events>
+												<Event name="OnChange">СубконтоДт2ПриИзменении</Event>
+												<Event name="StartChoice">СубконтоДт2НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="СубконтоДт3" id="188">
+											<DataPath>Объект.СубконтоДт3</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СубконтоДт3КонтекстноеМеню" id="189"/>
+											<ExtendedTooltip name="СубконтоДт3ExtendedTooltip" id="408"/>
+											<Events>
+												<Event name="OnChange">СубконтоДт3ПриИзменении</Event>
+												<Event name="StartChoice">СубконтоДт3НачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<InputField name="ПодразделениеДт" id="190">
+											<DataPath>Объект.ПодразделениеДт</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подразделение</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Bo'lim</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Бўлим</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ПодразделениеДтКонтекстноеМеню" id="191"/>
+											<ExtendedTooltip name="ПодразделениеДтExtendedTooltip" id="409"/>
+										</InputField>
+										<InputField name="СтатьяДвиженияДенежныхСредствПрочие" id="192">
+											<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+											<ContextMenu name="СтатьяДвиженияДенежныхСредствПрочиеКонтекстноеМеню" id="193"/>
+											<ExtendedTooltip name="СтатьяДвиженияДенежныхСредствПрочиеExtendedTooltip" id="410"/>
+											<Events>
+												<Event name="OnChange">СтатьяДвиженияДенежныхСредствПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаВыплатаДепонентов" id="201">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выплата депонентов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Depozitorlarga to'lov</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Омонатчиларнинг тўлови</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаВыплатаДепонентовExtendedTooltip" id="417"/>
+					<ChildItems>
+						<InputField name="ВыплатаДепонентовВедомость" id="813">
+							<DataPath>ВыплатаДепонентовВедомость</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ведомость</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Qaydnoma</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Қайднома</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Left</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<DropListButton>true</DropListButton>
+							<ChoiceButtonRepresentation>ShowInDropList</ChoiceButtonRepresentation>
+							<OpenButton>true</OpenButton>
+							<ChooseType>false</ChooseType>
+							<ChoiceParameterLinks>
+								<xr:Link>
+									<xr:Name>Отбор.Организация</xr:Name>
+									<xr:DataPath xsi:type="xs:string">Объект.Организация</xr:DataPath>
+									<xr:ValueChange>Clear</xr:ValueChange>
+								</xr:Link>
+							</ChoiceParameterLinks>
+							<ContextMenu name="ВыплатаДепонентовВедомостьКонтекстноеМеню" id="814"/>
+							<ExtendedTooltip name="ВыплатаДепонентовВедомостьРасширеннаяПодсказка" id="815"/>
+							<Events>
+								<Event name="OnChange">ВыплатаДепонентовВедомостьПриИзменении</Event>
+								<Event name="StartChoice">ВыплатаДепонентовВедомостьНачалоВыбора</Event>
+								<Event name="Clearing">ВыплатаДепонентовВедомостьОчистка</Event>
+								<Event name="ChoiceProcessing">ВыплатаДепонентовВедомостьОбработкаВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="СтатьяДвиженияДенежныхСредствДепонентыВедомость" id="214">
+							<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+							<ContextMenu name="СтатьяДвиженияДенежныхСредствДепонентыВедомостьКонтекстноеМеню" id="215"/>
+							<ExtendedTooltip name="СтатьяДвиженияДенежныхСредствДепонентыВедомостьExtendedTooltip" id="427"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОтражениеВУСН" id="480">
+			<Visible>false</Visible>
+			<EnableContentChange>true</EnableContentChange>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отражение в УСН</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>SSTda aks ettirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ССТ да акс эттириш</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<United>false</United>
+			<ExtendedTooltip name="ГруппаОтражениеВУСНExtendedTooltip" id="481"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНастройкаКУДиР" id="482">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка КУДиР</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SKHDN sozlamalari</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ДХҲОК созламалари</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНастройкаКУДиРExtendedTooltip" id="483"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРасходы" id="484">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Раходы</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Xarajatlar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Харажатлар</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРасходыExtendedTooltip" id="485"/>
+							<ChildItems>
+								<InputField name="РасходыУСН" id="486">
+									<DataPath>Объект.Графа7_УСН</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расходы УСН</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>SST xarajatlari</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>ССТ харажатлари</v8:content>
+										</v8:item>
+									</Title>
+									<Width>16</Width>
+									<EditFormat>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>ЧЦ=15; ЧДЦ=2; ЧРД=,; ЧРГ=' '; ЧГ=3,0</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>ЧЦ=15; ЧДЦ=2; ЧРД=,; ЧРГ=' '; ЧГ=3,0</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>ЧЦ=15; ЧДЦ=2; ЧРД=,; ЧРГ=ъ ъ; ЧГ=3,0</v8:content>
+										</v8:item>
+									</EditFormat>
+									<MinValue xsi:type="xs:decimal">0</MinValue>
+									<ContextMenu name="РасходыУСНКонтекстноеМеню" id="487"/>
+									<ExtendedTooltip name="РасходыУСНExtendedTooltip" id="488"/>
+									<Events>
+										<Event name="OnChange">ПрочееРасходыУСНПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelField name="ВалютаРасходовУСН" id="683">
+									<DataPath>ВалютаРасходовУСН</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<Width>4</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ВалютаРасходовУСНКонтекстноеМеню" id="684"/>
+									<ExtendedTooltip name="ВалютаРасходовУСНРасширеннаяПодсказка" id="685"/>
+								</LabelField>
+								<InputField name="НДСУСН" id="492">
+									<DataPath>Объект.НДС_УСН</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>в т.ч. НДС</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>shu jumladan QQS</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>шу жумладан ҚҚС</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НДСУСНКонтекстноеМеню" id="493"/>
+									<ExtendedTooltip name="НДСУСНExtendedTooltip" id="494"/>
+									<Events>
+										<Event name="OnChange">ПрочееНДСУСНПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<LabelField name="ТекстРасходыУСН" id="495">
+							<DataPath>ТекстРасходыУСН</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Текст УСН</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>SST matni</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>ССТ матни</v8:content>
+								</v8:item>
+							</Title>
+							<TitleTextColor>style:FormBackColor</TitleTextColor>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>95</MaxWidth>
+							<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+							<ContextMenu name="ТекстРасходыУСНКонтекстноеМеню" id="496"/>
+							<ExtendedTooltip name="ТекстРасходыУСНРасширеннаяПодсказка" id="497"/>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаРаспределятьРасходУСН" id="640">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Распределять между УСН и ЕНВД</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SST va BDYS o'rtasida taqsimlash</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ССТ ва ҲДЙС орасида тақсимлаш</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>DontUse</ThroughAlign>
+					<ExtendedTooltip name="ГруппаРаспределятьРасходУСНРасширеннаяПодсказка" id="641"/>
+					<ChildItems>
+						<CheckBoxField name="РаспределятьРасходУСН" id="498">
+							<DataPath>Объект.РасходыЕНВД_УСН</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="РаспределятьРасходУСНКонтекстноеМеню" id="499"/>
+							<ExtendedTooltip name="РаспределятьРасходУСНExtendedTooltip" id="500"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСодержаниеУСН" id="720">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Содержание УСН</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>SST tarkibi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ССТ мазмуни</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<United>false</United>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСодержаниеУСНРасширеннаяПодсказка" id="721"/>
+					<ChildItems>
+						<InputField name="СодержаниеУСН" id="501">
+							<DataPath>Объект.Содержание_УСН</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<TitleHeight>2</TitleHeight>
+							<Width>95</Width>
+							<Height>2</Height>
+							<VerticalStretch>false</VerticalStretch>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="СодержаниеУСНКонтекстноеМеню" id="502"/>
+							<ExtendedTooltip name="СодержаниеУСНExtendedTooltip" id="503"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПодвал" id="225">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подвал</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Podval</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Подвал</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалExtendedTooltip" id="433"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСтатьяДДССчетУчета" id="851">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа статья ДДССчет учета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ДДССчет buxgalteriya hisobi guruhi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh PH moddasi Hisob schyoti</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа статья ДДССчет учета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>ДДССчет buxgalteriya hisobi guruhi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh PH moddasi Hisob schyoti</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтатьяДДССчетУчетаРасширеннаяПодсказка" id="852"/>
+					<ChildItems>
+						<InputField name="СтатьяДвиженияДенежныхСредств" id="644">
+							<DataPath>Объект.СтатьяДвиженияДенежныхСредств</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<ContextMenu name="СтатьяДвиженияДенежныхСредствКонтекстноеМеню" id="645"/>
+							<ExtendedTooltip name="СтатьяДвиженияДенежныхСредствРасширеннаяПодсказка" id="646"/>
+							<Events>
+								<Event name="OnChange">СтатьяДвиженияДенежныхСредствПриИзменении</Event>
+							</Events>
+						</InputField>
+						<LabelDecoration name="ДекорацияСчетУчетаПоДоговоруПодряда" id="853">
+							<Width>11</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>    Счет дебета:</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияСчетУчетаПоДоговоруПодрядаКонтекстноеМеню" id="854"/>
+							<ExtendedTooltip name="ДекорацияСчетУчетаПоДоговоруПодрядаРасширеннаяПодсказка" id="855"/>
+						</LabelDecoration>
+						<InputField name="СчетУчетаПоДоговоруПодряда" id="856">
+							<DataPath>Объект.СчетУчетаВыплатыЗарплаты</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Счет дебета2</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Debet schyoti2</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>дебит ҳисоби2</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>None</TitleLocation>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="СчетУчетаПоДоговоруПодрядаКонтекстноеМеню" id="857"/>
+							<ExtendedTooltip name="СчетУчетаПоДоговоруПодрядаРасширеннаяПодсказка" id="858"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаРеквизитыПечатнойФормы" id="688">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизиты печатной формы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Chop etish shakli rekvizitlari</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Печат ойнаси реквизитлари</v8:content>
+						</v8:item>
+					</Title>
+					<Width>1000</Width>
+					<Group>Vertical</Group>
+					<Behavior>Collapsible</Behavior>
+					<Collapsed>true</Collapsed>
+					<ControlRepresentation>Picture</ControlRepresentation>
+					<Representation>None</Representation>
+					<ExtendedTooltip name="ГруппаРеквизитыПечатнойФормыРасширеннаяПодсказка" id="689"/>
+					<ChildItems>
+						<InputField name="Выдать" id="217">
+							<DataPath>Объект.Выдать</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>84</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ВыдатьКонтекстноеМеню" id="218"/>
+							<ExtendedTooltip name="ВыдатьExtendedTooltip" id="434"/>
+							<Events>
+								<Event name="OnChange">ВыдатьПриИзменении</Event>
+								<Event name="StartChoice">ВыдатьНачалоВыбора</Event>
+								<Event name="ChoiceProcessing">ВыдатьОбработкаВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПоДокументу" id="223">
+							<DataPath>Объект.ПоДокументу</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>84</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="ПоДокументуКонтекстноеМеню" id="224"/>
+							<ExtendedTooltip name="ПоДокументуExtendedTooltip" id="435"/>
+							<Events>
+								<Event name="OnChange">ПоДокументуПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Основание" id="219">
+							<DataPath>Объект.Основание</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Содержание хозяйственной операции</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Xo'jalik amaliyoti tarkibi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Хўжалик операциялари мазмуни</v8:content>
+								</v8:item>
+							</ToolTip>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>84</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="ОснованиеКонтекстноеМеню" id="220"/>
+							<ExtendedTooltip name="ОснованиеExtendedTooltip" id="436"/>
+							<Events>
+								<Event name="OnChange">ОснованиеПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Приложение" id="221">
+							<DataPath>Объект.Приложение</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<Width>84</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ContextMenu name="ПриложениеКонтекстноеМеню" id="222"/>
+							<ExtendedTooltip name="ПриложениеExtendedTooltip" id="437"/>
+							<Events>
+								<Event name="OnChange">ПриложениеПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаКомментарий" id="443">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Izoh</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Изоҳ</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Representation>NormalSeparation</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ThroughAlign>Use</ThroughAlign>
+					<ExtendedTooltip name="ГруппаКомментарийРасширеннаяПодсказка" id="444"/>
+					<ChildItems>
+						<InputField name="Комментарий" id="228">
+							<DataPath>Объект.Комментарий</DataPath>
+							<TitleLocation>Left</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="КомментарийКонтекстноеМеню" id="229"/>
+							<ExtendedTooltip name="КомментарийExtendedTooltip" id="439"/>
+						</InputField>
+						<InputField name="Ответственный" id="226">
+							<DataPath>Объект.Ответственный</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="227"/>
+							<ExtendedTooltip name="ОтветственныйExtendedTooltip" id="438"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РасходныйКассовыйОрдер</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+				<Field>Объект.ВыплатаДепонентов.УдалитьПлатежнаяВедомость</Field>
+				<Field>Объект.ВыплатаЗаработнойПлаты.УдалитьВедомость</Field>
+				<Field>Объект.УдалитьПлатежнаяВедомость</Field>
+				<Field>Объект.УдалитьРучнаяНастройка_УСН</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.ВыплатаДепонентов">
+					<Column name="Отступ" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Отступ</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Otstup</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Чегирма</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Объект.ВыплатаЗаработнойПлаты">
+					<Column name="Отступ" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Отступ</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Otstup</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Чегирма</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Объект.РасшифровкаПлатежа">
+					<Column name="ДоговорКонтрагентаВалютаВзаиморасчетов" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Валюта</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Valyuta</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Валюта</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ДоговорКонтрагентаРасчетыВУсловныхЕдиницах" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Расчеты в условных единицах по договору</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Shartnoma bo‘yicha shartli birliklarda hisob-kitoblar</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Шартнома бўйича анъанавий бирликларда ҳисоб-китоблар</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="НадписьВалюта" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вал.</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Val.</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Вал.</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>5</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="НадписьКурс" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Курс</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Kurs</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Kurs</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>5</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="НадписьСумма" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сумма</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Miqdor</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Сумма</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>5</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="Отступ" id="6">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Отступ</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content>Otstup</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content>Чегирма</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВалютаРегламентированногоУчета" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта регламентированного учета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tartibga solingan buxgalteriya valyutasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тартибга солинадиган бухгалтерия валютаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОплатаВВалюте" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оплата в валюте</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Valyutada to'lov</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Валютада тўлов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КратностьДокумента" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кратность документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat nisbati</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Hujjatning ko'pligi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КурсДокумента" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat kursi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Hujjat kursi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>4</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПроверятьСоответствиеСуммыДокументаИВедомости" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять соответствие суммы документа и ведомости</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat va jadval miqdorini mosligini tekshirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳужжат ва баёнот суммасининг мослигини текширинг</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьУчетПоРаботникам" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверять соответствие суммы документа и ведомости</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat va jadval miqdorini mosligini tekshirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳужжат ва баёнот суммасининг мослигини текширинг</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЕстьРасчетыВУсловныхЕдиницах" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Есть расчеты в условных единицах</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shartli birliklarda hisob-kitoblar bor</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Shartli birliklarda hisob-kitoblar mavjud</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СвойстваПлатежа" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Свойства платежа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov xususiyatlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов хусусиятлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="МассивСчетовИнкассации" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Массив счетов инкассации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Inkasatsiya schyotlari massivi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Инкассация ҳисоблари массиви</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПрименениеУСНДоходы" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применение УСН доходы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>SST daromadlarni qo'llash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ССТ даромадларини қўллаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПрименениеУСН" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применение УСН</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>SST qoʻllash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ССТ қўллаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УчетЗарплатыИКадровВоВнешнейПрограмме" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учет зарплаты и кадров во внешней программе</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Maosh va kadrlarni tashqi dasturda hisobga olish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Tashqi dasturda ish haqi va xodimlarni hisobga olish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВедетсяУчетРасчетовПоЗарплатеСводно" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ведется учет расчетов по зарплате сводно</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ish haqi boʻyicha hisob kengaytirilgan tarzda yuritiladi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Йиғилган иш ҳақини ҳисобга киритиш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИтогоВсегоНДС" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>НДС (в т.ч.)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>QQS (shu jumladan)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ҚҚС (шу жумладан)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИтогоСуммаПлатежа" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма платежа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov miqdori</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов суммаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьФорматОбменаЗУП25" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать формат обмена ЗУП25</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>IHKB25 almashinuv formatidan foydalanish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ЗУП25 almashish formatidan foydalaning</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущаяДатаДокумента" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предыдущая дата документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjatning oldingi sanasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Олдинги ҳужжат санаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>DateTime</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьФорматОбменаЗУП30" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать формат обмена ЗУП30</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>IHKB30 almashinuv formati foydalanish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ЗУП30 almashish formatidan foydalaning</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПлательщикЕНВД" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Плательщик ЕНВД</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>BDYS toʻlovchisi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ҲДЙС тўловчи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстРасходыУСН" id="27">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>200</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ПрименяетсяУСНДоходыМинусРасходы</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="СостояниеДокумента" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние документа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hujjat holati</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳужжат ҳолати</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НадписьРеквизитыПлатежейВБюджет" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты платежей в бюджет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Byudjetga to'lovlar rekvizitlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бюджетга тўлов реквизитлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="НалоговыйПериодСтрока" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Налоговый период строка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliq davri qator</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Солиқ даври қатори</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокНалоговыйПериод" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок налоговый период</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Sarlavha soliq davri</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sarlavha soliq davri</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.УчетЗарплатыИКадровСредствамиБухгалтерии</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ИспользоватьНачислениеЗарплаты" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать начисление зарплаты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ish haqi hisoblashdan foydalanish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодСобытияКалендаря" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Период события календаря</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ta</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тадбирлар даври календари</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПравилоУплатыНалогов" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Правило уплаты налогов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliqlar toʻlash qoidasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Солиқ тўлаш қоидалари</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Патенты</v8:Type>
+				<v8:Type>cfg:CatalogRef.ПравилаПредставленияОтчетовУплатыНалогов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="НастройкиУсловногоОформления" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки условного оформления</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shartli formatlash sozlamalari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Шартли кўриниш созламалари</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ПорядокОтраженияБУЗаполнен" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порядок отражения в БУ заполнен</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>BHda aks ettirish tartibi to'ldirilgan</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>БҲ акс эттириш тартиби тўлдирилган</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПорядокОтраженияБУ" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отражение в БУ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>BHda aks ettirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>БҲда акс эттириш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидНалога" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид налога</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliq turi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Солиқ тури</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыНалогов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПользовательУправляетСчетамиУчета" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пользователь управляет счетами учета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Foydalanuvchi hisob schyotlariga boshqaradi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Фойдаланувчи бухгалтерия ҳисобларини бошқаради</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВалютаРасходовУСН" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Valyuta</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Валюта</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ПрименяетсяУСНДоходыМинусРасходы</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="Новости" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новости</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangiliklar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Янгиликлар</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="РеквизитыОрганизацииСсылка" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты организации ссылка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashkilot rekvizitlari havola</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ташкилот реквизитлари ҳаволаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8ui:FormattedString</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьНесколькоБанковскихСчетовОрганизации" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать несколько банковских счетов организации</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashkilotning bir nechta bank hisob raqamlaridan foydalanish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОсновнойБанковскийСчетОрганизацииЗаполнен" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основной банковский счет организации заполнен</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashkilotning asosiy bank hisobi to'ldirilgan</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ташкилотнинг асосий банк ҳисоби тўлган</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПредлагатьНовыйДоговор" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Предлагать новый договор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangi shartnomani taklif qilish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Янги шартнома таклиф қилиш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВестиУчетПоДоговорам" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вести учет по договорам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shartnomalar bo'yicha hisobni yuritish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Шартномалар ҳисобини киритиш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаДоговорКонтрагента" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Договор</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shartnoma</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Шартнома</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ДоговорыКонтрагентов</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ВестиУчетПоДоговорам</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаДоговорКонтрагентаВалютаВзаиморасчетов" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта взаиморасчетов договора контрагента</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontragent shartnomasi o‘zaro hisob-kitob valyutasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Контрагент келишуви бўйича ҳисоб-китоб валютаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаРасходыУСН" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расходы УСН</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>SST xarajatlari</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ССТ харажатлари</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ПрименяетсяУСНДоходыМинусРасходы</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаКратностьВзаиморасчетов" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расшифровка платежа кратность взаиморасчетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lovni tushuntirish o‘zaro hisob-kitoblar nisbati</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ўзаро ҳисоб-китоблар ўлчов сони тўлов расшифрофкаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьВалютныйУчет</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаКурсВзаиморасчетов" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Курс расчетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisoblar kursi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Hisoblash kursi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>4</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьВалютныйУчет</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСделка" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расшифровка платежа сделка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lovni tafsiloti bitim</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Битим тўлови расшифрофкаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.УправлениеЗачетомАвансовПогашениемЗадолженности</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСпособПогашенияЗадолженности" id="56">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Погашение задолженности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qarzini qoplash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қарзни тўлаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.СпособыПогашенияЗадолженности</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.УправлениеЗачетомАвансовПогашениемЗадолженности</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСтавкаНДС" id="57">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ставка НДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>QQS stavkasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ҚҚС ставкаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.СтавкиНДС</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользуетсяНДФЛИП</Item>
+				<Item>FunctionalOption.ИспользуетсяОСНО</Item>
+				<Item>FunctionalOption.ОсуществляетсяЗакупкаТоваровУслугДляКомитентов</Item>
+				<Item>FunctionalOption.ОсуществляетсяРеализацияТоваровУслугКомитентов</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСтатьяДвиженияДенежныхСредств" id="58">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья ДДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>PO moddasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ПВҲ моддаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтатьиДвиженияДенежныхСредств</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьСтатьиДвиженияДенежныхСредств</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСуммаВзаиморасчетов" id="59">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма расчетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob-kitoblar miqdori</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳисоб китоблар суммаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьВалютныйУчет</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСуммаНДС" id="60">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма НДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>QQS miqdori</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ҚҚС суммаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользуетсяНДФЛИП</Item>
+				<Item>FunctionalOption.ИспользуетсяОСНО</Item>
+				<Item>FunctionalOption.ОсуществляетсяЗакупкаТоваровУслугДляКомитентов</Item>
+				<Item>FunctionalOption.ОсуществляетсяРеализацияТоваровУслугКомитентов</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСуммаПлатежа" id="61">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма платежа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov miqdori</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов суммаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>15</v8:Digits>
+					<v8:FractionDigits>2</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСчетНаОплату" id="62">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет на оплату</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov hisob-varaqasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов ҳисоби</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.СчетНаОплатуПоставщика</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСчетУчетаРасчетовПоАвансам" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет авансов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Avanslar hisobi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Аванс ҳисоби</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаСчетУчетаРасчетовСКонтрагентом" id="64">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Счет расчетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob-kitoblar schyoti</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳисобга олиш счети</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfAccountsRef.Хозрасчетный</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаВидПлатежаПоКредитамЗаймам" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид платежа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov turi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов тури</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВидыПлатежейПоКредитамЗаймам</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасшифровкаПлатежаРаспределятьРасходыУСН" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Распределять между УСН и ЕНВД</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>SST va BDYS o'rtasida taqsimlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ССТ ва ҲДЙС орасида тақсимлаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ПрименяетсяУСНДоходыМинусРасходы</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="НадписьСуммаДокумента" id="67">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Miqdor</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Сумма</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыплатаЗаработнойПлатыВедомость" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ведомость</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qaydnoma</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайднома</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ВедомостьНаВыплатуЗарплаты</v8:Type>
+				<v8:Type>cfg:DocumentRef.ВедомостьНаВыплатуЗарплатыВКассу</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ВыплатаДепонентовВедомость" id="69">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ведомость</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qaydnoma</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайднома</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DocumentRef.ВедомостьНаВыплатуЗарплаты</v8:Type>
+				<v8:Type>cfg:DocumentRef.ВедомостьНаВыплатуЗарплатыВКассу</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ДокументОснование" id="70">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основание</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Asos</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Асос</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПериодВедомостиСтрокой" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Месяц начисления</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisoblash oyi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ҳисоблаш ойи</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>15</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="СпособВыплатыЧислом" id="72">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид выплаты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov turi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов тури</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ИспользоватьКассы" id="73">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать кассы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kassalarni ishlatish</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="РасчетЗарплатыВИностраннойВалюте" id="74">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет зарплаты в иностранной валюте</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Chet el valyutasida ish haqi hisoblash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Чет эл валютасида иш ҳақи тўлаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="НапечататьЧек" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Напечатать чек</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Chek chop etish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Чекни чиқариш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Напечатать чек</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Chek chop etish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Чекни чиқариш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ПодключаемоеОборудованиеФискальныйРегистратор16</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="12" y="2"/>
+			</Picture>
+			<Action>НапечататьЧекВыполнить</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.ИспользоватьФискальныйРегистратор</Item>
+			</FunctionalOptions>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПрочиеПлатежиВБюджет" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочие платежи в бюджет...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Byudjetga boshqa to'lovlar...</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бюджетга бошқа тўловлар…</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочие платежи в бюджет</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Budjetga boshqa to'lovlar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Бюджетга бошқа тўловлар</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПрочиеПлатежиВБюджет</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="РеестрУплатыНДФЛ" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реестр уплаты НДФЛ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JSHDS to'lash reestri</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ЖСОДС тўловлари реэстри</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реестр уплаты НДФЛ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JSHDS to'lash reestri</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ЖСОДС тўловлари реэстри</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РеестрУплатыНДФЛ</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.УчетЗарплатыИКадровСредствамиБухгалтерии</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПоказатьКонтекстныеНовости" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Новости</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangiliklar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Янгиликлар</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список контекстных новостей</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kontekstli yangiliklar roʻyxati</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Контекстли янгиликлар рўйхати</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+				<xr:Value name="Role.АдминистраторСистемы">true</xr:Value>
+				<xr:Value name="Role.ПолныеПрава">true</xr:Value>
+				<xr:Value name="Role.ЧтениеНовостей">true</xr:Value>
+			</Use>
+			<Action>ПоказатьКонтекстныеНовости</Action>
+			<FunctionalOptions>
+				<Item>FunctionalOption.РазрешенаРаботаСНовостями</Item>
+			</FunctionalOptions>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="РаспределитьЗП" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Распределить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Taqqoslash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тақсимлаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Распределить ЗП</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>IH taqsimlash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>ИҲ ни тақсимлаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаспределитьЗП</Action>
+		</Command>
+		<Command name="ЗаполнитьРаспределениеЗП" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить распределение ЗП</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>IH taqsimotini to'ldirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ish haqi taqsimotini to'ldiring</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьРаспределениеЗП</Action>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

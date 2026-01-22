@@ -1,0 +1,1808 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Контроль безопасности обмена с банком</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>Bank bilan almashinuvi xavfsizligini nazorat qilish</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>Bank bilan almashinuv xavfsizligini nazorat qilish</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаПроверка" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tekshirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Текширув</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаПроверкаРасширеннаяПодсказка" id="35"/>
+			<ChildItems>
+				<Page name="ГруппаПроверкаПоКнопке" id="97">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка по кнопке</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tugma boʻyicha tekshirish</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Тугма орқали текширинг</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаПроверкаПоКнопкеРасширеннаяПодсказка" id="98"/>
+					<ChildItems>
+						<PictureDecoration name="КартинкаВосклицательныйЗнак" id="99">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Восклицательный знак</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Undov belgisi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ундов белгиси</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.СообщениеОПроверке</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="КартинкаВосклицательныйЗнакКонтекстноеМеню" id="100"/>
+							<ExtendedTooltip name="КартинкаВосклицательныйЗнакРасширеннаяПодсказка" id="101"/>
+						</PictureDecoration>
+						<UsualGroup name="ГруппаИнструкцияПроверкаПоКнопке" id="3">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Проверка по кнопке</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tugma boʻyicha tekshirish</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Тугма орқали текширинг</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаИнструкцияПроверкаПоКнопкеРасширеннаяПодсказка" id="4"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияИнструкцияПроверкаПоКнопке1" id="86">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Файл выгружен на компьютер.
+Оставьте окно открытым до загрузки файла в Клиент банка</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияИнструкцияПроверкаПоКнопке1КонтекстноеМеню" id="87"/>
+									<ExtendedTooltip name="ДекорацияИнструкцияПроверкаПоКнопке1РасширеннаяПодсказка" id="88"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияИнструкцияПроверкаПоКнопке3" id="275">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Убедитесь, что компьютер защищен свежей версией антивирусной программы,
+распознающей вирусы, подменяющие реквизиты в платежных поручениях.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияИнструкцияПроверкаПоКнопке3КонтекстноеМеню" id="276"/>
+									<ExtendedTooltip name="ДекорацияИнструкцияПроверкаПоКнопке3РасширеннаяПодсказка" id="277"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаИнструкцияПроверкаПоКнопке2" id="105">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа инструкция проверка по кнопке2</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh ko'rsatma tugma2 orqali tekshirish</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Тугма2 орали ёриқномани текшириш гуруҳи</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИнструкцияПроверкаПоКнопке2РасширеннаяПодсказка" id="106"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияИнструкцияПроверкаПоКнопке2" id="102">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>1. Загрузите файл в Клиент банка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>
+1. Mijoz-bankdan faylni yuklash</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>1. Мижоз-банкдан файлни юклаш</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияПроверкаПоКнопке2КонтекстноеМеню" id="103"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияПроверкаПоКнопке2РасширеннаяПодсказка" id="104"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияИнструкцияПроверкаПоКнопке5" id="174">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>2. Выполните проверку</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>
+2. Tekshirish</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>2. Текшириш</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияПроверкаПоКнопке5КонтекстноеМеню" id="175"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияПроверкаПоКнопке5РасширеннаяПодсказка" id="176"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаДиректБанкПроверкаПоКнопке" id="210">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Директ-банк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Direkt-bank</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДиректБанкПроверкаПоКнопкеРасширеннаяПодсказка" id="211"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияДиректБанкПроверкаПоКнопке1" id="212">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Директ-банк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Direkt-bank</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ЭмблемаДиректБанкМаленькая</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияДиректБанкПроверкаПоКнопке1КонтекстноеМеню" id="213"/>
+											<ExtendedTooltip name="ДекорацияДиректБанкПроверкаПоКнопке1РасширеннаяПодсказка" id="214"/>
+										</PictureDecoration>
+										<UsualGroup name="ГруппаДиректБанкТекстПроверкаПоКнопке" id="215">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаДиректБанкТекстПроверкаПоКнопкеРасширеннаяПодсказка" id="216"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияДиректБанкПроверкаПоКнопке2" id="217">
+													<TextColor>style:BorderColor</TextColor>
+													<Font ref="style:NormalTextFont" height="18" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>1С:ДиректБанк -
+безопасная связь с банком!</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкПроверкаПоКнопке2КонтекстноеМеню" id="218"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкПроверкаПоКнопке2РасширеннаяПодсказка" id="219"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияДиректБанкПроверкаПоКнопке3" id="220">
+													<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;link  https://portal.1c.ru/applications/44/&gt;Подробнее&lt;/&gt;</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+Batafsil</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Кўпроқ</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкПроверкаПоКнопке3КонтекстноеМеню" id="221"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкПроверкаПоКнопке3РасширеннаяПодсказка" id="222"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПроверкаВыполняется" id="117">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка выполняется</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tekshiruv bajarilmoqda</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Текширув давом этмоқда</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаПроверкаВыполняетсяРасширеннаяПодсказка" id="118"/>
+					<ChildItems>
+						<PictureDecoration name="КартинкаПроверкаВыполняется" id="126">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Проверка выполняется</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tekshiruv bajarilmoqda</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Текширув давом этмоқда</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.СообщениеОПроверке</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="КартинкаПроверкаВыполняетсяКонтекстноеМеню" id="127"/>
+							<ExtendedTooltip name="КартинкаПроверкаВыполняетсяРасширеннаяПодсказка" id="128"/>
+						</PictureDecoration>
+						<UsualGroup name="ГруппаПроверкаВыполняетсяСообщение" id="129">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Текст сообщения</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Xabar matni</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Хабар матни</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПроверкаВыполняетсяСообщениеРасширеннаяПодсказка" id="130"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияПроверкаВыполняетсяТекстСообщения1" id="131">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Файл выгружен на компьютер.
+Обязательно проверьте правильность платежных реквизитов в системе Клиент банка.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаВыполняетсяТекстСообщения1КонтекстноеМеню" id="132"/>
+									<ExtendedTooltip name="ДекорацияПроверкаВыполняетсяТекстСообщения1РасширеннаяПодсказка" id="133"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияПроверкаВыполняетсяТекстСообщения4" id="272">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Убедитесь, что компьютер защищен свежей версией антивирусной программы,
+распознающей вирусы, подменяющие реквизиты в платежных поручениях.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаВыполняетсяТекстСообщения4КонтекстноеМеню" id="273"/>
+									<ExtendedTooltip name="ДекорацияПроверкаВыполняетсяТекстСообщения4РасширеннаяПодсказка" id="274"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияПроверкаВыполняетсяТекстСообщения2" id="134">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:ЦветШрифтаСеройПодсказки</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При передаче файла в Клиент банка вирус может подменить
+платежные реквизиты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Faylni bank mijoziga o'tkazishda virus to'lov ma'lumotlarini almashtirishi mumkin</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Файлни банк мижозига ўтказишда вирус тўлов маълумотларини алмаштириши мумкин</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаВыполняетсяТекстСообщения2КонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="ДекорацияПроверкаВыполняетсяТекстСообщения2РасширеннаяПодсказка" id="136"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаИнструкцияУспешноОтступ1" id="121">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Инструкция (успешно) - отступ</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Ko'rsatma (muvaffaqiyatli) - oraliq</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ko'rsatma (muvaffaqiyatli) - chekinish</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИнструкцияУспешноОтступ1РасширеннаяПодсказка" id="122"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияИнструкцияПроверкаУспешна2" id="123">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Оставьте окно открытым до загрузки в Клиент банка</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Bank mijoziga yuklanguncha oynani ochiq qoldiring</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Мижоз банкига юкланмагунча ойнани очиқ қолдиринг</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияПроверкаУспешна2КонтекстноеМеню" id="124"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияПроверкаУспешна2РасширеннаяПодсказка" id="125"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияПроверкаВыполняетсяТекстСообщения3" id="180">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>После закрытия этого окна файл будет удален</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Ushbu oyna yopilgandan so‘ng fayl o‘chiriladi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Ушбу ойнани ёпгандан сўнг файл ўчирилади.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаВыполняетсяТекстСообщения3КонтекстноеМеню" id="181"/>
+									<ExtendedTooltip name="ДекорацияПроверкаВыполняетсяТекстСообщения3РасширеннаяПодсказка" id="182"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаДиректБанкПроверкаВыполняется" id="223">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Директ-банк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Direkt-bank</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДиректБанкПроверкаВыполняетсяРасширеннаяПодсказка" id="224"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияДиректБанкПроверкаВыполняется1" id="225">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Директ-банк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Direkt-bank</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ЭмблемаДиректБанкМаленькая</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияДиректБанкПроверкаВыполняется1КонтекстноеМеню" id="226"/>
+											<ExtendedTooltip name="ДекорацияДиректБанкПроверкаВыполняется1РасширеннаяПодсказка" id="227"/>
+										</PictureDecoration>
+										<UsualGroup name="ГруппаДиректБанкТекстПроверкаВыполняется" id="228">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаДиректБанкТекстПроверкаВыполняетсяРасширеннаяПодсказка" id="229"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияДиректБанкПроверкаВыполняется2" id="230">
+													<TextColor>style:BorderColor</TextColor>
+													<Font ref="style:NormalTextFont" height="18" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>1С:ДиректБанк -
+безопасная связь с банком!</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкПроверкаВыполняется2КонтекстноеМеню" id="231"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкПроверкаВыполняется2РасширеннаяПодсказка" id="232"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияДиректБанкПроверкаВыполняется3" id="233">
+													<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;link  https://portal.1c.ru/applications/44/&gt;Подробнее&lt;/&gt;</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+Batafsil</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Кўпроқ</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкПроверкаВыполняется3КонтекстноеМеню" id="234"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкПроверкаВыполняется3РасширеннаяПодсказка" id="235"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПроверкаУспешна" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка успешна</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tekshiruv muvaffaqiyatli</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Муваффақиятли текширув</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаПроверкаУспешнаРасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<PictureDecoration name="КартинкаПроверкаУспешна" id="137">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Проверка успешна</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Tekshiruv muvaffaqiyatli</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Муваффақиятли текширув</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.СообщениеОПроверке</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="КартинкаПроверкаУспешнаКонтекстноеМеню" id="138"/>
+							<ExtendedTooltip name="КартинкаПроверкаУспешнаРасширеннаяПодсказка" id="139"/>
+						</PictureDecoration>
+						<UsualGroup name="ГруппаПроверкаУспешнаСообщение" id="115">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Инструкция (успешно) сообще</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ko'rsatma (muvaffaqiyatli) e'lan qildi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Ko'rsatma (muvaffaqiyatli) xabari</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа проверка успешна сообщение</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh tekshirish muvaffaqiyatli xabar</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Tasdiqlash muvaffaqiyatli xabari guruhi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПроверкаУспешнаСообщениеРасширеннаяПодсказка" id="116"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияПроверкаУспешнаТекстСообщения1" id="140">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Файл на компьютере совпадает с данными программы</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kompyuterdagi fayl dastur ma'lumotlari bilan mos keladi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Kompyuterdagi fayl dastur ma'lumotlariga mos keladi</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаУспешнаТекстСообщения1КонтекстноеМеню" id="141"/>
+									<ExtendedTooltip name="ДекорацияПроверкаУспешнаТекстСообщения1РасширеннаяПодсказка" id="142"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияПроверкаУспешнаТекстСообщения2" id="143">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:ЦветШрифтаСеройПодсказки</TextColor>
+									<ContextMenu name="ДекорацияПроверкаУспешнаТекстСообщения2КонтекстноеМеню" id="144"/>
+									<ExtendedTooltip name="ДекорацияПроверкаУспешнаТекстСообщения2РасширеннаяПодсказка" id="145"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаДиректБанкПроверкаУспешна" id="236">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Директ-банк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Direkt-bank</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДиректБанкПроверкаУспешнаРасширеннаяПодсказка" id="237"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияДиректБанкПроверкаУспешна1" id="238">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Директ-банк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Direkt-bank</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ЭмблемаДиректБанкМаленькая</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияДиректБанкПроверкаУспешна1КонтекстноеМеню" id="239"/>
+											<ExtendedTooltip name="ДекорацияДиректБанкПроверкаУспешна1РасширеннаяПодсказка" id="240"/>
+										</PictureDecoration>
+										<UsualGroup name="ГруппаДиректБанкТекстПроверкаУспешна" id="241">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаДиректБанкТекстПроверкаУспешнаРасширеннаяПодсказка" id="242"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияДиректБанкПроверкаУспешна2" id="243">
+													<TextColor>style:BorderColor</TextColor>
+													<Font ref="style:NormalTextFont" height="18" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>1С:ДиректБанк -
+безопасная связь с банком!</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкПроверкаУспешна2КонтекстноеМеню" id="244"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкПроверкаУспешна2РасширеннаяПодсказка" id="245"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияДиректБанкПроверкаУспешна3" id="246">
+													<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;link  https://portal.1c.ru/applications/44/&gt;Подробнее&lt;/&gt;</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+Batafsil</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Кўпроқ</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкПроверкаУспешна3КонтекстноеМеню" id="247"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкПроверкаУспешна3РасширеннаяПодсказка" id="248"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаФайлИзменен" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Файл изменен</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Fayl o'zgartirildi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Fayl o'zgartirildi</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаФайлИзмененРасширеннаяПодсказка" id="37"/>
+					<ChildItems>
+						<UsualGroup name="Группа3" id="203">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="204"/>
+							<ChildItems>
+								<PictureDecoration name="КартинкаФайлИзменен" id="146">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Файл изменен</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Fayl o'zgartirildi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Fayl o'zgartirildi</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.ПроверкаНеУспешна</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="КартинкаФайлИзмененКонтекстноеМеню" id="147"/>
+									<ExtendedTooltip name="КартинкаФайлИзмененРасширеннаяПодсказка" id="148"/>
+								</PictureDecoration>
+								<UsualGroup name="ГруппаФайлИзмененСообщение" id="149">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Файл изменен</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Fayl o'zgartirildi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Fayl o'zgartirildi</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаФайлИзмененСообщениеРасширеннаяПодсказка" id="150"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияИнструкцияФайлИзменен4" id="151">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<TextColor>style:ЦветШрифтаОшибки</TextColor>
+											<Font ref="style:NormalTextFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Содержимое файла на компьютере не совпадает с данными программы</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Kompyuterdagi fayl tarkibi dastur ma'lumotlari bilan mos kelmaydi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Компютердаги файлнинг мазмуни дастур маълумотларига мос келмайди</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияФайлИзменен4КонтекстноеМеню" id="152"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияФайлИзменен4РасширеннаяПодсказка" id="153"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияИнструкцияФайлИзменен5" id="154">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<TextColor>style:ЦветШрифтаОшибки</TextColor>
+											<Font ref="style:NormalTextFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Платежные реквизиты могли быть подменены вирусом</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>To'lov rekvizitlari virus tomonidan almashtirilgan bo‘lishi mumkin</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Тўлов реквизитлари вирус томонидан сохталаштирилган бўлиши мумкин</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияФайлИзменен5КонтекстноеМеню" id="155"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияФайлИзменен5РасширеннаяПодсказка" id="156"/>
+										</LabelDecoration>
+										<UsualGroup name="ГруппаФайлИзмененИнструкция" id="157">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Инструкция при изменении файла</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Fayl o'zgarganda ko'rsatma</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Faylni o'zgartirish bo'yicha ko'rsatmalar</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Vertical</Group>
+											<Representation>NormalSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаФайлИзмененИнструкцияРасширеннаяПодсказка" id="158"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияИнструкцияФайлИзменен1" id="40">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>1. Проверьте загруженные документы в Клиент банке и удалите подмененные</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+1. Mijoz-bankdan yuklangan hujjatlarni tekshiring va o'zgartirilganlarini o'chiring</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>1. Мижоз-банкдан юкланган ҳужжатларни текширинг ва ўзгартирилганларини ўчиринг</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияИнструкцияФайлИзменен1КонтекстноеМеню" id="41"/>
+													<ExtendedTooltip name="ДекорацияИнструкцияФайлИзменен1РасширеннаяПодсказка" id="42"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияИнструкцияФайлИзменен2" id="43">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>2. Проверьте компьютер антивирусной программой</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+2. Kompyuterning antivirus dasturini tekshiring.</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>2. Компютернинг антивирус дастурини текширинг.</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияИнструкцияФайлИзменен2КонтекстноеМеню" id="44"/>
+													<ExtendedTooltip name="ДекорацияИнструкцияФайлИзменен2РасширеннаяПодсказка" id="45"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияИнструкцияФайлИзменен3" id="46">
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>3. Выгрузите файл заново</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+3. Faylni qayta yuklang</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>3. Файлни қайта юкланг</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияИнструкцияФайлИзменен3КонтекстноеМеню" id="47"/>
+													<ExtendedTooltip name="ДекорацияИнструкцияФайлИзменен3РасширеннаяПодсказка" id="48"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаФайл" id="267">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа файл</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh fayl</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Fayl guruhi</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа файл</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh fayl</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Fayl guruhi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаФайлРасширеннаяПодсказка" id="268"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияИнструкцияФайлИзмененТекстСообщения6" id="177">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Измененный вирусом файл удален с диска для безопасности</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Virus o'zgartirgan fayl xavfsizlik uchun diskdan olib tashlandi</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Virus tomonidan o'zgartirilgan fayl xavfsizlik uchun diskdan o'chirildi</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияИнструкцияФайлИзмененТекстСообщения6КонтекстноеМеню" id="178"/>
+													<ExtendedTooltip name="ДекорацияИнструкцияФайлИзмененТекстСообщения6РасширеннаяПодсказка" id="179"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияИнструкцияФайлИзмененТекстСообщения7" id="269">
+													<AutoMaxWidth>false</AutoMaxWidth>
+													<MaxWidth>60</MaxWidth>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Вы можете посмотреть &lt;link ОткрытьИзмененныйФайл&gt;текст удаленного файла&lt;/&gt; и сохранить его для дальнейшего анализа&lt;link ОткрытьИзмененныйФайл&gt;&lt;/&gt;</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+Siz o'chirilgan fayl matnini ko'rishingiz va keyingi tahlil uchun saqlashingiz mumkin</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Сиз ўчирилган файл матнини кўришингиз ва кейинги таҳлил учун сақлашингиз мумкин</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияИнструкцияФайлИзмененТекстСообщения7КонтекстноеМеню" id="270"/>
+													<ExtendedTooltip name="ДекорацияИнструкцияФайлИзмененТекстСообщения7РасширеннаяПодсказка" id="271"/>
+													<Events>
+														<Event name="URLProcessing">ДекорацияИнструкцияФайлИзмененТекстСообщения7ОбработкаНавигационнойСсылки</Event>
+													</Events>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаЗагруженнаяВыпискаПроверенаФайлИзменен" id="186">
+											<Visible>false</Visible>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Загруженная выписка проверена</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Yuklangan chiqim tekshirildi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Yuklangan ko'chirma tekshirildi</v8:content>
+												</v8:item>
+											</Title>
+											<Representation>NormalSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаЗагруженнаяВыпискаПроверенаФайлИзмененРасширеннаяПодсказка" id="187"/>
+											<ChildItems>
+												<CheckBoxField name="ЗагруженнаяВыпискаПроверенаФайлИзменен" id="183">
+													<DataPath>ЗагруженнаяВыпискаПроверена</DataPath>
+													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ЗагруженнаяВыпискаПроверенаФайлИзмененКонтекстноеМеню" id="184"/>
+													<ExtendedTooltip name="ЗагруженнаяВыпискаПроверенаФайлИзмененРасширеннаяПодсказка" id="185"/>
+													<Events>
+														<Event name="OnChange">ЗагруженнаяВыпискаПроверенаПриИзменении</Event>
+													</Events>
+												</CheckBoxField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаДиректБанкФайлИзменен" id="190">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Директ-банк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Direkt-bank</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+												</v8:item>
+											</Title>
+											<Group>Horizontal</Group>
+											<Representation>NormalSeparation</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаДиректБанкФайлИзмененРасширеннаяПодсказка" id="191"/>
+											<ChildItems>
+												<PictureDecoration name="ДекорацияДиректБанкФайлИзменен1" id="192">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Директ-банк</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Direkt-bank</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+														</v8:item>
+													</Title>
+													<Picture>
+														<xr:Ref>CommonPicture.ЭмблемаДиректБанкМаленькая</xr:Ref>
+														<xr:LoadTransparent>true</xr:LoadTransparent>
+													</Picture>
+													<FileDragMode>AsFile</FileDragMode>
+													<ContextMenu name="ДекорацияДиректБанкФайлИзменен1КонтекстноеМеню" id="193"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкФайлИзменен1РасширеннаяПодсказка" id="194"/>
+												</PictureDecoration>
+												<UsualGroup name="ГруппаДиректБанкТекстФайлИзменен" id="198">
+													<Group>Vertical</Group>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаДиректБанкТекстФайлИзмененРасширеннаяПодсказка" id="199"/>
+													<ChildItems>
+														<LabelDecoration name="ДекорацияДиректБанкФайлИзменен2" id="195">
+															<TextColor>style:BorderColor</TextColor>
+															<Font ref="style:NormalTextFont" height="18" kind="StyleItem"/>
+															<Title formatted="false">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>1С:ДиректБанк -
+безопасная связь с банком!</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ДекорацияДиректБанкФайлИзменен2КонтекстноеМеню" id="196"/>
+															<ExtendedTooltip name="ДекорацияДиректБанкФайлИзменен2РасширеннаяПодсказка" id="197"/>
+														</LabelDecoration>
+														<LabelDecoration name="ДекорацияДиректБанкФайлИзменен3" id="200">
+															<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+															<Title formatted="true">
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>&lt;link  https://portal.1c.ru/applications/44/&gt;Подробнее&lt;/&gt;</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>
+Batafsil</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>уз</v8:lang>
+																	<v8:content>Кўпроқ</v8:content>
+																</v8:item>
+															</Title>
+															<ContextMenu name="ДекорацияДиректБанкФайлИзменен3КонтекстноеМеню" id="201"/>
+															<ExtendedTooltip name="ДекорацияДиректБанкФайлИзменен3РасширеннаяПодсказка" id="202"/>
+														</LabelDecoration>
+													</ChildItems>
+												</UsualGroup>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаФайлУдален" id="38">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Файл удален</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Fayl o'chirildi</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Fayl oʻchirildi</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаФайлУдаленРасширеннаяПодсказка" id="39"/>
+					<ChildItems>
+						<PictureDecoration name="КартинкаФайлУдален" id="159">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Файл удален</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Fayl o'chirildi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Fayl oʻchirildi</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>CommonPicture.ПроверкаНеУспешна</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="КартинкаФайлУдаленКонтекстноеМеню" id="160"/>
+							<ExtendedTooltip name="КартинкаФайлУдаленРасширеннаяПодсказка" id="161"/>
+						</PictureDecoration>
+						<UsualGroup name="ГруппаФайлУдаленСообщение" id="162">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Файл удален</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Fayl o'chirildi</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>уз</v8:lang>
+									<v8:content>Fayl oʻchirildi</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаФайлУдаленСообщениеРасширеннаяПодсказка" id="163"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияПроверкаУспешнаТекстСообщения5" id="164">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:ЦветШрифтаОшибки</TextColor>
+									<Font ref="style:NormalTextFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Файл на компьютере был удален</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Kompyuterdagi fayl o‘chirib yuborildi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Kompyuterdagi fayl o'chirildi</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаУспешнаТекстСообщения5КонтекстноеМеню" id="165"/>
+									<ExtendedTooltip name="ДекорацияПроверкаУспешнаТекстСообщения5РасширеннаяПодсказка" id="166"/>
+								</LabelDecoration>
+								<LabelDecoration name="ДекорацияПроверкаУспешнаТекстСообщения6" id="167">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<TextColor>style:ЦветШрифтаОшибки</TextColor>
+									<Font ref="style:NormalTextFont" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Платежные реквизиты могли быть подменены вирусом</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>To'lov rekvizitlari virus tomonidan almashtirilgan bo‘lishi mumkin</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Тўлов реквизитлари вирус томонидан сохталаштирилган бўлиши мумкин</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПроверкаУспешнаТекстСообщения6КонтекстноеМеню" id="168"/>
+									<ExtendedTooltip name="ДекорацияПроверкаУспешнаТекстСообщения6РасширеннаяПодсказка" id="169"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаФайлУдаленИнструкция" id="170">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Инструкция при удалении файла</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Faylni oʻchirish bo'yicha ko'rsatma</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Faylni o'chirish bo'yicha ko'rsatmalar</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаФайлУдаленИнструкцияРасширеннаяПодсказка" id="171"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияИнструкцияФайлУдален1" id="52">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>● Откройте Клиент банка и отключите удаление файла после загрузки</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>
+● Mijoz-bank bo'limini oching va yuklashdan keyin faylni o'chirishni uzing</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>● Мижоз-банк бўлимини очинг ва юклашдан кейин файлни ўчиришни узинг</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияФайлУдален1КонтекстноеМеню" id="53"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияФайлУдален1РасширеннаяПодсказка" id="54"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияИнструкцияФайлУдален2" id="58">
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>● Проверьте компьютер антивирусной программой</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>
+● Kompyuterning antivirus dasturini tekshiring</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>● Компютернинг антивирус дастурини текширинг</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияФайлУдален2КонтекстноеМеню" id="59"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияФайлУдален2РасширеннаяПодсказка" id="60"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияИнструкцияФайлУдален3" id="66">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Title formatted="true">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>● Выгрузите файл заново</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>
+● Faylni qayta yuklang</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>● Файлни қайта юкланг</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияИнструкцияФайлУдален3КонтекстноеМеню" id="67"/>
+											<ExtendedTooltip name="ДекорацияИнструкцияФайлУдален3РасширеннаяПодсказка" id="68"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаЗагруженнаяВыпискаФайлУдален" id="262">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Загруженная выписка проверена</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Yuklangan chiqim tekshirildi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Yuklangan ko'chirma tekshirildi</v8:content>
+										</v8:item>
+									</Title>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЗагруженнаяВыпискаФайлУдаленРасширеннаяПодсказка" id="263"/>
+									<ChildItems>
+										<CheckBoxField name="ЗагруженнаяВыпискаПроверенаФайлУдален" id="264">
+											<DataPath>ЗагруженнаяВыпискаПроверена</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ЗагруженнаяВыпискаПроверенаФайлУдаленКонтекстноеМеню" id="265"/>
+											<ExtendedTooltip name="ЗагруженнаяВыпискаПроверенаФайлУдаленРасширеннаяПодсказка" id="266"/>
+											<Events>
+												<Event name="OnChange">ЗагруженнаяВыпискаПроверенаПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаДиректБанкФайлУдален" id="249">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Директ-банк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Direkt-bank</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа директ банк файл удален</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh direkt bank fayl o'chirildi</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>уз</v8:lang>
+											<v8:content>Диреcт банк файлини ўчириш гуруҳи</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаДиректБанкФайлУдаленРасширеннаяПодсказка" id="250"/>
+									<ChildItems>
+										<PictureDecoration name="ДекорацияДиректБанкФайлУдален1" id="251">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Директ-банк</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Direkt-bank</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>To'g'ridan-to'g'ri bank</v8:content>
+												</v8:item>
+											</Title>
+											<Picture>
+												<xr:Ref>CommonPicture.ЭмблемаДиректБанкМаленькая</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="ДекорацияДиректБанкФайлУдален1КонтекстноеМеню" id="252"/>
+											<ExtendedTooltip name="ДекорацияДиректБанкФайлУдален1РасширеннаяПодсказка" id="253"/>
+										</PictureDecoration>
+										<UsualGroup name="ГруппаДиректБанкТекстФайлУдален" id="254">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа директ банк текст файл удален</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh direkt bank matn fayl o'chirildi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Диреcт банк матн файлини ўчириш гуруҳи</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа директ банк текст файл удален</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh direkt bank matn fayl o'chirildi</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>уз</v8:lang>
+													<v8:content>Диреcт банк матн файлини ўчириш гуруҳи</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаДиректБанкТекстФайлУдаленРасширеннаяПодсказка" id="255"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияДиректБанкФайлУдален2" id="256">
+													<TextColor>style:BorderColor</TextColor>
+													<Font ref="style:NormalTextFont" height="18" kind="StyleItem"/>
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>1С:ДиректБанк -
+безопасная связь с банком!</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкФайлУдален2КонтекстноеМеню" id="257"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкФайлУдален2РасширеннаяПодсказка" id="258"/>
+												</LabelDecoration>
+												<LabelDecoration name="ДекорацияДиректБанкФайлУдален3" id="259">
+													<Font ref="style:NormalTextFont" height="12" kind="StyleItem"/>
+													<Title formatted="true">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;link  https://portal.1c.ru/applications/44/&gt;Подробнее&lt;/&gt;</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>
+Batafsil</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>уз</v8:lang>
+															<v8:content>Кўпроқ</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияДиректБанкФайлУдален3КонтекстноеМеню" id="260"/>
+													<ExtendedTooltip name="ДекорацияДиректБанкФайлУдален3РасширеннаяПодсказка" id="261"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<CommandBar name="ГруппаКнопки" id="82">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кнопки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tugmalar</v8:content>
+				</v8:item>
+			</Title>
+			<Height>1</Height>
+			<HorizontalLocation>Right</HorizontalLocation>
+			<ExtendedTooltip name="ГруппаКнопкиРасширеннаяПодсказка" id="83"/>
+			<ChildItems>
+				<Button name="Проверить" id="77">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.Проверить</CommandName>
+					<ExtendedTooltip name="ПроверитьРасширеннаяПодсказка" id="78"/>
+				</Button>
+				<Button name="Закрыть" id="172">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.Закрыть</CommandName>
+					<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="173"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.КлиентБанк</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ЗнакСообщения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Знак сообщения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xabar belgisi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Xabar belgisi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаголовокСообщения" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заголовок сообщения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xabar sarlavhasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Xabar sarlavhasi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПодсказкаСообщения" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подсказка сообщения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xabar ishorasi</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Хабар кўрсатмаси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПутьКФайлу" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fayl yo'li</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Файлга йўл</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Кодировка" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кодировка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Kodировка</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="РасширениеРаботыСФайламиПодключено" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расширение работы с файлами подключено</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Fayllar bilan ishlash kengaytmasi ulangan</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Файллар кенгайтмаси билан ишлаш  ёқилган</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресИсходныхДанных" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес исходных данных</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Asl ma'lumotlar manzili</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Чиқувчи маълумотлар манзили</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗагруженнаяВыпискаПроверена" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подтверждаю, что Клиент банка проверен и в нем все платежи корректны</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bank mijoz tasdiqlangan va undagi barcha to'lovlar to‘g‘ri ekanligini tasdiqlayman</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Банк мижози текширилганлигини ва ундаги барча тўловлар тўғри эканлигини тасдиқлайман</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресИзмененногоФайла" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес измененного файла</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>O'zgartirilgan fayl manzili</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Файл манзили ўзгартирилди</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="БлокироватьЗакрытиеФормы" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Блокировать закрытие формы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Formani yopishni bloklash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Формани ёпишни блоклаш</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Проверить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tekshirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Текшириш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tekshirish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Текшириш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Проверить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Закрыть" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yopish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yopish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Пропустить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ПутьКФайлу">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="АдресИсходныхДанных">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="Кодировка">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

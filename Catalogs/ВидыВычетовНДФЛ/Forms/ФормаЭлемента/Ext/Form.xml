@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<CommandBarLocation>None</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<CommandSet>
+		<ExcludedCommand>Copy</ExcludedCommand>
+		<ExcludedCommand>Delete</ExcludedCommand>
+		<ExcludedCommand>Reread</ExcludedCommand>
+		<ExcludedCommand>SetDeletionMark</ExcludedCommand>
+		<ExcludedCommand>Write</ExcludedCommand>
+		<ExcludedCommand>WriteAndClose</ExcludedCommand>
+	</CommandSet>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодExtendedTooltip" id="18"/>
+		</InputField>
+		<InputField name="ПолноеНаименование" id="32">
+			<DataPath>Объект.ПолноеНаименование</DataPath>
+			<TitleLocation>Left</TitleLocation>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="ПолноеНаименованиеКонтекстноеМеню" id="33"/>
+			<ExtendedTooltip name="ПолноеНаименованиеРасширеннаяПодсказка" id="34"/>
+		</InputField>
+		<UsualGroup name="ГруппаИПериодичность" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа и периодичность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh va davriylik</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа и периодичность</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh va davriylik</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаИПериодичностьРасширеннаяПодсказка" id="52"/>
+			<ChildItems>
+				<InputField name="ГруппаВычета" id="8">
+					<DataPath>Объект.ГруппаВычета</DataPath>
+					<Visible>false</Visible>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ГруппаВычетаКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ГруппаВычетаExtendedTooltip" id="24"/>
+				</InputField>
+				<InputField name="ПериодичностьВычета" id="48">
+					<DataPath>Объект.ПериодичностьВычета</DataPath>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="ПериодичностьВычетаКонтекстноеМеню" id="49"/>
+					<ExtendedTooltip name="ПериодичностьВычетаРасширеннаяПодсказка" id="50"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВычетовКДоходам" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вычетов к доходам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Daromadlar uchun ushlab qolish guruhi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вычетов к доходам</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Daromadlar uchun ushlab qolish guruhi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВычетовКДоходамРасширеннаяПодсказка" id="39"/>
+			<ChildItems>
+				<CheckBoxField name="ВычетКДоходу" id="10">
+					<DataPath>Объект.ВычетКДоходу</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Это - вычет к доходу</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Bu - daromadga ushlab qolish</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВычетКДоходуКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ВычетКДоходуExtendedTooltip" id="25">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Устанавливается когда вычет применяется непосредственно к доходу. Например: Доход в виде материальной помощи или ценный подарок.
+Не устанавливается, в тех случаях когда вычет применяется к каким либо расходам, которые в последствии вычитаются из доходов физического лица. Например: Добровольный взнос ИНПС, оплата обучения детей и пр.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</CheckBoxField>
+				<CheckBoxField name="НеПредоставляетсяНерезидентам" id="35">
+					<DataPath>Объект.НеПредоставляетсяНерезидентам</DataPath>
+					<TitleLocation>Right</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеПредоставляетсяНерезидентамКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="НеПредоставляетсяНерезидентамРасширеннаяПодсказка" id="37"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="КодыПрименяемыеВНалоговойОтчетности" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Представление в налоговой отчетности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliq hisobotida ko‘rinishi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Коды, применяемые в налоговой отчетности</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Soliq hisobotida qoʻllaniladigan kodlar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ExtendedTooltip name="КодыПрименяемыеВНалоговойОтчетностиExtendedTooltip" id="19"/>
+			<ChildItems>
+				<UsualGroup name="Группа2016" id="46">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа2016</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh2016</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа2016</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh2016</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2016РасширеннаяПодсказка" id="47"/>
+					<ChildItems>
+						<InputField name="КодПрименяемыйВНалоговойОтчетностиС2016Года" id="29">
+							<DataPath>Объект.КодПрименяемыйВНалоговойОтчетностиС2016Года</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Код строки в отчетности</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobotda qator kodi</v8:content>
+								</v8:item>
+							</Title>
+							<DropListButton>true</DropListButton>
+							<ChooseType>false</ChooseType>
+							<TextEdit>false</TextEdit>
+							<ChoiceList>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>(03..) По статье 179 Налогового кодекса Республики Узбекистан</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>(03..) Oʻzbekiston Respublikasining Soliq kodeksi 179-moddasi bo'yicha</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:string">030</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>(04..) По статье 180 Налогового кодекса Республики Узбекистан</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>(04..) Oʻzbekiston Respublikasi Soliq kodeksining 180-moddasi boʻyicha</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:string">040</Value>
+									</xr:Value>
+								</xr:Item>
+								<xr:Item>
+									<xr:Presentation/>
+									<xr:CheckState>0</xr:CheckState>
+									<xr:Value xsi:type="FormChoiceListDesTimeValue">
+										<Presentation>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>(05..) В соответствии с другими нормативно-правовыми актами</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>(05..) Boshqa me'yoriy-huquqiy hujjatlarga muvofiq</v8:content>
+											</v8:item>
+										</Presentation>
+										<Value xsi:type="xs:string">050</Value>
+									</xr:Value>
+								</xr:Item>
+							</ChoiceList>
+							<ContextMenu name="КодПрименяемыйВНалоговойОтчетностиС2016ГодаКонтекстноеМеню" id="30"/>
+							<ExtendedTooltip name="КодПрименяемыйВНалоговойОтчетностиС2016ГодаРасширеннаяПодсказка" id="31"/>
+							<Events>
+								<Event name="OnChange">КодПрименяемыйВНалоговойОтчетностиС2016ГодаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<LabelDecoration name="КодПрименяемыйВНалоговойОтчетностиС2016ГодаПояснение" id="43">
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>По статье 179 Налогового кодекса Республики Узбекистан</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Oʻzbekiston Respublikasi Soliq kodeksining 179-moddasi boʻyicha</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="КодПрименяемыйВНалоговойОтчетностиС2016ГодаПояснениеКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="КодПрименяемыйВНалоговойОтчетностиС2016ГодаПояснениеРасширеннаяПодсказка" id="45"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="КодПрименяемыйВНалоговойОтчетностиС2015Года" id="26">
+					<DataPath>Объект.КодПрименяемыйВНалоговойОтчетностиС2015Года</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>за 2015 год</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>2015 yil uchun</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КодПрименяемыйВНалоговойОтчетностиС2015ГодаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="КодПрименяемыйВНалоговойОтчетностиС2015ГодаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="КодПрименяемыйВНалоговойОтчетностиС2011Года" id="12">
+					<DataPath>Объект.КодПрименяемыйВНалоговойОтчетностиС2011Года</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>с 2011 по 2014  год</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>2011 yildan 2014 yilgacha</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КодПрименяемыйВНалоговойОтчетностиС2011ГодаКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="КодПрименяемыйВНалоговойОтчетностиС2011ГодаExtendedTooltip" id="21"/>
+				</InputField>
+				<InputField name="КодПрименяемыйВНалоговойОтчетностиС2010Года" id="5">
+					<DataPath>Объект.КодПрименяемыйВНалоговойОтчетностиС2010Года</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>за 2010 год</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>2010 yil uchun</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодПрименяемыйВНалоговойОтчетностиС2010ГодаКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="КодПрименяемыйВНалоговойОтчетностиС2010ГодаExtendedTooltip" id="22"/>
+				</InputField>
+				<InputField name="Льгота" id="53">
+					<DataPath>Объект.Льгота</DataPath>
+					<ContextMenu name="ЛьготаКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ЛьготаРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="Статья" id="56">
+					<DataPath>Объект.Статья</DataPath>
+					<ContextMenu name="СтатьяКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="СтатьяРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="КодЛьготыПоНалогу" id="40">
+					<DataPath>Объект.КодЛьготыПоНалогу</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код льготы по классификатору</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tasniflagich bo'yicha imtiyoz kodi</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="КодЛьготыПоНалогуКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="КодЛьготыПоНалогуРасширеннаяПодсказка" id="42"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ВидыВычетовНДФЛ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

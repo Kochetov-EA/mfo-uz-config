@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Список" id="1">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<HeightInTableRows>7</HeightInTableRows>
+			<ChoiceMode>true</ChoiceMode>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="30"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="31">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="33"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="34">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="36"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="37">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="38"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="39"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="КодУпрощеннойФормулы" id="28">
+					<DataPath>Список.КодУпрощеннойФормулы</DataPath>
+					<ContextMenu name="КодУпрощеннойФормулыКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="КодУпрощеннойФормулыРасширеннаяПодсказка" id="40"/>
+				</LabelField>
+				<LabelField name="Наименование" id="4">
+					<DataPath>Список.Description</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="41"/>
+				</LabelField>
+				<LabelField name="СпособПолучения" id="8">
+					<DataPath>Список.СпособПолучения</DataPath>
+					<ContextMenu name="СпособПолученияКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="СпособПолученияРасширеннаяПодсказка" id="42"/>
+				</LabelField>
+				<LabelField name="ПоказательОтбор" id="10">
+					<DataPath>Список.ПоказательОтбор</DataPath>
+					<ContextMenu name="ПоказательОтборКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПоказательОтборРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<LabelField name="ТипБД" id="12">
+					<DataPath>Список.ТипБД</DataPath>
+					<ContextMenu name="ТипБДКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ТипБДРасширеннаяПодсказка" id="44"/>
+				</LabelField>
+				<LabelField name="РегистрБД" id="14">
+					<DataPath>Список.РегистрБД</DataPath>
+					<ContextMenu name="РегистрБДКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="РегистрБДРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="Счет" id="16">
+					<DataPath>Список.Счет</DataPath>
+					<ContextMenu name="СчетКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="СчетРасширеннаяПодсказка" id="46"/>
+				</LabelField>
+				<LabelField name="КоррСчет" id="18">
+					<DataPath>Список.КоррСчет</DataPath>
+					<ContextMenu name="КоррСчетКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="КоррСчетРасширеннаяПодсказка" id="47"/>
+				</LabelField>
+				<LabelField name="ВидИтога" id="20">
+					<DataPath>Список.ВидИтога</DataPath>
+					<ContextMenu name="ВидИтогаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ВидИтогаРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+				<LabelField name="РесурсРегистра" id="22">
+					<DataPath>Список.РесурсРегистра</DataPath>
+					<ContextMenu name="РесурсРегистраКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="РесурсРегистраРасширеннаяПодсказка" id="49"/>
+				</LabelField>
+				<LabelField name="ДтКт" id="24">
+					<DataPath>Список.ДтКт</DataPath>
+					<ContextMenu name="ДтКтКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ДтКтРасширеннаяПодсказка" id="50"/>
+				</LabelField>
+				<CheckBoxField name="НеИспользуется" id="26">
+					<DataPath>Список.НеИспользуется</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="НеИспользуетсяКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="НеИспользуетсяРасширеннаяПодсказка" id="51"/>
+				</CheckBoxField>
+				<LabelField name="Код" id="6">
+					<DataPath>Список.Code</DataPath>
+					<ContextMenu name="КодКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="52"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СправочникИсточникиДанныхДляРасчетов.Ссылка,
+	СправочникИсточникиДанныхДляРасчетов.ВерсияДанных,
+	СправочникИсточникиДанныхДляРасчетов.ПометкаУдаления,
+	СправочникИсточникиДанныхДляРасчетов.Предопределенный,
+	СправочникИсточникиДанныхДляРасчетов.Родитель,
+	СправочникИсточникиДанныхДляРасчетов.ЭтоГруппа,
+	СправочникИсточникиДанныхДляРасчетов.Код,
+	СправочникИсточникиДанныхДляРасчетов.Наименование,
+	СправочникИсточникиДанныхДляРасчетов.НазначениеРасчетов,
+	СправочникИсточникиДанныхДляРасчетов.ПотребительРасчета,
+	СправочникИсточникиДанныхДляРасчетов.СпособПолучения,
+	СправочникИсточникиДанныхДляРасчетов.СпособИспользования,
+	СправочникИсточникиДанныхДляРасчетов.ПоказательОтбор,
+	СправочникИсточникиДанныхДляРасчетов.ТипБД,
+	СправочникИсточникиДанныхДляРасчетов.ТекстЗапросаМодуля,
+	СправочникИсточникиДанныхДляРасчетов.РегистрБД,
+	СправочникИсточникиДанныхДляРасчетов.ТаблицаADO,
+	СправочникИсточникиДанныхДляРасчетов.УдалитьРегистрТекущейИБ,
+	СправочникИсточникиДанныхДляРасчетов.Счет,
+	СправочникИсточникиДанныхДляРасчетов.КоррСчет,
+	СправочникИсточникиДанныхДляРасчетов.ВидИтога,
+	СправочникИсточникиДанныхДляРасчетов.РесурсРегистра,
+	СправочникИсточникиДанныхДляРасчетов.ВидСреза,
+	СправочникИсточникиДанныхДляРасчетов.ДтКт,
+	СправочникИсточникиДанныхДляРасчетов.ПоказательТекущегоОтчета,
+	СправочникИсточникиДанныхДляРасчетов.ИсточникЯвляетсяСинтетическим,
+	СправочникИсточникиДанныхДляРасчетов.ЕстьНестандартныеОтборы,
+	СправочникИсточникиДанныхДляРасчетов.НеИспользуется,
+	СправочникИсточникиДанныхДляРасчетов.ТолькоПримитивныеТипы,
+	СправочникИсточникиДанныхДляРасчетов.НастройкаСоответствия,
+	СправочникИсточникиДанныхДляРасчетов.ТипЗначения,
+	СправочникИсточникиДанныхДляРасчетов.ПравилаВычисленияПараметровЗапроса.(
+		Ссылка,
+		НомерСтроки,
+		ИмяПараметра,
+		ПредставлениеПараметра,
+		СпособВычисленияПараметра,
+		УточнениеСпособаОпределения,
+		ЗначениеДляПроверки,
+		ТипРасчета,
+		Реквизит,
+		СмещениеПериода,
+		НастройкаСоответствия,
+		ТаблицаАналитикиВИБ
+	),
+	СправочникИсточникиДанныхДляРасчетов.ПравилаИспользованияПолейЗапроса.(
+		Ссылка,
+		НомерСтроки,
+		Поле,
+		Синоним,
+		АналитикаОперанда,
+		КодАналитики,
+		НастройкаСоответствия,
+		РеквизитАналитики,
+		ТаблицаАналитики,
+		ТаблицаАналитикиВИБ,
+		НеИспользоватьДляСинхронизации
+	),
+	РеквизитыИсточниковДанныхДляФормул.КодУпрощеннойФормулы
+ИЗ
+	Справочник.ИсточникиДанныхДляРасчетов КАК СправочникИсточникиДанныхДляРасчетов
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.РеквизитыИсточниковДанныхДляФормул КАК РеквизитыИсточниковДанныхДляФормул
+		ПО СправочникИсточникиДанныхДляРасчетов.Ссылка = РеквизитыИсточниковДанныхДляФормул.ИсточникДанных</QueryText>
+				<MainTable>Catalog.ИсточникиДанныхДляРасчетов</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>Список</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Список.НеИспользуется</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">web:LightGray</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Parameters>
+		<Parameter name="ИсходныйИсточник">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ИсточникиДанныхДляРасчетов</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

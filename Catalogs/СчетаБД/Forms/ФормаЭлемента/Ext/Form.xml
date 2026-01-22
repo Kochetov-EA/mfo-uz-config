@@ -1,0 +1,631 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Владелец" id="36">
+			<DataPath>Объект.Owner</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>План счетов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Schyotlar rejasi</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="37"/>
+			<ExtendedTooltip name="ВладелецExtendedTooltip" id="44"/>
+		</InputField>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодExtendedTooltip" id="45"/>
+		</InputField>
+		<InputField name="Наименование" id="3">
+			<DataPath>Объект.Description</DataPath>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="НаименованиеExtendedTooltip" id="46"/>
+		</InputField>
+		<InputField name="Родитель" id="8">
+			<DataPath>Объект.Parent</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принадлежит группе</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruhga tegishli</v8:content>
+				</v8:item>
+			</Title>
+			<ChoiceParameterLinks>
+				<xr:Link>
+					<xr:Name>Отбор.Владелец</xr:Name>
+					<xr:DataPath xsi:type="xs:string">Объект.Owner</xr:DataPath>
+					<xr:ValueChange>Clear</xr:ValueChange>
+				</xr:Link>
+			</ChoiceParameterLinks>
+			<ContextMenu name="РодительКонтекстноеМеню" id="9"/>
+			<ExtendedTooltip name="РодительExtendedTooltip" id="50"/>
+		</InputField>
+		<UsualGroup name="ГруппаВидРодитель" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вид родитель</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh turi ota</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вид родитель</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh turi ota</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВидРодительExtendedTooltip" id="47"/>
+			<ChildItems>
+				<InputField name="Вид" id="5">
+					<DataPath>Объект.Вид</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид счета</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Schyot turi</v8:content>
+						</v8:item>
+					</Title>
+					<Width>20</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Активный</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Faol</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыСчетовБД.EnumValue.Активный</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Пассивный</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Passiv</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыСчетовБД.EnumValue.Пассивный</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>АктивноПассивный</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>FaolPassiv</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xr:DesignTimeRef">Enum.ВидыСчетовБД.EnumValue.АктивноПассивный</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ВидКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ВидExtendedTooltip" id="48"/>
+				</InputField>
+				<InputField name="Раздел" id="42">
+					<DataPath>Объект.РазделПланаСчетов</DataPath>
+					<ContextMenu name="РазделКонтекстноеМеню" id="43"/>
+					<ExtendedTooltip name="РазделExtendedTooltip" id="49"/>
+					<Events>
+						<Event name="OnChange">РазделПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКазначейство" id="82">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа казначейство</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh gʻaznachilik</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа казначейство</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh gʻaznachilik</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКазначействоРасширеннаяПодсказка" id="83"/>
+			<ChildItems>
+				<InputField name="ПлатежныйИнструмент" id="84">
+					<DataPath>Объект.ПлатежныйИнструмент</DataPath>
+					<ContextMenu name="ПлатежныйИнструментКонтекстноеМеню" id="85"/>
+					<ExtendedTooltip name="ПлатежныйИнструментРасширеннаяПодсказка" id="86"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДополнительныеПараметры" id="87">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дополнительные параметры</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qo‘shimcha parametrlar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа дополнительные параметры</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qo‘shimcha parametrlar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДополнительныеПараметрыРасширеннаяПодсказка" id="88"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛевая" id="106">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛеваяРасширеннаяПодсказка" id="107"/>
+					<ChildItems>
+						<CheckBoxField name="Забалансовый" id="10">
+							<DataPath>Объект.Забалансовый</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ЗабалансовыйКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ЗабалансовыйExtendedTooltip" id="51"/>
+						</CheckBoxField>
+						<CheckBoxField name="Валютный" id="68">
+							<DataPath>Объект.Валютный</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ВалютныйКонтекстноеМеню" id="69"/>
+							<ExtendedTooltip name="ВалютныйРасширеннаяПодсказка" id="70"/>
+							<Events>
+								<Event name="OnChange">ВалютныйПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПравая" id="108">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh o'ng</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh o'ng</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПраваяРасширеннаяПодсказка" id="109"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватьВидыДвижений" id="89">
+							<DataPath>Объект.ИспользоватьВидыДвижений</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользоватьВидыДвиженийКонтекстноеМеню" id="90"/>
+							<ExtendedTooltip name="ИспользоватьВидыДвиженийРасширеннаяПодсказка" id="91"/>
+						</CheckBoxField>
+						<CheckBoxField name="ПересчитыватьВалютнуюСумму" id="40">
+							<DataPath>Объект.ПересчитыватьВалютнуюСумму</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПересчитыватьВалютнуюСуммуКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ПересчитыватьВалютнуюСуммуExtendedTooltip" id="53"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаВалюта" id="66">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа валюта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh valyuta</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа валюта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh valyuta</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВалютаРасширеннаяПодсказка" id="67"/>
+		</UsualGroup>
+		<CheckBoxField name="НеВключатьВОСВ" id="32">
+			<DataPath>Объект.НеВключатьВОСВ</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не включать в оборотно - сальдовую ведомость</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Aylanma-qoldiq ведомostiga kiritmaslik</v8:content>
+				</v8:item>
+			</Title>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="НеВключатьВОСВКонтекстноеМеню" id="33"/>
+			<ExtendedTooltip name="НеВключатьВОСВExtendedTooltip" id="52"/>
+		</CheckBoxField>
+		<InputField name="ПризнакиУчета" id="12">
+			<DataPath>Объект.ПризнакиУчета</DataPath>
+			<Width>30</Width>
+			<HorizontalStretch>false</HorizontalStretch>
+			<ChoiceButton>true</ChoiceButton>
+			<ContextMenu name="ПризнакиУчетаКонтекстноеМеню" id="13"/>
+			<ExtendedTooltip name="ПризнакиУчетаExtendedTooltip" id="54"/>
+			<Events>
+				<Event name="StartChoice">ПризнакиУчетаНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<UsualGroup name="ГруппаКурсовыеРазницы" id="101">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа курсовые разницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh valyuta kursi farqlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа курсовые разницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh valyuta kursi farqlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКурсовыеРазницыРасширеннаяПодсказка" id="102"/>
+			<ChildItems>
+				<InputField name="СчетаУчетаКурсовыхРазниц" id="103">
+					<DataPath>Объект.СчетаУчетаКурсовыхРазниц</DataPath>
+					<ContextMenu name="СчетаУчетаКурсовыхРазницКонтекстноеМеню" id="104"/>
+					<ExtendedTooltip name="СчетаУчетаКурсовыхРазницРасширеннаяПодсказка" id="105"/>
+				</InputField>
+				<InputField name="СпособРасчетаКурсовыхРазниц" id="71">
+					<DataPath>Объект.СпособРасчетаКурсовыхРазниц</DataPath>
+					<ContextMenu name="СпособРасчетаКурсовыхРазницКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="СпособРасчетаКурсовыхРазницРасширеннаяПодсказка" id="73"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРеквизитыСчета" id="74">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа реквизиты счета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh schyot rekvizitlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа реквизиты счета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh schyot rekvizitlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРеквизитыСчетаРасширеннаяПодсказка" id="75"/>
+			<ChildItems>
+				<InputField name="ВидОтложенногоНалога" id="76">
+					<DataPath>Объект.ВидОтложенногоНалога</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид временной разницы для расчета отложенных налогов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kechiktirilgan soliqlarni hisoblash uchun vaqtinchalik farq turi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
+					<ContextMenu name="ВидОтложенногоНалогаКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="ВидОтложенногоНалогаРасширеннаяПодсказка" id="78"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="СчетСсылка" id="30">
+			<DataPath>Объект.СчетСсылка</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ссылка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Havola</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="СчетСсылкаКонтекстноеМеню" id="31"/>
+			<ExtendedTooltip name="СчетСсылкаExtendedTooltip" id="55"/>
+		</InputField>
+		<UsualGroup name="ГруппаВидыСубконто" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды субконто</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Subkonto turlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа виды субконто</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh subkonto turlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаВидыСубконтоExtendedTooltip" id="56"/>
+			<ChildItems>
+				<Table name="ВидыСубконто" id="15">
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<DataPath>Объект.ВидыСубконто</DataPath>
+					<SearchStringLocation>None</SearchStringLocation>
+					<ViewStatusLocation>None</ViewStatusLocation>
+					<SearchControlLocation>None</SearchControlLocation>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ВидыСубконтоКонтекстноеМеню" id="16"/>
+					<AutoCommandBar name="ВидыСубконтоКоманднаяПанель" id="17"/>
+					<ExtendedTooltip name="ВидыСубконтоExtendedTooltip" id="57"/>
+					<SearchStringAddition name="ВидыСубконтоСтрокаПоиска" id="92">
+						<AdditionSource>
+							<Item>ВидыСубконто</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ВидыСубконтоСтрокаПоискаКонтекстноеМеню" id="93"/>
+						<ExtendedTooltip name="ВидыСубконтоСтрокаПоискаРасширеннаяПодсказка" id="94"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ВидыСубконтоСостояниеПросмотра" id="95">
+						<AdditionSource>
+							<Item>ВидыСубконто</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ВидыСубконтоСостояниеПросмотраКонтекстноеМеню" id="96"/>
+						<ExtendedTooltip name="ВидыСубконтоСостояниеПросмотраРасширеннаяПодсказка" id="97"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ВидыСубконтоУправлениеПоиском" id="98">
+						<AdditionSource>
+							<Item>ВидыСубконто</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ВидыСубконтоУправлениеПоискомКонтекстноеМеню" id="99"/>
+						<ExtendedTooltip name="ВидыСубконтоУправлениеПоискомРасширеннаяПодсказка" id="100"/>
+					</SearchControlAddition>
+					<Events>
+						<Event name="BeforeAddRow">ВидыСубконтоПередНачаломДобавления</Event>
+						<Event name="OnStartEdit">ВидыСубконтоПриНачалеРедактирования</Event>
+						<Event name="OnChange">ВидыСубконтоПриИзменении</Event>
+					</Events>
+					<ChildItems>
+						<InputField name="ВидыСубконтоНомер" id="20">
+							<DataPath>Объект.ВидыСубконто.Номер</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВидыСубконтоНомерКонтекстноеМеню" id="21"/>
+							<ExtendedTooltip name="ВидыСубконтоНомерExtendedTooltip" id="59"/>
+						</InputField>
+						<InputField name="ВидыСубконтоВидСубконто" id="22">
+							<DataPath>Объект.ВидыСубконто.ВидСубконто</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ВидыСубконтоВидСубконтоКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ВидыСубконтоВидСубконтоExtendedTooltip" id="60"/>
+						</InputField>
+						<InputField name="ВидыСубконтоВидСубконтоСсылка" id="34">
+							<DataPath>Объект.ВидыСубконто.ВидСубконтоСсылка</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Вид субконто</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Subkonto turi</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<ChooseType>false</ChooseType>
+							<ContextMenu name="ВидыСубконтоВидСубконтоСсылкаКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ВидыСубконтоВидСубконтоСсылкаExtendedTooltip" id="65"/>
+							<Events>
+								<Event name="OnChange">ВидыСубконтоВидСубконтоСсылкаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<CheckBoxField name="ВидыСубконтоТолькоОбороты" id="24">
+							<DataPath>Объект.ВидыСубконто.ТолькоОбороты</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ВидыСубконтоТолькоОборотыКонтекстноеМеню" id="25"/>
+							<ExtendedTooltip name="ВидыСубконтоТолькоОборотыExtendedTooltip" id="61"/>
+						</CheckBoxField>
+						<CheckBoxField name="ВидыСубконтоТолькоСальдо" id="38">
+							<DataPath>Объект.ВидыСубконто.ТолькоСальдо</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ВидыСубконтоТолькоСальдоКонтекстноеМеню" id="39"/>
+							<ExtendedTooltip name="ВидыСубконтоТолькоСальдоExtendedTooltip" id="62"/>
+						</CheckBoxField>
+						<InputField name="ВидыСубконтоПризнакиУчетаСубконто" id="26">
+							<DataPath>Объект.ВидыСубконто.ПризнакиУчетаСубконто</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="ВидыСубконтоПризнакиУчетаСубконтоКонтекстноеМеню" id="27"/>
+							<ExtendedTooltip name="ВидыСубконтоПризнакиУчетаСубконтоExtendedTooltip" id="63"/>
+							<Events>
+								<Event name="StartChoice">ВидыСубконтоПризнакиУчетаСубконтоНачалоВыбора</Event>
+							</Events>
+						</InputField>
+						<InputField name="ВидыСубконтоТипДанных" id="28">
+							<DataPath>Объект.ВидыСубконто.ТипДанных</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВидыСубконтоТипДанныхКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ВидыСубконтоТипДанныхExtendedTooltip" id="64"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.СчетаБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="МаксКоличествоСубконто" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Макс количество субконто</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Subkonto maksimal miqdori</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>2</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Платеж</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>To'lov</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>Тўлов</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаКоманды" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh buyruqlar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Буйруқлар гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh buyruqlar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Буйруқлар гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="31"/>
+			<ChildItems>
+				<Button name="КомандаОбновитьСтатус" id="32">
+					<Type>UsualButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.КомандаОбновитьСтатус</CommandName>
+					<ExtendedTooltip name="КомандаОбновитьСтатусРасширеннаяПодсказка" id="33"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОсновнаяЧасть" id="28">
+			<ReadOnly>true</ReadOnly>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основная часть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh asosiy qism</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Асосий қисм гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основная часть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh asosiy qism</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Асосий қисм гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновнаяЧастьРасширеннаяПодсказка" id="29"/>
+			<ChildItems>
+				<LabelField name="ДатаСоздания" id="34">
+					<DataPath>Запись.ДатаСоздания</DataPath>
+					<ContextMenu name="ДатаСозданияКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ДатаСозданияРасширеннаяПодсказка" id="36"/>
+				</LabelField>
+				<LabelField name="ДатаОбновления" id="37">
+					<DataPath>Запись.ДатаОбновления</DataPath>
+					<ContextMenu name="ДатаОбновленияКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ДатаОбновленияРасширеннаяПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="Статус" id="13">
+					<DataPath>Запись.Статус</DataPath>
+					<ContextMenu name="СтатусКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="15"/>
+				</LabelField>
+				<InputField name="Организация" id="4">
+					<DataPath>Запись.Организация</DataPath>
+					<BorderColor>style:FieldBackColor</BorderColor>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<LabelField name="НомерКарты" id="7">
+					<DataPath>Запись.НомерКарты</DataPath>
+					<ContextMenu name="НомерКартыКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="НомерКартыРасширеннаяПодсказка" id="9"/>
+				</LabelField>
+				<InputField name="Поставщик" id="16">
+					<DataPath>Запись.Поставщик</DataPath>
+					<BorderColor>style:FieldBackColor</BorderColor>
+					<ContextMenu name="ПоставщикКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<LabelField name="Сумма" id="25">
+					<DataPath>Запись.Сумма</DataPath>
+					<ContextMenu name="СуммаКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="СуммаРасширеннаяПодсказка" id="27"/>
+				</LabelField>
+				<InputField name="ДокументУчета" id="19">
+					<DataPath>Запись.ДокументУчета</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="ДокументУчетаКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="ДокументУчетаРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="ДокументОснования" id="10">
+					<DataPath>Запись.ДокументОснования</DataPath>
+					<BorderColor>style:FieldBackColor</BorderColor>
+					<ContextMenu name="ДокументОснованияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДокументОснованияРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="УчетнаяЗапись" id="22">
+					<DataPath>Запись.УчетнаяЗапись</DataPath>
+					<BorderColor>style:FieldBackColor</BorderColor>
+					<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<LabelField name="Ид" id="1">
+					<DataPath>Запись.Ид</DataPath>
+					<ContextMenu name="ИдКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ИдРасширеннаяПодсказка" id="3"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.dibank_ОперацииПоКорпоративнойКарте</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаОбновитьСтатус" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статус платежа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>To'lov statusini yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Тўлов ҳолатини янгилаш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статус</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Statusni yangilash</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Статусни янгилаш</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>КомандаОбновитьСтатус</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+</Form>

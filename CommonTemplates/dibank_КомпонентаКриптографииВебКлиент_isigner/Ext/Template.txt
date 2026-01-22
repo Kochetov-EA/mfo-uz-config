@@ -1,0 +1,153 @@
+﻿<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <form name=testform>
+        Serial number:<br />
+        <textarea name="snum"></textarea><br />
+        To sign:<br />
+        <textarea name="toSign"></textarea><br />
+        Server token:<br />
+        <textarea name="stok"></textarea><br />
+        Password:<br />
+        <textarea name="pass"></textarea><br />
+        Session:<br />
+        <textarea id="sess" name="sess"></textarea><br />
+        <button onclick="bankSign()" type="button">Sign</button><br />
+        Signature<br />
+        <textarea name="signature"></textarea><br />
+        <br/>
+        Keys:<br />
+        <textarea name="keys"></textarea><br />
+        <button onclick="keyList()" type="button">Show keys</button><br />       
+        <br/>
+        Hash:<br />
+        <textarea name="hash"></textarea><br />
+        <button onclick="getHash()" type="button">Get hash</button><br />
+
+    </form>
+
+    <script language="javascript">
+
+    	bankSign = function () {
+
+		    var toSign = document.getElementsByName('toSign')[0].value;
+		    var snum = document.getElementsByName('snum')[0].value;
+		    var stok = document.getElementsByName('stok')[0].value;
+		    var pass = document.getElementsByName('pass')[0].value;
+		    var sess = document.getElementsByName('sess')[0].value;
+		    
+		    //var stok = "PIIxQ0TV5q98EU60UC27bSQ0MEO0y/nc1zsJIPqTeuV9ALOqRdHBMk+vsGl+lvAxyoZNxQ==";
+
+		    let args =
+		        '{"data":"' + toSign + '", ' +
+		        '"snum":"' + snum + '", ' +
+		        '"stok":"' + stok + '", ' +
+		        '"pass":"' + pass + '", ' +
+		        '"sess":"' + sess + '"' +
+		        '}';
+
+		    let text =
+		        '{"type":' + 0 + ', ' +
+		        '"func":' + 5 + ', ' +
+		        '"args":' + args + ', ' +
+		        '"cbid":' + Math.floor(Math.random() * 10) +
+		        '}';
+
+		    try {
+
+		        let socket = new WebSocket("ws://127.0.0.1:44480/sign");
+
+		        socket.onopen = function () {
+		            console.log("Соединение установлено.");
+		        };
+
+		        socket.addEventListener("open", (event) => {
+		            socket.send(text);
+		        });
+
+		        socket.onmessage = function (event) {
+		            document.testform.signature.value = event.data;
+		        };
+
+		    } catch (err) { // для отлова ошибок используем конструкцию try...catch вместо onerror
+		        document.testform.signature.value = "Запрос не удался";
+		    };
+
+		};
+
+		keyList = function () {
+
+		    let text =
+		        '{"type":' + 0 + ', ' +
+		        '"func":' + 2 + ', ' +
+		        '"args": {}, ' +
+		        '"cbid":' + Math.floor(Math.random() * 10) +
+		        '}';
+
+		    try {
+
+		        let socket = new WebSocket("ws://127.0.0.1:44480/key_list");
+
+		        socket.onopen = function () {
+		            console.log("Соединение установлено.");
+		        };
+
+		        socket.addEventListener("open", (event) => {
+		            socket.send(text);
+		        });
+
+		        socket.onmessage = function (event) {
+		            document.testform.keys.value = event.data;
+		        };
+
+		    } catch (err) { // для отлова ошибок используем конструкцию try...catch вместо onerror
+		        document.testform.keys.value = "Запрос не удался";
+		    };
+
+		};
+
+		getHash = function () {
+
+		    var toSign = document.getElementsByName('toSign')[0].value;
+
+		    let args =
+		        '{"data":"' + toSign + '", ' +
+		        '"type":' + 0 + '}';
+
+		    let text =
+		        '{"type":' + 0 + ', ' +
+		        '"func":' + 4 + ', ' +
+		        '"args":' + args + ', ' +
+		        '"cbid":' + Math.floor(Math.random() * 10) +
+		        '}';
+			
+		    try {
+
+		        let socket = new WebSocket("ws://127.0.0.1:44480/isigner/hash");
+
+		        socket.onopen = function () {
+		            console.log("Соединение установлено.");
+		        };
+								 
+		        socket.addEventListener("open", (event) => {
+		            socket.send(text);
+		        });
+
+		        socket.onmessage = function (event) {
+		            document.testform.hash.value = event.data;
+		        };
+				
+		    } catch (err) { // для отлова ошибок используем конструкцию try...catch вместо onerror
+		        document.testform.hash.value = "Запрос не удался";
+		    };
+
+		};
+		
+    </script>
+</body>
+
+</html>

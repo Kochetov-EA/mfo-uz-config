@@ -1,0 +1,396 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>en</v8:lang>
+			<v8:content>НДС</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>НДС</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uz</v8:lang>
+			<v8:content>QQS</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>уз</v8:lang>
+			<v8:content>ҚҚС</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаФормаЗаписатьИЗакрыть" id="9">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ФормаЗаписатьИЗакрыть</CommandName>
+				<ExtendedTooltip name="ФормаФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="10"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаРасчетНДС" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа расчет НДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh QQS hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа расчет НДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh QQS hisoblash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРасчетНДСРасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<LabelDecoration name="Надпись" id="1">
+					<Width>47</Width>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Для документов в иностранной валюте сумма НДС в сумах рассчитывается:</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Chet el valyutasidagi hujjatlar uchun QQS miqdori so‘mda quyidagicha hisoblanadi:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НадписьКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НадписьРасширеннаяПодсказка" id="3"/>
+				</LabelDecoration>
+				<RadioButtonField name="ПересчитыватьНДСПо" id="11">
+					<DataPath>ПересчитыватьНДСПо</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<RadioButtonType>RadioButtons</RadioButtonType>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>По сумме документа в сумах (рекомендуется)</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>По сумме документа в сумах (рекомендуется)</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Hujjat miqdori bo‘yicha so‘mda (tavsiya etiladi)</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">0</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПересчитыватьНДСПоКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ПересчитыватьНДСПоРасширеннаяПодсказка" id="13"/>
+					<Events>
+						<Event name="OnChange">ПересчитыватьНДСПоПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+				<UsualGroup name="ГруппаПоСуммеДокументаВСумах" id="14">
+					<Group>AlwaysHorizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПоСуммеДокументаВСумахРасширеннаяПодсказка" id="15"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПоСуммеДокументаВСумахЛево" id="22">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа по сумме документа в сумах лево</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hujjat miqdori bo'yicha guruh soʻmda chap</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа по сумме документа в сумах лево</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hujjat miqdori bo'yicha guruh soʻmda chap</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПоСуммеДокументаВСумахЛевоРасширеннаяПодсказка" id="23"/>
+							<ChildItems>
+								<LabelDecoration name="ОтступПоСуммеДокументаВСумахЛево" id="26">
+									<Width>2</Width>
+									<ContextMenu name="ОтступПоСуммеДокументаВСумахЛевоКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="ОтступПоСуммеДокументаВСумахЛевоРасширеннаяПодсказка" id="28"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПоСуммеДокументаВСумахПраво" id="24">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа по сумме документа в сумах право</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hujjat miqdori bo‘yicha guruh soʻmda o'ng</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа по сумме документа в сумах право</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hujjat miqdori bo‘yicha guruh soʻmda o'ng</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПоСуммеДокументаВСумахПравоРасширеннаяПодсказка" id="25"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияПоСуммеДокументаВСумах" id="16">
+									<Width>42</Width>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сумма НДС соответствует сумме, рассчитанной обратным порядком исходя из суммы с учетом НДС в сумах.
+При выборе этого варианта необходимо указать дату, начиная с которой он будет применяться. Если дата не имеет значения, рекомендуется указать 01.01.1980.</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>en</v8:lang>
+											<v8:content>Сумма НДС соответствует сумме документа в сумах, умноженной на ставку НДС.
+При выборе этого варианта необходимо указать дату, начиная с которой он будет применяться. Если дата не имеет значения, рекомендуется указать 01.01.1980.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияПоСуммеДокументаВСумахКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ДекорацияПоСуммеДокументаВСумахРасширеннаяПодсказка" id="18"/>
+								</LabelDecoration>
+								<InputField name="ПрименяетсяС" id="19">
+									<DataPath>ПрименяетсяС</DataPath>
+									<ContextMenu name="ПрименяетсяСКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ПрименяетсяСРасширеннаяПодсказка" id="21"/>
+								</InputField>
+								<CheckBoxField name="РасчетСуммыНДСВПоступленииУслугОтНерезидентов" id="40">
+									<DataPath>РасчетСуммыНДСВПоступленииУслугОтНерезидентов</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РасчетСуммыНДСВПоступленииУслугОтНерезидентовКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="РасчетСуммыНДСВПоступленииУслугОтНерезидентовРасширеннаяПодсказка" id="42"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<RadioButtonField name="ПересчитыватьНДСПо1" id="29">
+					<DataPath>ПересчитыватьНДСПо</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<TitleHeight>1</TitleHeight>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<RadioButtonType>RadioButtons</RadioButtonType>
+					<ColumnsCount>1</ColumnsCount>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>en</v8:lang>
+										<v8:content>По валютной сумме НДС</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>По валютной сумме НДС</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Valyuta miqdori bo'yicha QQS</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">1</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПересчитыватьНДСПо1КонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ПересчитыватьНДСПо1РасширеннаяПодсказка" id="31"/>
+					<Events>
+						<Event name="OnChange">ПересчитыватьНДСПоПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+				<UsualGroup name="ГруппаПоВалютнойСуммеНДС" id="32">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа по валютной сумме НДС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Valyuta miqdori QQS bo'yicha guruh</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа по валютной сумме НДС</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Valyuta miqdori QQS bo'yicha guruh</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>AlwaysHorizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПоВалютнойСуммеНДСРасширеннаяПодсказка" id="33"/>
+					<ChildItems>
+						<LabelDecoration name="ОтступПоВалютнойСуммеНДСЛево" id="34">
+							<Width>2</Width>
+							<ContextMenu name="ОтступПоВалютнойСуммеНДСЛевоКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ОтступПоВалютнойСуммеНДСЛевоРасширеннаяПодсказка" id="36"/>
+						</LabelDecoration>
+						<LabelDecoration name="ДекорацияПоВалютнойСуммеНДС" id="37">
+							<Width>42</Width>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сумма НДС соответствует валютной сумме НДС, умноженной на курс валюты.</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>en</v8:lang>
+									<v8:content>Сумма НДС соответствует валютной сумме НДС, умноженной на курс валюты.</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>QQS miqdori valyuta QQS miqdori valyutalar kursiga ko'paytirilganiga mos keladi.</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияПоВалютнойСуммеНДСКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ДекорацияПоВалютнойСуммеНДСРасширеннаяПодсказка" id="39"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ПанельАдминистрированияБП</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ПересчитыватьНДСПо" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пересчитывать НДСПо</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>QQSgacha qayta hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>1</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПрименяетсяС" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применяется с</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qo'llaniladi dan</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="РасчетСуммыНДСВПоступленииУслугОтНерезидентов" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В документах поступления услуг от нерезидентов сумму НДС рассчитывать как сумму без НДС в сумах умноженную на ставку НДС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Norezidentlardan xizmatlar kirimi hujjatlarida QQS miqdorini QQSsiz soʻmdagi miqdor QQS stavkasiga ko'paytirilgan sifatida hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ФормаЗаписатьИЗакрыть" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yozish va yopish</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Қайд етиш ва ёпиш</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Форма записать и закрыть</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Forma yozish va yopish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ФормаЗаписатьИЗакрыть</Action>
+		</Command>
+	</Commands>
+</Form>

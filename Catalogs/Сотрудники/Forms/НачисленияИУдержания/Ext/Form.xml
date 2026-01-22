@@ -1,0 +1,421 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Button name="ОтчетПоИзменениямНачисленийИУдержаний" id="108">
+			<Type>UsualButton</Type>
+			<DefaultButton>true</DefaultButton>
+			<CommandName>Form.Command.ОтчетПоИзменениямНачисленийИУдержаний</CommandName>
+			<ExtendedTooltip name="ОтчетПоИзменениямНачисленийИУдержанийРасширеннаяПодсказка" id="109"/>
+		</Button>
+		<Pages name="ГруппаСтраницы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh sahifalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Саҳифа гуруҳи</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh sahifalar</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Саҳифа гуруҳи</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Page name="ГруппаНачисления" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начисления</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisoblashlar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ҳисоблаш</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа начисления</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Hisoblash guruhi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаНачисленияРасширеннаяПодсказка" id="7"/>
+					<ChildItems>
+						<Table name="СписокПлановыеНачисления" id="10">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокПлановыеНачисления</DataPath>
+							<RowPictureDataPath>СписокПлановыеНачисления.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокПлановыеНачисленияКонтекстноеМеню" id="11"/>
+							<AutoCommandBar name="СписокПлановыеНачисленияКоманднаяПанель" id="12"/>
+							<ExtendedTooltip name="СписокПлановыеНачисленияРасширеннаяПодсказка" id="13"/>
+							<SearchStringAddition name="СписокПлановыеНачисленияСтрокаПоиска" id="14">
+								<AdditionSource>
+									<Item>СписокПлановыеНачисления</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПлановыеНачисленияСтрокаПоискаКонтекстноеМеню" id="15"/>
+								<ExtendedTooltip name="СписокПлановыеНачисленияСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокПлановыеНачисленияСостояниеПросмотра" id="17">
+								<AdditionSource>
+									<Item>СписокПлановыеНачисления</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПлановыеНачисленияСостояниеПросмотраКонтекстноеМеню" id="18"/>
+								<ExtendedTooltip name="СписокПлановыеНачисленияСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокПлановыеНачисленияУправлениеПоиском" id="20">
+								<AdditionSource>
+									<Item>СписокПлановыеНачисления</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПлановыеНачисленияУправлениеПоискомКонтекстноеМеню" id="21"/>
+								<ExtendedTooltip name="СписокПлановыеНачисленияУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокПлановыеНачисленияРегистратор" id="26">
+									<DataPath>СписокПлановыеНачисления.Recorder</DataPath>
+									<ContextMenu name="СписокПлановыеНачисленияРегистраторКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияРегистраторРасширеннаяПодсказка" id="28"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеНачисленияПериод" id="23">
+									<DataPath>СписокПлановыеНачисления.Period</DataPath>
+									<ContextMenu name="СписокПлановыеНачисленияПериодКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияПериодРасширеннаяПодсказка" id="25"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеНачисленияСотрудник" id="32">
+									<DataPath>СписокПлановыеНачисления.Сотрудник</DataPath>
+									<ContextMenu name="СписокПлановыеНачисленияСотрудникКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияСотрудникРасширеннаяПодсказка" id="34"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеНачисленияНачисление" id="35">
+									<DataPath>СписокПлановыеНачисления.Начисление</DataPath>
+									<ContextMenu name="СписокПлановыеНачисленияНачислениеКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияНачислениеРасширеннаяПодсказка" id="37"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеНачисленияРазмер" id="47">
+									<DataPath>СписокПлановыеНачисления.Размер</DataPath>
+									<ContextMenu name="СписокПлановыеНачисленияРазмерКонтекстноеМеню" id="48"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияРазмерРасширеннаяПодсказка" id="49"/>
+								</LabelField>
+								<CheckBoxField name="СписокПлановыеНачисленияИспользуется" id="50">
+									<DataPath>СписокПлановыеНачисления.Используется</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СписокПлановыеНачисленияИспользуетсяКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияИспользуетсяРасширеннаяПодсказка" id="52"/>
+								</CheckBoxField>
+								<LabelField name="СписокПлановыеНачисленияДействуетДо" id="53">
+									<DataPath>СписокПлановыеНачисления.ДействуетДо</DataPath>
+									<ContextMenu name="СписокПлановыеНачисленияДействуетДоКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="СписокПлановыеНачисленияДействуетДоРасширеннаяПодсказка" id="55"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаУдержания" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удержания</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ushlab qolishlar</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Ушлаб туриш</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа удержания</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ushlab qolish guruhi</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаУдержанияРасширеннаяПодсказка" id="9"/>
+					<ChildItems>
+						<Table name="СписокПлановыеУдержания" id="56">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокПлановыеУдержания</DataPath>
+							<RowPictureDataPath>СписокПлановыеУдержания.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокПлановыеУдержанияКонтекстноеМеню" id="57"/>
+							<AutoCommandBar name="СписокПлановыеУдержанияКоманднаяПанель" id="58"/>
+							<ExtendedTooltip name="СписокПлановыеУдержанияРасширеннаяПодсказка" id="59"/>
+							<SearchStringAddition name="СписокПлановыеУдержанияСтрокаПоиска" id="60">
+								<AdditionSource>
+									<Item>СписокПлановыеУдержания</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПлановыеУдержанияСтрокаПоискаКонтекстноеМеню" id="61"/>
+								<ExtendedTooltip name="СписокПлановыеУдержанияСтрокаПоискаРасширеннаяПодсказка" id="62"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокПлановыеУдержанияСостояниеПросмотра" id="63">
+								<AdditionSource>
+									<Item>СписокПлановыеУдержания</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПлановыеУдержанияСостояниеПросмотраКонтекстноеМеню" id="64"/>
+								<ExtendedTooltip name="СписокПлановыеУдержанияСостояниеПросмотраРасширеннаяПодсказка" id="65"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокПлановыеУдержанияУправлениеПоиском" id="66">
+								<AdditionSource>
+									<Item>СписокПлановыеУдержания</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПлановыеУдержанияУправлениеПоискомКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="СписокПлановыеУдержанияУправлениеПоискомРасширеннаяПодсказка" id="68"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокПлановыеУдержанияРегистратор" id="72">
+									<DataPath>СписокПлановыеУдержания.Recorder</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияРегистраторКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияРегистраторРасширеннаяПодсказка" id="74"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеУдержанияПериод" id="69">
+									<DataPath>СписокПлановыеУдержания.Period</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияПериодКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияПериодРасширеннаяПодсказка" id="71"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеУдержанияСотрудник" id="78">
+									<DataPath>СписокПлановыеУдержания.Сотрудник</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияСотрудникКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияСотрудникРасширеннаяПодсказка" id="80"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеУдержанияУдержание" id="87">
+									<DataPath>СписокПлановыеУдержания.Удержание</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияУдержаниеКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияУдержаниеРасширеннаяПодсказка" id="89"/>
+								</LabelField>
+								<LabelField name="СписокПлановыеУдержанияРазмер" id="96">
+									<DataPath>СписокПлановыеУдержания.Размер</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияРазмерКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияРазмерРасширеннаяПодсказка" id="98"/>
+								</LabelField>
+								<CheckBoxField name="СписокПлановыеУдержанияИспользуется" id="93">
+									<DataPath>СписокПлановыеУдержания.Используется</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СписокПлановыеУдержанияИспользуетсяКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияИспользуетсяРасширеннаяПодсказка" id="95"/>
+								</CheckBoxField>
+								<LabelField name="СписокПлановыеУдержанияДействуетДо" id="99">
+									<DataPath>СписокПлановыеУдержания.ДействуетДо</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияДействуетДоКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияДействуетДоРасширеннаяПодсказка" id="101"/>
+								</LabelField>
+								<CheckBoxField name="СписокПлановыеУдержанияИспользуетсяПоОкончании" id="102">
+									<DataPath>СписокПлановыеУдержания.ИспользуетсяПоОкончании</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СписокПлановыеУдержанияИспользуетсяПоОкончанииКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияИспользуетсяПоОкончанииРасширеннаяПодсказка" id="104"/>
+								</CheckBoxField>
+								<LabelField name="СписокПлановыеУдержанияРазмерПоОкончании" id="105">
+									<DataPath>СписокПлановыеУдержания.РазмерПоОкончании</DataPath>
+									<ContextMenu name="СписокПлановыеУдержанияРазмерПоОкончанииКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="СписокПлановыеУдержанияРазмерПоОкончанииРасширеннаяПодсказка" id="107"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СписокПлановыеНачисления" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список плановые начисления</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ro'yxat rejalashtirilgan hisoblashlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.ПлановыеНачисления</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СписокПлановыеУдержания" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список плановые удержания</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ro'yxat rejalashtirilgan ushlab qolishlar</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.ПлановыеУдержания</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="Сотрудник" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сотрудник</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Xodim</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Сотрудники</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Организация" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tashkilot</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОтчетПоИзменениямНачисленийИУдержаний" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчет по изменениям начислений и удержаний</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisoblashlar va ushlab qolishlar o‘zgarishlari bo‘yicha hisobot</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отчет по изменениям начислений и удержаний</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisoblashlar va ushlab qolishlar o‘zgarishlari bo‘yicha hisobot</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтчетПоИзменениямНачисленийИУдержаний</Action>
+		</Command>
+	</Commands>
+</Form>

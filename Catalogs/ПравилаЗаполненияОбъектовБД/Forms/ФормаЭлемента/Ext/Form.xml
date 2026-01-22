@@ -1,0 +1,925 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНаименование" id="215">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наименование</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh nomi</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа наименование</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh nomi</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНаименованиеРасширеннаяПодсказка" id="216"/>
+			<ChildItems>
+				<InputField name="Наименование" id="1">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДанныеПриемника" id="147">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Данные приемника</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Qabul qiluvchi ma'lumotlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа данные приемника</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh qabul qiluvchi ma'lumotlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<ExtendedTooltip name="ГруппаДанныеПриемникаРасширеннаяПодсказка" id="148"/>
+			<ChildItems>
+				<LabelField name="ТипБДПриемник" id="149">
+					<DataPath>ТипБДПриемник</DataPath>
+					<Hiperlink>true</Hiperlink>
+					<ContextMenu name="ТипБДПриемникКонтекстноеМеню" id="150"/>
+					<ExtendedTooltip name="ТипБДПриемникРасширеннаяПодсказка" id="151"/>
+				</LabelField>
+				<LabelField name="Владелец" id="4">
+					<DataPath>Объект.Owner</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заполняемый объект</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>To'ldiriladigan obyekt</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<Hiperlink>true</Hiperlink>
+					<ContextMenu name="ВладелецКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="6"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДанныеИсточника" id="152">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Данные источника</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Manba ma'lumotlari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа данные источника</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh manba ma'lumotlari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<ExtendedTooltip name="ГруппаДанныеИсточникаРасширеннаяПодсказка" id="153"/>
+			<ChildItems>
+				<InputField name="ТипБД" id="25">
+					<DataPath>Объект.ТипБД</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип базы данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ma'lumotlar bazasi tipi</v8:content>
+						</v8:item>
+					</Title>
+					<Width>24</Width>
+					<ContextMenu name="ТипБДКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ТипБДРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<RadioButtonField name="ПоОбъектуБД" id="154">
+					<DataPath>Объект.ПоОбъектуБД</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способ получения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Qabul qilish usuli</v8:content>
+						</v8:item>
+					</Title>
+					<RadioButtonType>Auto</RadioButtonType>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Объект исходной базы</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Boshlang'ich bazaviy obyekt</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">1</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Произвольные источники</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Ixtiyoriy manbalar</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">0</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ContextMenu name="ПоОбъектуБДКонтекстноеМеню" id="155"/>
+					<ExtendedTooltip name="ПоОбъектуБДРасширеннаяПодсказка" id="156"/>
+					<Events>
+						<Event name="OnChange">ПоОбъектуБДПриИзменении</Event>
+					</Events>
+				</RadioButtonField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ИсходныйОбъект" id="37">
+			<DataPath>Объект.ИсходныйОбъектБД</DataPath>
+			<ChoiceParameterLinks>
+				<xr:Link>
+					<xr:Name>Отбор.Владелец</xr:Name>
+					<xr:DataPath xsi:type="xs:string">Объект.ТипБД</xr:DataPath>
+					<xr:ValueChange>Clear</xr:ValueChange>
+				</xr:Link>
+			</ChoiceParameterLinks>
+			<ContextMenu name="ИсходныйОбъектКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="ИсходныйОбъектРасширеннаяПодсказка" id="39"/>
+			<Events>
+				<Event name="OnChange">ИсходныйОбъектПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="ИсточникДляЗаполненияШапки" id="7">
+			<DataPath>Объект.ИсточникДляЗаполненияШапки</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ChoiceParameterLinks>
+				<xr:Link>
+					<xr:Name>Отбор.ПотребительРасчета</xr:Name>
+					<xr:DataPath xsi:type="xs:string">Объект.Owner</xr:DataPath>
+					<xr:ValueChange>Clear</xr:ValueChange>
+				</xr:Link>
+				<xr:Link>
+					<xr:Name>Отбор.НазначениеРасчетов</xr:Name>
+					<xr:DataPath xsi:type="xs:string">Объект.Ref</xr:DataPath>
+					<xr:ValueChange>Clear</xr:ValueChange>
+				</xr:Link>
+			</ChoiceParameterLinks>
+			<ChoiceParameters>
+				<app:item name="Отбор.СпособИспользования">
+					<app:value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation/>
+						<Value xsi:type="xr:DesignTimeRef">Enum.СпособыИспользованияОперандов.EnumValue.ДляЗаполненияОбъектовБД</Value>
+					</app:value>
+				</app:item>
+			</ChoiceParameters>
+			<ContextMenu name="ИсточникДляЗаполненияШапкиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ИсточникДляЗаполненияШапкиРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="StartChoice">ИсточникДляЗаполненияШапкиНачалоВыбора</Event>
+			</Events>
+		</InputField>
+		<CheckBoxField name="ПроизвольныйКодПослеЗаполнения" id="217">
+			<DataPath>Объект.ПроизвольныйКодПослеЗаполнения</DataPath>
+			<TitleLocation>Right</TitleLocation>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроизвольныйКодПослеЗаполненияКонтекстноеМеню" id="218"/>
+			<ExtendedTooltip name="ПроизвольныйКодПослеЗаполненияРасширеннаяПодсказка" id="219"/>
+			<Events>
+				<Event name="OnChange">ПроизвольныйКодПослеЗаполненияПриИзменении</Event>
+			</Events>
+		</CheckBoxField>
+		<Pages name="ГруппаНастройки" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа настройки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh sozlamalari</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа настройки</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh sozlamalari</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="44"/>
+			<ChildItems>
+				<Page name="ГруппаСинхронизация" id="79">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизиты шапки для поиска существующих документов и синхронизации с табличными частями</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Mavjud hujjatlarni qidirish va jadvalli qismlar bilan sinxronlashtirish uchun shapka rekvizitlari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа синхронизация</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh sinxronizatsiya</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСинхронизацияРасширеннаяПодсказка" id="80"/>
+					<ChildItems>
+						<Table name="РеквизитыШапкиДляСинхронизацииТЧ" id="81">
+							<ReadOnly>true</ReadOnly>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.РеквизитыШапкиДляСинхронизацииТЧ</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РеквизитыШапкиДляСинхронизацииТЧКонтекстноеМеню" id="82"/>
+							<AutoCommandBar name="РеквизитыШапкиДляСинхронизацииТЧКоманднаяПанель" id="83">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="РеквизитыШапкиДляСинхронизацииТЧОткрытьСписокРеквизитовТекущегоОбъекта" id="109">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОткрытьСписокРеквизитовТекущегоОбъекта</CommandName>
+										<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧОткрытьСписокРеквизитовТекущегоОбъектаРасширеннаяПодсказка" id="110"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧРасширеннаяПодсказка" id="84"/>
+							<SearchStringAddition name="РеквизитыШапкиДляСинхронизацииТЧСтрокаПоиска" id="85">
+								<AdditionSource>
+									<Item>РеквизитыШапкиДляСинхронизацииТЧ</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыШапкиДляСинхронизацииТЧСтрокаПоискаКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧСтрокаПоискаРасширеннаяПодсказка" id="89"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РеквизитыШапкиДляСинхронизацииТЧСостояниеПросмотра" id="90">
+								<AdditionSource>
+									<Item>РеквизитыШапкиДляСинхронизацииТЧ</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыШапкиДляСинхронизацииТЧСостояниеПросмотраКонтекстноеМеню" id="93"/>
+								<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧСостояниеПросмотраРасширеннаяПодсказка" id="94"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РеквизитыШапкиДляСинхронизацииТЧУправлениеПоиском" id="95">
+								<AdditionSource>
+									<Item>РеквизитыШапкиДляСинхронизацииТЧ</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыШапкиДляСинхронизацииТЧУправлениеПоискомКонтекстноеМеню" id="98"/>
+								<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧУправлениеПоискомРасширеннаяПодсказка" id="99"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="РеквизитыШапкиДляСинхронизацииТЧНомерСтроки" id="100">
+									<DataPath>Объект.РеквизитыШапкиДляСинхронизацииТЧ.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеквизитыШапкиДляСинхронизацииТЧНомерСтрокиКонтекстноеМеню" id="101"/>
+									<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧНомерСтрокиРасширеннаяПодсказка" id="102"/>
+								</LabelField>
+								<InputField name="РеквизитыШапкиДляСинхронизацииТЧСиноним" id="106">
+									<DataPath>Объект.РеквизитыШапкиДляСинхронизацииТЧ.Синоним</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РеквизитыШапкиДляСинхронизацииТЧСинонимКонтекстноеМеню" id="107"/>
+									<ExtendedTooltip name="РеквизитыШапкиДляСинхронизацииТЧСинонимРасширеннаяПодсказка" id="108"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаИсточникиТЧ" id="157">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Источники для заполнения ТЧ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>JQni to'ldirish manbalari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа источники ТЧ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh manbalar JQ</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаИсточникиТЧРасширеннаяПодсказка" id="158"/>
+					<ChildItems>
+						<Table name="ИсточникиДляЗаполненияТЧ" id="159">
+							<Representation>List</Representation>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ИсточникиДляЗаполненияТЧ</DataPath>
+							<SearchStringLocation>None</SearchStringLocation>
+							<ViewStatusLocation>None</ViewStatusLocation>
+							<SearchControlLocation>None</SearchControlLocation>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ИсточникиДляЗаполненияТЧКонтекстноеМеню" id="160"/>
+							<AutoCommandBar name="ИсточникиДляЗаполненияТЧКоманднаяПанель" id="161">
+								<ChildItems>
+									<Button name="ИсточникиДляЗаполненияТЧОбновитьСписокТЧ" id="190">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьСписокТЧ</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Обновить</v8:content>
+											</v8:item>
+											<v8:item>
+												<v8:lang>uz</v8:lang>
+												<v8:content>Yangilash</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="ИсточникиДляЗаполненияТЧОбновитьСписокТЧРасширеннаяПодсказка" id="191"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ИсточникиДляЗаполненияТЧРасширеннаяПодсказка" id="162"/>
+							<SearchStringAddition name="ИсточникиДляЗаполненияТЧСтрокаПоиска" id="163">
+								<AdditionSource>
+									<Item>ИсточникиДляЗаполненияТЧ</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсточникиДляЗаполненияТЧСтрокаПоискаКонтекстноеМеню" id="166"/>
+								<ExtendedTooltip name="ИсточникиДляЗаполненияТЧСтрокаПоискаРасширеннаяПодсказка" id="167"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ИсточникиДляЗаполненияТЧСостояниеПросмотра" id="168">
+								<AdditionSource>
+									<Item>ИсточникиДляЗаполненияТЧ</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсточникиДляЗаполненияТЧСостояниеПросмотраКонтекстноеМеню" id="171"/>
+								<ExtendedTooltip name="ИсточникиДляЗаполненияТЧСостояниеПросмотраРасширеннаяПодсказка" id="172"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ИсточникиДляЗаполненияТЧУправлениеПоиском" id="173">
+								<AdditionSource>
+									<Item>ИсточникиДляЗаполненияТЧ</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсточникиДляЗаполненияТЧУправлениеПоискомКонтекстноеМеню" id="176"/>
+								<ExtendedTooltip name="ИсточникиДляЗаполненияТЧУправлениеПоискомРасширеннаяПодсказка" id="177"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ИсточникиДляЗаполненияТЧНомерСтроки" id="178">
+									<DataPath>Объект.ИсточникиДляЗаполненияТЧ.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИсточникиДляЗаполненияТЧНомерСтрокиКонтекстноеМеню" id="179"/>
+									<ExtendedTooltip name="ИсточникиДляЗаполненияТЧНомерСтрокиРасширеннаяПодсказка" id="180"/>
+								</LabelField>
+								<InputField name="ИсточникиДляЗаполненияТЧТабличнаяЧасть" id="181">
+									<DataPath>Объект.ИсточникиДляЗаполненияТЧ.ТабличнаяЧасть</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИсточникиДляЗаполненияТЧТабличнаяЧастьКонтекстноеМеню" id="182"/>
+									<ExtendedTooltip name="ИсточникиДляЗаполненияТЧТабличнаяЧастьРасширеннаяПодсказка" id="183"/>
+								</InputField>
+								<CheckBoxField name="ИсточникиДляЗаполненияТЧИспользуется" id="184">
+									<DataPath>Объект.ИсточникиДляЗаполненияТЧ.Используется</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИсточникиДляЗаполненияТЧИспользуетсяКонтекстноеМеню" id="185"/>
+									<ExtendedTooltip name="ИсточникиДляЗаполненияТЧИспользуетсяРасширеннаяПодсказка" id="186"/>
+								</CheckBoxField>
+								<InputField name="ИсточникиДляЗаполненияТЧИсточникДанных" id="187">
+									<DataPath>Объект.ИсточникиДляЗаполненияТЧ.ИсточникДанных</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ChoiceParameterLinks>
+										<xr:Link>
+											<xr:Name>Отбор.НазначениеРасчетов</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Объект.Ref</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+										<xr:Link>
+											<xr:Name>Отбор.ПотребительРасчета</xr:Name>
+											<xr:DataPath xsi:type="xs:string">Items.ИсточникиДляЗаполненияТЧ.CurrentData.ТабличнаяЧасть</xr:DataPath>
+											<xr:ValueChange>Clear</xr:ValueChange>
+										</xr:Link>
+									</ChoiceParameterLinks>
+									<ChoiceParameters>
+										<app:item name="Отбор.СпособИспользования">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">Enum.СпособыИспользованияОперандов.EnumValue.ДляЗаполненияОбъектовБД</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="ИсточникиДляЗаполненияТЧИсточникДанныхКонтекстноеМеню" id="188"/>
+									<ExtendedTooltip name="ИсточникиДляЗаполненияТЧИсточникДанныхРасширеннаяПодсказка" id="189"/>
+									<Events>
+										<Event name="OnChange">ИсточникиДляЗаполненияТЧИсточникДанныхПриИзменении</Event>
+										<Event name="StartChoice">ИсточникиДляЗаполненияТЧИсточникДанныхНачалоВыбора</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СпособыЗаполненияПоказателейОбъектов" id="111">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способы заполнения реквизитов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Rekvizitlarni to'ldirish usullari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Способы заполнения показателей объектов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Obyektlar ko'rsatkichlarini to'ldirish usullari</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СпособыЗаполненияПоказателейОбъектовРасширеннаяПодсказка" id="112"/>
+					<ChildItems>
+						<Table name="ТаблицаПоказателейРасчета" id="113">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>ТаблицаПоказателейРасчета</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТаблицаПоказателейРасчетаКонтекстноеМеню" id="114"/>
+							<AutoCommandBar name="ТаблицаПоказателейРасчетаКоманднаяПанель" id="115">
+								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ТаблицаПоказателейРасчетаСортироватьСписокПоВозрастанию" id="222">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.ТаблицаПоказателейРасчета.StandardCommand.SortListAsc</CommandName>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="ТаблицаПоказателейРасчетаСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="223"/>
+									</Button>
+									<Button name="ТаблицаПоказателейРасчетаСортироватьСписокПоУбыванию" id="224">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Item.ТаблицаПоказателейРасчета.StandardCommand.SortListDesc</CommandName>
+										<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="ТаблицаПоказателейРасчетаСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="225"/>
+									</Button>
+									<Button name="ТаблицаПоказателейРасчетаОбновитьПоказателиБД" id="226">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОбновитьПоказателиБД</CommandName>
+										<ExtendedTooltip name="ТаблицаПоказателейРасчетаОбновитьПоказателиБДРасширеннаяПодсказка" id="227"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТаблицаПоказателейРасчетаРасширеннаяПодсказка" id="116"/>
+							<SearchStringAddition name="ТаблицаПоказателейРасчетаСтрокаПоиска" id="117">
+								<AdditionSource>
+									<Item>ТаблицаПоказателейРасчета</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаПоказателейРасчетаСтрокаПоискаКонтекстноеМеню" id="120"/>
+								<ExtendedTooltip name="ТаблицаПоказателейРасчетаСтрокаПоискаРасширеннаяПодсказка" id="121"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТаблицаПоказателейРасчетаСостояниеПросмотра" id="122">
+								<AdditionSource>
+									<Item>ТаблицаПоказателейРасчета</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаПоказателейРасчетаСостояниеПросмотраКонтекстноеМеню" id="125"/>
+								<ExtendedTooltip name="ТаблицаПоказателейРасчетаСостояниеПросмотраРасширеннаяПодсказка" id="126"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТаблицаПоказателейРасчетаУправлениеПоиском" id="127">
+								<AdditionSource>
+									<Item>ТаблицаПоказателейРасчета</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТаблицаПоказателейРасчетаУправлениеПоискомКонтекстноеМеню" id="130"/>
+								<ExtendedTooltip name="ТаблицаПоказателейРасчетаУправлениеПоискомРасширеннаяПодсказка" id="131"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="Selection">ТаблицаПоказателейРасчетаВыбор</Event>
+							</Events>
+							<ChildItems>
+								<InputField name="ТаблицаПоказателейРасчетаПоказательОбъекта" id="132">
+									<DataPath>ТаблицаПоказателейРасчета.Ссылка</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Реквизит</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Rekvizit</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаПоказателейРасчетаПоказательОбъектаКонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="ТаблицаПоказателейРасчетаПоказательОбъектаРасширеннаяПодсказка" id="134"/>
+								</InputField>
+								<InputField name="ТаблицаПоказателейРасчетаПолеТЧ" id="144">
+									<DataPath>ТаблицаПоказателейРасчета.Ссылка.ТабличнаяЧастьБД</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТаблицаПоказателейРасчетаПолеТЧКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ТаблицаПоказателейРасчетаПолеТЧРасширеннаяПодсказка" id="146"/>
+								</InputField>
+								<InputField name="ПроцедураРедактирования" id="138">
+									<DataPath>ТаблицаПоказателейРасчета.ПроцедураРедактирования</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Формула</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Formula</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПроцедураРедактированияКонтекстноеМеню" id="139"/>
+									<ExtendedTooltip name="ПроцедураРедактированияРасширеннаяПодсказка" id="140"/>
+								</InputField>
+								<PictureField name="ТаблицаПоказателейРасчетаПроизвольныйКод" id="141">
+									<DataPath>ТаблицаПоказателейРасчета.ПроизвольныйКод</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<TitleLocation>None</TitleLocation>
+									<EditMode>EnterOnInput</EditMode>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.ФормулаДляКнопки</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="ТаблицаПоказателейРасчетаПроизвольныйКодКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ТаблицаПоказателейРасчетаПроизвольныйКодРасширеннаяПодсказка" id="143"/>
+								</PictureField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПроизвольныйКод" id="213">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Произвольный код</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ixtiyoriy kod</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница произвольный код</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa ixtiyoriy kod</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаПроизвольныйКодРасширеннаяПодсказка" id="214"/>
+					<ChildItems>
+						<InputField name="ПроцедураЗаполнения" id="210">
+							<DataPath>Объект.ПроцедураЗаполнения</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MultiLine>true</MultiLine>
+							<ExtendedEdit>true</ExtendedEdit>
+							<ContextMenu name="ПроцедураЗаполненияКонтекстноеМеню" id="211"/>
+							<ExtendedTooltip name="ПроцедураЗаполненияРасширеннаяПодсказка" id="212"/>
+						</InputField>
+						<Button name="ПроверитьПроизвольныйКод" id="220">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ПроверитьПроизвольныйКод</CommandName>
+							<ExtendedTooltip name="ПроверитьПроизвольныйКодРасширеннаяПодсказка" id="221"/>
+						</Button>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПравилаЗаполненияОбъектовБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ТаблицаПоказателейРасчета" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица показателей расчета</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob ko'rsatkichlari jadvali</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Ссылка" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ссылка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Havola</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ПоказателиОбъектовБД</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Процедура" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процедура</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Protsedura</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПроцедураРедактирования" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процедура редактирования</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Tahrirlash jarayoni</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПроизвольныйКод" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Произвольный код</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ixtiyoriy kod</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТипБДПриемник" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип базы данных</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ma'lumotlar bazasi tipi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ТипыБазДанных</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоОбъектуТекущейИБ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По объекту текущей ИБ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>AB joriy obyekti bo'yicha</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОбновитьСписокТЧ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Yangilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить список ТЧ</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>JQ ro'yxatini yangilash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьСписокТЧ</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьСписокРеквизитовИсходногоОбъекта" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить список</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ro'yxatni sozlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть список реквизитов исходного объекта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Manba obyekt rekvizitlari ro‘yxatini ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСписокРеквизитовИсходногоОбъекта</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьСписокРеквизитовТекущегоОбъекта" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настроить список</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ro'yxatni sozlash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть список реквизитов текущего объекта</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Joriy obyekt rekvizitlari ro‘yxatini ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСписокРеквизитовТекущегоОбъекта</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПроверитьПроизвольныйКод" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Tekshirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проверить произвольный код</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ixtiyoriy kodni tekshirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПроверитьПроизвольныйКод</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОбновитьПоказателиБД" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить заполняемые реквизиты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Toʻldiriladigan rekvizitlarni yangilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить показатели БД</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>MB ko'rsatkichlarini yangilash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьПоказателиБД</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

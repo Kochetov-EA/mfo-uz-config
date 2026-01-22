@@ -1,0 +1,1382 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Шапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shapka</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Shapka</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<UsualGroup name="ШапкаЛево" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ШапкаЛевоРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДатаИНомер" id="7">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дата и номер</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh sana va raqam</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дата и номер</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh sana va raqam</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДатаИНомерРасширеннаяПодсказка" id="8"/>
+							<ChildItems>
+								<InputField name="Номер" id="9">
+									<DataPath>Объект.Number</DataPath>
+									<ContextMenu name="НомерКонтекстноеМеню" id="10"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="11"/>
+								</InputField>
+								<InputField name="Дата" id="12">
+									<DataPath>Объект.Date</DataPath>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="13"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="14"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="Контрагент" id="27">
+							<DataPath>Объект.Контрагент</DataPath>
+							<ContextMenu name="КонтрагентКонтекстноеМеню" id="28"/>
+							<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="29"/>
+						</InputField>
+						<InputField name="ДоговорКонтрагента" id="30">
+							<DataPath>Объект.ДоговорКонтрагента</DataPath>
+							<ContextMenu name="ДоговорКонтрагентаКонтекстноеМеню" id="31"/>
+							<ExtendedTooltip name="ДоговорКонтрагентаРасширеннаяПодсказка" id="32"/>
+							<Events>
+								<Event name="OnChange">ДоговорКонтрагентаПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ШапкаПраво" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Шапка лево</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Shapka chap</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ШапкаПравоРасширеннаяПодсказка" id="6"/>
+					<ChildItems>
+						<InputField name="Организация" id="15">
+							<DataPath>Объект.Организация</DataPath>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="16"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="17"/>
+						</InputField>
+						<InputField name="ПодразделениеОрганизации" id="18">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="19"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="20"/>
+						</InputField>
+						<InputField name="Валюта" id="35">
+							<DataPath>Объект.Валюта</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="ВалютаКонтекстноеМеню" id="36"/>
+							<ExtendedTooltip name="ВалютаРасширеннаяПодсказка" id="37"/>
+						</InputField>
+						<UsualGroup name="ГруппаКурсов" id="33">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа курсов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Kurslar guruhi</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа курсов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Kurslar guruhi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКурсовРасширеннаяПодсказка" id="34"/>
+							<ChildItems>
+								<InputField name="Курс" id="38">
+									<DataPath>Объект.Курс</DataPath>
+									<ContextMenu name="КурсКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="КурсРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<InputField name="Кратность" id="41">
+									<DataPath>Объект.Кратность</DataPath>
+									<ContextMenu name="КратностьКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="КратностьРасширеннаяПодсказка" id="43"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Sahifalar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="45"/>
+			<ChildItems>
+				<Page name="СтраницаОсновное" id="46">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основное</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Asosiy</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основное</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa asosiy</v8:content>
+						</v8:item>
+					</ToolTip>
+					<HorizontalStretch>true</HorizontalStretch>
+					<VerticalStretch>true</VerticalStretch>
+					<ExtendedTooltip name="СтраницаОсновноеРасширеннаяПодсказка" id="47"/>
+					<ChildItems>
+						<InputField name="ФинансовыйИнструмент" id="201">
+							<DataPath>Объект.ФинансовыйИнструмент</DataPath>
+							<ContextMenu name="ФинансовыйИнструментКонтекстноеМеню" id="202"/>
+							<ExtendedTooltip name="ФинансовыйИнструментРасширеннаяПодсказка" id="203"/>
+							<Events>
+								<Event name="OnChange">ФинансовыйИнструментПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="СпособУчета" id="324">
+							<DataPath>Объект.СпособУчета</DataPath>
+							<Visible>false</Visible>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="СпособУчетаКонтекстноеМеню" id="325"/>
+							<ExtendedTooltip name="СпособУчетаРасширеннаяПодсказка" id="326"/>
+						</InputField>
+						<InputField name="АктивОбязательство" id="321">
+							<DataPath>Объект.АктивОбязательство</DataPath>
+							<Visible>false</Visible>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="АктивОбязательствоКонтекстноеМеню" id="322"/>
+							<ExtendedTooltip name="АктивОбязательствоРасширеннаяПодсказка" id="323"/>
+						</InputField>
+						<UsualGroup name="ГруппаПСС" id="90">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ПСС</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh PSS</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ПСС</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh PSS</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПССРасширеннаяПодсказка" id="91"/>
+							<ChildItems>
+								<InputField name="СчетАктива" id="53">
+									<DataPath>Объект.СчетАктива</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="СчетАктиваКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="СчетАктиваРасширеннаяПодсказка" id="55"/>
+								</InputField>
+								<InputField name="СчетОбязательства" id="62">
+									<DataPath>Объект.СчетОбязательства</DataPath>
+									<ContextMenu name="СчетОбязательстваКонтекстноеМеню" id="63"/>
+									<ExtendedTooltip name="СчетОбязательстваРасширеннаяПодсказка" id="64"/>
+								</InputField>
+								<InputField name="СчетДоходаОтПереоценкиФинансовогоИнструмента" id="327">
+									<DataPath>Объект.СчетДоходаОтПереоценкиФинансовогоИнструмента</DataPath>
+									<ContextMenu name="СчетДоходаОтПереоценкиФинансовогоИнструментаКонтекстноеМеню" id="328"/>
+									<ExtendedTooltip name="СчетДоходаОтПереоценкиФинансовогоИнструментаРасширеннаяПодсказка" id="329"/>
+								</InputField>
+								<InputField name="СчетЗатратОтПереоценкиФинансовогоИнструмента" id="330">
+									<DataPath>Объект.СчетЗатратОтПереоценкиФинансовогоИнструмента</DataPath>
+									<ContextMenu name="СчетЗатратОтПереоценкиФинансовогоИнструментаКонтекстноеМеню" id="331"/>
+									<ExtendedTooltip name="СчетЗатратОтПереоценкиФинансовогоИнструментаРасширеннаяПодсказка" id="332"/>
+								</InputField>
+								<InputField name="СчетПрочегоСовокупногоДохода" id="204">
+									<DataPath>Объект.СчетПрочегоСовокупногоДохода</DataPath>
+									<ContextMenu name="СчетПрочегоСовокупногоДоходаКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="СчетПрочегоСовокупногоДоходаРасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<InputField name="СчетПрочихКомпонентовСобственногоКапитала" id="207">
+									<DataPath>Объект.СчетПрочихКомпонентовСобственногоКапитала</DataPath>
+									<ContextMenu name="СчетПрочихКомпонентовСобственногоКапиталаКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="СчетПрочихКомпонентовСобственногоКапиталаРасширеннаяПодсказка" id="209"/>
+								</InputField>
+								<InputField name="СчетТекущейДебиторскойЗадолженности" id="210">
+									<DataPath>Объект.СчетТекущейДебиторскойЗадолженности</DataPath>
+									<ContextMenu name="СчетТекущейДебиторскойЗадолженностиКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="СчетТекущейДебиторскойЗадолженностиРасширеннаяПодсказка" id="212"/>
+								</InputField>
+								<InputField name="СчетТекущейКредиторскойЗадолженности" id="213">
+									<DataPath>Объект.СчетТекущейКредиторскойЗадолженности</DataPath>
+									<ContextMenu name="СчетТекущейКредиторскойЗадолженностиКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="СчетТекущейКредиторскойЗадолженностиРасширеннаяПодсказка" id="215"/>
+								</InputField>
+								<InputField name="СуммаДоговора" id="71">
+									<DataPath>Объект.СуммаДоговора</DataPath>
+									<ContextMenu name="СуммаДоговораКонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="СуммаДоговораРасширеннаяПодсказка" id="73"/>
+								</InputField>
+								<InputField name="НоминальнаяСтоимость" id="315">
+									<DataPath>Объект.НоминальнаяСтоимость</DataPath>
+									<ContextMenu name="НоминальнаяСтоимостьКонтекстноеМеню" id="316"/>
+									<ExtendedTooltip name="НоминальнаяСтоимостьРасширеннаяПодсказка" id="317"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПАС" id="216">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ПАС</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh PAS</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ПСС</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh PSS</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПАСРасширеннаяПодсказка" id="217"/>
+							<ChildItems>
+								<CheckBoxField name="УчётПоДисконтированнойСтоимости" id="407">
+									<DataPath>Объект.УчётПоДисконтированнойСтоимости</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="УчётПоДисконтированнойСтоимостиКонтекстноеМеню" id="408"/>
+									<ExtendedTooltip name="УчётПоДисконтированнойСтоимостиРасширеннаяПодсказка" id="409"/>
+									<Events>
+										<Event name="OnChange">УчётПоДисконтированнойСтоимостиПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="СчетАктива1" id="294">
+									<DataPath>Объект.СчетАктива</DataPath>
+									<ContextMenu name="СчетАктива1КонтекстноеМеню" id="295"/>
+									<ExtendedTooltip name="СчетАктива1РасширеннаяПодсказка" id="296"/>
+								</InputField>
+								<InputField name="СчетДоходовПоПроцентам" id="297">
+									<DataPath>Объект.СчетДоходовПоПроцентам</DataPath>
+									<ContextMenu name="СчетДоходовПоПроцентамКонтекстноеМеню" id="298"/>
+									<ExtendedTooltip name="СчетДоходовПоПроцентамРасширеннаяПодсказка" id="299"/>
+								</InputField>
+								<InputField name="СчетРасходовПоПроцентам" id="336">
+									<DataPath>Объект.СчетРасходовПоПроцентам</DataPath>
+									<ContextMenu name="СчетРасходовПоПроцентамКонтекстноеМеню" id="337"/>
+									<ExtendedTooltip name="СчетРасходовПоПроцентамРасширеннаяПодсказка" id="338"/>
+								</InputField>
+								<InputField name="СчетОбязательства1" id="300">
+									<DataPath>Объект.СчетОбязательства</DataPath>
+									<ContextMenu name="СчетОбязательства1КонтекстноеМеню" id="301"/>
+									<ExtendedTooltip name="СчетОбязательства1РасширеннаяПодсказка" id="302"/>
+								</InputField>
+								<InputField name="СчетТекущейЧастиОбязательства" id="354">
+									<DataPath>Объект.СчетТекущейЧастиОбязательства</DataPath>
+									<ContextMenu name="СчетТекущейЧастиОбязательстваКонтекстноеМеню" id="355"/>
+									<ExtendedTooltip name="СчетТекущейЧастиОбязательстваРасширеннаяПодсказка" id="356"/>
+								</InputField>
+								<InputField name="СчетТекущейДебиторскойЗадолженности1" id="333">
+									<DataPath>Объект.СчетТекущейДебиторскойЗадолженности</DataPath>
+									<ContextMenu name="СчетТекущейДебиторскойЗадолженности1КонтекстноеМеню" id="334"/>
+									<ExtendedTooltip name="СчетТекущейДебиторскойЗадолженности1РасширеннаяПодсказка" id="335"/>
+								</InputField>
+								<InputField name="СчетТекущейКредиторскойЗадолженности1" id="339">
+									<DataPath>Объект.СчетТекущейКредиторскойЗадолженности</DataPath>
+									<ContextMenu name="СчетТекущейКредиторскойЗадолженности1КонтекстноеМеню" id="340"/>
+									<ExtendedTooltip name="СчетТекущейКредиторскойЗадолженности1РасширеннаяПодсказка" id="341"/>
+								</InputField>
+								<InputField name="СуммаДоговора1" id="306">
+									<DataPath>Объект.СуммаДоговора</DataPath>
+									<ContextMenu name="СуммаДоговора1КонтекстноеМеню" id="307"/>
+									<ExtendedTooltip name="СуммаДоговора1РасширеннаяПодсказка" id="308"/>
+								</InputField>
+								<InputField name="СчетДопРасходов" id="309">
+									<DataPath>Объект.СчетДопРасходов</DataPath>
+									<ContextMenu name="СчетДопРасходовКонтекстноеМеню" id="310"/>
+									<ExtendedTooltip name="СчетДопРасходовРасширеннаяПодсказка" id="311"/>
+								</InputField>
+								<InputField name="СуммаДопРасходов" id="312">
+									<DataPath>Объект.СуммаДопРасходов</DataPath>
+									<ContextMenu name="СуммаДопРасходовКонтекстноеМеню" id="313"/>
+									<ExtendedTooltip name="СуммаДопРасходовРасширеннаяПодсказка" id="314"/>
+								</InputField>
+								<InputField name="НоминальнаяСтоимость1" id="318">
+									<DataPath>Объект.НоминальнаяСтоимость</DataPath>
+									<ContextMenu name="НоминальнаяСтоимость1КонтекстноеМеню" id="319"/>
+									<ExtendedTooltip name="НоминальнаяСтоимость1РасширеннаяПодсказка" id="320"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаЗаймКредитДисконт" id="357">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа займ кредит дисконт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh qarz kredit diskont</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа займ кредит дисконт</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh qarz kredit diskont</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЗаймКредитДисконтРасширеннаяПодсказка" id="358"/>
+							<ChildItems>
+								<CheckBoxField name="УчётПоДисконтированнойСтоимости1" id="410">
+									<DataPath>Объект.УчётПоДисконтированнойСтоимости</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="УчётПоДисконтированнойСтоимости1КонтекстноеМеню" id="411"/>
+									<ExtendedTooltip name="УчётПоДисконтированнойСтоимости1РасширеннаяПодсказка" id="412"/>
+									<Events>
+										<Event name="OnChange">УчётПоДисконтированнойСтоимости1ПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="СчетАктива2" id="359">
+									<DataPath>Объект.СчетАктива</DataPath>
+									<ContextMenu name="СчетАктива2КонтекстноеМеню" id="360"/>
+									<ExtendedTooltip name="СчетАктива2РасширеннаяПодсказка" id="361"/>
+								</InputField>
+								<InputField name="СчетКСПроцентовПоСтавкеКПолучению" id="362">
+									<DataPath>Объект.СчетКСПроцентовПоСтавкеКПолучению</DataPath>
+									<ContextMenu name="СчетКСПроцентовПоСтавкеКПолучениюКонтекстноеМеню" id="363"/>
+									<ExtendedTooltip name="СчетКСПроцентовПоСтавкеКПолучениюРасширеннаяПодсказка" id="364"/>
+								</InputField>
+								<InputField name="СчетДоходовПоПроцентам1" id="365">
+									<DataPath>Объект.СчетДоходовПоПроцентам</DataPath>
+									<ContextMenu name="СчетДоходовПоПроцентам1КонтекстноеМеню" id="366"/>
+									<ExtendedTooltip name="СчетДоходовПоПроцентам1РасширеннаяПодсказка" id="367"/>
+								</InputField>
+								<InputField name="СчетРасходовПоПроцентам1" id="368">
+									<DataPath>Объект.СчетРасходовПоПроцентам</DataPath>
+									<ContextMenu name="СчетРасходовПоПроцентам1КонтекстноеМеню" id="369"/>
+									<ExtendedTooltip name="СчетРасходовПоПроцентам1РасширеннаяПодсказка" id="370"/>
+								</InputField>
+								<InputField name="СчетОбязательства2" id="371">
+									<DataPath>Объект.СчетОбязательства</DataPath>
+									<ContextMenu name="СчетОбязательства2КонтекстноеМеню" id="372"/>
+									<ExtendedTooltip name="СчетОбязательства2РасширеннаяПодсказка" id="373"/>
+								</InputField>
+								<InputField name="СчетКСПроцентовПоСтавкеКВыплате" id="374">
+									<DataPath>Объект.СчетКСПроцентовПоСтавкеКВыплате</DataPath>
+									<ContextMenu name="СчетКСПроцентовПоСтавкеКВыплатеКонтекстноеМеню" id="375"/>
+									<ExtendedTooltip name="СчетКСПроцентовПоСтавкеКВыплатеРасширеннаяПодсказка" id="376"/>
+								</InputField>
+								<InputField name="СчетТекущейКредиторскойЗадолженности2" id="377">
+									<DataPath>Объект.СчетТекущейКредиторскойЗадолженности</DataPath>
+									<ContextMenu name="СчетТекущейКредиторскойЗадолженности2КонтекстноеМеню" id="378"/>
+									<ExtendedTooltip name="СчетТекущейКредиторскойЗадолженности2РасширеннаяПодсказка" id="379"/>
+								</InputField>
+								<InputField name="СчетТекущейДебиторскойЗадолженности2" id="380">
+									<DataPath>Объект.СчетТекущейДебиторскойЗадолженности</DataPath>
+									<ContextMenu name="СчетТекущейДебиторскойЗадолженности2КонтекстноеМеню" id="381"/>
+									<ExtendedTooltip name="СчетТекущейДебиторскойЗадолженности2РасширеннаяПодсказка" id="382"/>
+								</InputField>
+								<InputField name="СчетДисконтаЗаймКредит" id="383">
+									<DataPath>Объект.СчетДисконтаЗаймКредит</DataPath>
+									<ContextMenu name="СчетДисконтаЗаймКредитКонтекстноеМеню" id="384"/>
+									<ExtendedTooltip name="СчетДисконтаЗаймКредитРасширеннаяПодсказка" id="385"/>
+								</InputField>
+								<InputField name="СчетПрочихРасходов" id="386">
+									<DataPath>Объект.СчетПрочихРасходов</DataPath>
+									<ContextMenu name="СчетПрочихРасходовКонтекстноеМеню" id="387"/>
+									<ExtendedTooltip name="СчетПрочихРасходовРасширеннаяПодсказка" id="388"/>
+								</InputField>
+								<InputField name="СчетПрочихДоходов" id="389">
+									<DataPath>Объект.СчетПрочихДоходов</DataPath>
+									<ContextMenu name="СчетПрочихДоходовКонтекстноеМеню" id="390"/>
+									<ExtendedTooltip name="СчетПрочихДоходовРасширеннаяПодсказка" id="391"/>
+								</InputField>
+								<InputField name="СчетДопРасходов1" id="392">
+									<DataPath>Объект.СчетДопРасходов</DataPath>
+									<ContextMenu name="СчетДопРасходов1КонтекстноеМеню" id="393"/>
+									<ExtendedTooltip name="СчетДопРасходов1РасширеннаяПодсказка" id="394"/>
+								</InputField>
+								<InputField name="СуммаДопРасходов1" id="395">
+									<DataPath>Объект.СуммаДопРасходов</DataPath>
+									<ContextMenu name="СуммаДопРасходов1КонтекстноеМеню" id="396"/>
+									<ExtendedTooltip name="СуммаДопРасходов1РасширеннаяПодсказка" id="397"/>
+								</InputField>
+								<InputField name="СуммаДоговора2" id="398">
+									<DataPath>Объект.СуммаДоговора</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сумма договора</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Shartnoma miqdori</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СуммаДоговора2КонтекстноеМеню" id="399"/>
+									<ExtendedTooltip name="СуммаДоговора2РасширеннаяПодсказка" id="400"/>
+								</InputField>
+								<LabelField name="ГрафикИтогАмортизацияДисконта" id="401">
+									<DataPath>Объект.График.TotalАмортизацияДисконта</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Суммой дисконта (премии)</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Discount (mukofot) miqdori bilan</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ГрафикИтогАмортизацияДисконтаКонтекстноеМеню" id="402"/>
+									<ExtendedTooltip name="ГрафикИтогАмортизацияДисконтаРасширеннаяПодсказка" id="403"/>
+								</LabelField>
+								<LabelField name="ГрафикИтогРасчётнаяВеличина" id="404">
+									<DataPath>Объект.График.TotalРасчётнаяВеличина</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Приведенная стоимость (расчет)</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Keltirilgan qiymat (hisoblash)</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ГрафикИтогРасчётнаяВеличинаКонтекстноеМеню" id="405"/>
+									<ExtendedTooltip name="ГрафикИтогРасчётнаяВеличинаРасширеннаяПодсказка" id="406"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаГрафик" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>График</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Jadval</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница основное</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sahifa asosiy</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтраницаГрафикРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<UsualGroup name="ГрафикШапка" id="123">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>График шапка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Jadval shapka</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>График шапка</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Jadval shapka</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГрафикШапкаРасширеннаяПодсказка" id="124"/>
+							<ChildItems>
+								<UsualGroup name="ГрафикШапкаЛево" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График шапка лево</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Grafik shapka chap</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График шапка лево</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Grafik shapka chap</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Width>25</Width>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГрафикШапкаЛевоРасширеннаяПодсказка" id="126"/>
+									<ChildItems>
+										<InputField name="ЭффективнаяСтавка" id="282">
+											<DataPath>Объект.ЭффективнаяСтавка</DataPath>
+											<TitleLocation>Left</TitleLocation>
+											<ContextMenu name="ЭффективнаяСтавкаКонтекстноеМеню" id="283"/>
+											<ExtendedTooltip name="ЭффективнаяСтавкаРасширеннаяПодсказка" id="284"/>
+											<Events>
+												<Event name="OnChange">ЭффективнаяСтавкаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="РыночнаяСтавка" id="288">
+											<DataPath>Объект.РыночнаяСтавка</DataPath>
+											<TitleLocation>Left</TitleLocation>
+											<ContextMenu name="РыночнаяСтавкаКонтекстноеМеню" id="289"/>
+											<ExtendedTooltip name="РыночнаяСтавкаРасширеннаяПодсказка" id="290"/>
+											<Events>
+												<Event name="OnChange">РыночнаяСтавкаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="КупоннаяСтавка" id="285">
+											<DataPath>Объект.КупоннаяСтавка</DataPath>
+											<TitleLocation>Left</TitleLocation>
+											<ContextMenu name="КупоннаяСтавкаКонтекстноеМеню" id="286"/>
+											<ExtendedTooltip name="КупоннаяСтавкаРасширеннаяПодсказка" id="287"/>
+											<Events>
+												<Event name="OnChange">КупоннаяСтавкаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<CheckBoxField name="ОтключитьАвторасчет" id="120">
+											<DataPath>Объект.ОтключитьАвторасчет</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ОтключитьАвторасчетКонтекстноеМеню" id="121"/>
+											<ExtendedTooltip name="ОтключитьАвторасчетРасширеннаяПодсказка" id="122"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГрафикШапкаПраво" id="127">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График шапка лево</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Grafik shapka chap</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График шапка лево</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Grafik shapka chap</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГрафикШапкаПравоРасширеннаяПодсказка" id="128"/>
+									<ChildItems>
+										<InputField name="Периодичность" id="114">
+											<DataPath>Объект.Периодичность</DataPath>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xr:DesignTimeRef">Enum.Периодичность.EnumValue.Месяц</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xr:DesignTimeRef">Enum.Периодичность.EnumValue.Квартал</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation/>
+														<Value xsi:type="xr:DesignTimeRef">Enum.Периодичность.EnumValue.Год</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ContextMenu name="ПериодичностьКонтекстноеМеню" id="115"/>
+											<ExtendedTooltip name="ПериодичностьРасширеннаяПодсказка" id="116"/>
+											<Events>
+												<Event name="OnChange">ПериодичностьПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="ГруппаГрафик" id="129">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа график</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh grafik</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа график</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh grafik</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>AlwaysHorizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаГрафикРасширеннаяПодсказка" id="130"/>
+											<ChildItems>
+												<InputField name="ДатаНачалаГрафика" id="108">
+													<DataPath>Объект.ДатаНачалаГрафика</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>График с</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Jadval dan</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДатаНачалаГрафикаКонтекстноеМеню" id="109"/>
+													<ExtendedTooltip name="ДатаНачалаГрафикаРасширеннаяПодсказка" id="110"/>
+													<Events>
+														<Event name="OnChange">ДатаНачалаГрафикаПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ДатаОкончанияГрафика" id="117">
+													<DataPath>Объект.ДатаОкончанияГрафика</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>по</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>bo'yicha</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДатаОкончанияГрафикаКонтекстноеМеню" id="118"/>
+													<ExtendedTooltip name="ДатаОкончанияГрафикаРасширеннаяПодсказка" id="119"/>
+													<Events>
+														<Event name="OnChange">ДатаОкончанияГрафикаПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ПериодЧисло" id="179">
+											<DataPath>Объект.ПериодЧисло</DataPath>
+											<ContextMenu name="ПериодЧислоКонтекстноеМеню" id="180"/>
+											<ExtendedTooltip name="ПериодЧислоРасширеннаяПодсказка" id="181"/>
+											<Events>
+												<Event name="OnChange">ПериодЧислоПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="ГруппаГрафикЗаймДисконт" id="442">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа график займ дисконт</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh jadval qarz diskont</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа график займ дисконт</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh jadval qarz diskont</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаГрафикЗаймДисконтРасширеннаяПодсказка" id="443"/>
+											<ChildItems>
+												<UsualGroup name="ГруппаГрафикаЗайма" id="444">
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа графика займа</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Qarz jadvali guruhi</v8:content>
+														</v8:item>
+													</Title>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Группа графика займа</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Qarz jadvali guruhi</v8:content>
+														</v8:item>
+													</ToolTip>
+													<Representation>None</Representation>
+													<ShowTitle>false</ShowTitle>
+													<ExtendedTooltip name="ГруппаГрафикаЗаймаРасширеннаяПодсказка" id="445"/>
+													<ChildItems>
+														<CheckBoxField name="НеУчитыватьПервыйИПоследнийДень" id="446">
+															<DataPath>Объект.НеУчитыватьПервыйИПоследнийДень</DataPath>
+															<Title>
+																<v8:item>
+																	<v8:lang>ru</v8:lang>
+																	<v8:content>Не учитывать первый день</v8:content>
+																</v8:item>
+																<v8:item>
+																	<v8:lang>uz</v8:lang>
+																	<v8:content>Birinchi kunni hisobga olmaslik</v8:content>
+																</v8:item>
+															</Title>
+															<CheckBoxType>Auto</CheckBoxType>
+															<ContextMenu name="НеУчитыватьПервыйИПоследнийДеньКонтекстноеМеню" id="447"/>
+															<ExtendedTooltip name="НеУчитыватьПервыйИПоследнийДеньРасширеннаяПодсказка" id="448"/>
+														</CheckBoxField>
+														<InputField name="ДатаПервойВыплаты" id="449">
+															<DataPath>Объект.ДатаПервойВыплаты</DataPath>
+															<ContextMenu name="ДатаПервойВыплатыКонтекстноеМеню" id="450"/>
+															<ExtendedTooltip name="ДатаПервойВыплатыРасширеннаяПодсказка" id="451"/>
+															<Events>
+																<Event name="OnChange">ДатаПервойВыплатыПриИзменении</Event>
+															</Events>
+														</InputField>
+													</ChildItems>
+												</UsualGroup>
+												<RadioButtonField name="РежимЗаймаКредита" id="452">
+													<DataPath>Объект.РежимЗаймаКредита</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Режим</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Rejim</v8:content>
+														</v8:item>
+													</Title>
+													<RadioButtonType>Auto</RadioButtonType>
+													<ChoiceList>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Дисконт</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>uz</v8:lang>
+																		<v8:content>Diskont</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xs:decimal">0</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Премия</v8:content>
+																	</v8:item>
+																	<v8:item>
+																		<v8:lang>uz</v8:lang>
+																		<v8:content>Mukofot</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xs:decimal">1</Value>
+															</xr:Value>
+														</xr:Item>
+													</ChoiceList>
+													<ContextMenu name="РежимЗаймаКредитаКонтекстноеМеню" id="453"/>
+													<ExtendedTooltip name="РежимЗаймаКредитаРасширеннаяПодсказка" id="454"/>
+												</RadioButtonField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="График" id="133">
+							<ReadOnly>true</ReadOnly>
+							<Footer>true</Footer>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.График</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ГрафикКонтекстноеМеню" id="134"/>
+							<AutoCommandBar name="ГрафикКоманднаяПанель" id="135">
+								<ChildItems>
+									<Button name="ГрафикЗаполнитьГрафик" id="182">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ЗаполнитьГрафик</CommandName>
+										<ExtendedTooltip name="ГрафикЗаполнитьГрафикРасширеннаяПодсказка" id="183"/>
+									</Button>
+									<Button name="ГрафикЗагрузитьДанныеИзExcel" id="190">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ЗагрузитьДанныеИзExcel</CommandName>
+										<ExtendedTooltip name="ГрафикЗагрузитьДанныеИзExcelРасширеннаяПодсказка" id="191"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ГрафикРасширеннаяПодсказка" id="136"/>
+							<SearchStringAddition name="ГрафикСтрокаПоиска" id="137">
+								<AdditionSource>
+									<Item>График</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ГрафикСтрокаПоискаКонтекстноеМеню" id="138"/>
+								<ExtendedTooltip name="ГрафикСтрокаПоискаРасширеннаяПодсказка" id="139"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ГрафикСостояниеПросмотра" id="140">
+								<AdditionSource>
+									<Item>График</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ГрафикСостояниеПросмотраКонтекстноеМеню" id="141"/>
+								<ExtendedTooltip name="ГрафикСостояниеПросмотраРасширеннаяПодсказка" id="142"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ГрафикУправлениеПоиском" id="143">
+								<AdditionSource>
+									<Item>График</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ГрафикУправлениеПоискомКонтекстноеМеню" id="144"/>
+								<ExtendedTooltip name="ГрафикУправлениеПоискомРасширеннаяПодсказка" id="145"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ГрафикПериод" id="246">
+									<DataPath>Объект.График.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикПериодКонтекстноеМеню" id="247"/>
+									<ExtendedTooltip name="ГрафикПериодРасширеннаяПодсказка" id="248"/>
+								</InputField>
+								<InputField name="ГрафикДатаНачала" id="249">
+									<DataPath>Объект.График.ДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикДатаНачалаКонтекстноеМеню" id="250"/>
+									<ExtendedTooltip name="ГрафикДатаНачалаРасширеннаяПодсказка" id="251"/>
+								</InputField>
+								<InputField name="ГрафикДатаОкончания" id="252">
+									<DataPath>Объект.График.ДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикДатаОкончанияКонтекстноеМеню" id="253"/>
+									<ExtendedTooltip name="ГрафикДатаОкончанияРасширеннаяПодсказка" id="254"/>
+								</InputField>
+								<InputField name="ГрафикКоличествоДней" id="255">
+									<DataPath>Объект.График.КоличествоДней</DataPath>
+									<Visible>false</Visible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикКоличествоДнейКонтекстноеМеню" id="256"/>
+									<ExtendedTooltip name="ГрафикКоличествоДнейРасширеннаяПодсказка" id="257"/>
+								</InputField>
+								<InputField name="ГрафикАмортизируемаяСтоимостьСН" id="258">
+									<DataPath>Объект.График.АмортизируемаяСтоимостьСН</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикАмортизируемаяСтоимостьСНКонтекстноеМеню" id="259"/>
+									<ExtendedTooltip name="ГрафикАмортизируемаяСтоимостьСНРасширеннаяПодсказка" id="260"/>
+								</InputField>
+								<InputField name="ГрафикПроцентЭС" id="261">
+									<DataPath>Объект.График.ПроцентЭС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.График.TotalПроцентЭС</FooterDataPath>
+									<ContextMenu name="ГрафикПроцентЭСКонтекстноеМеню" id="262"/>
+									<ExtendedTooltip name="ГрафикПроцентЭСРасширеннаяПодсказка" id="263"/>
+								</InputField>
+								<InputField name="ГрафикПроцентКС" id="264">
+									<DataPath>Объект.График.ПроцентКС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.График.TotalПроцентКС</FooterDataPath>
+									<ContextMenu name="ГрафикПроцентКСКонтекстноеМеню" id="265"/>
+									<ExtendedTooltip name="ГрафикПроцентКСРасширеннаяПодсказка" id="266"/>
+								</InputField>
+								<InputField name="ГрафикАмортизацияСкидки" id="267">
+									<DataPath>Объект.График.АмортизацияСкидки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.График.TotalАмортизацияСкидки</FooterDataPath>
+									<ContextMenu name="ГрафикАмортизацияСкидкиКонтекстноеМеню" id="268"/>
+									<ExtendedTooltip name="ГрафикАмортизацияСкидкиРасширеннаяПодсказка" id="269"/>
+								</InputField>
+								<InputField name="ГрафикСальдоДисконта" id="270">
+									<DataPath>Объект.График.СальдоДисконта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикСальдоДисконтаКонтекстноеМеню" id="271"/>
+									<ExtendedTooltip name="ГрафикСальдоДисконтаРасширеннаяПодсказка" id="272"/>
+								</InputField>
+								<InputField name="ГрафикАмортизируемаяСтоимостьСК" id="273">
+									<DataPath>Объект.График.АмортизируемаяСтоимостьСК</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикАмортизируемаяСтоимостьСККонтекстноеМеню" id="274"/>
+									<ExtendedTooltip name="ГрафикАмортизируемаяСтоимостьСКРасширеннаяПодсказка" id="275"/>
+								</InputField>
+								<InputField name="ГрафикВыплатаПоОсновномуДолгу" id="342">
+									<DataPath>Объект.График.ВыплатаПоОсновномуДолгу</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.График.TotalВыплатаПоОсновномуДолгу</FooterDataPath>
+									<ContextMenu name="ГрафикВыплатаПоОсновномуДолгуКонтекстноеМеню" id="343"/>
+									<ExtendedTooltip name="ГрафикВыплатаПоОсновномуДолгуРасширеннаяПодсказка" id="344"/>
+								</InputField>
+								<InputField name="ГрафикПроцент" id="345">
+									<DataPath>Объект.График.Процент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.График.TotalПроцент</FooterDataPath>
+									<ContextMenu name="ГрафикПроцентКонтекстноеМеню" id="346"/>
+									<ExtendedTooltip name="ГрафикПроцентРасширеннаяПодсказка" id="347"/>
+								</InputField>
+								<InputField name="ГрафикИтогоЕжемесячныйПлатёж" id="348">
+									<DataPath>Объект.График.ИтогоЕжемесячныйПлатёж</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<FooterDataPath>Объект.График.TotalИтогоЕжемесячныйПлатёж</FooterDataPath>
+									<ContextMenu name="ГрафикИтогоЕжемесячныйПлатёжКонтекстноеМеню" id="349"/>
+									<ExtendedTooltip name="ГрафикИтогоЕжемесячныйПлатёжРасширеннаяПодсказка" id="350"/>
+								</InputField>
+								<InputField name="ГрафикСальдоОсновногоДолга" id="351">
+									<DataPath>Объект.График.СальдоОсновногоДолга</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикСальдоОсновногоДолгаКонтекстноеМеню" id="352"/>
+									<ExtendedTooltip name="ГрафикСальдоОсновногоДолгаРасширеннаяПодсказка" id="353"/>
+								</InputField>
+								<ColumnGroup name="ГрафикГруппаЗаймКредитДисконт" id="413">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График группа займ кредит дисконт</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Grafik guruh qarz kredit diskont</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>График группа займ кредит дисконт</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Grafik guruh qarz kredit diskont</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ExtendedTooltip name="ГрафикГруппаЗаймКредитДисконтРасширеннаяПодсказка" id="414"/>
+									<ChildItems>
+										<InputField name="ГрафикСальдоОсновногоДолга1" id="415">
+											<DataPath>Объект.График.СальдоОсновногоДолга</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ГрафикСальдоОсновногоДолга1КонтекстноеМеню" id="416"/>
+											<ExtendedTooltip name="ГрафикСальдоОсновногоДолга1РасширеннаяПодсказка" id="417"/>
+										</InputField>
+										<InputField name="ГрафикВыплатаПоОсновномуДолгу1" id="418">
+											<DataPath>Объект.График.ВыплатаПоОсновномуДолгу</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.График.TotalВыплатаПоОсновномуДолгу</FooterDataPath>
+											<ContextMenu name="ГрафикВыплатаПоОсновномуДолгу1КонтекстноеМеню" id="419"/>
+											<ExtendedTooltip name="ГрафикВыплатаПоОсновномуДолгу1РасширеннаяПодсказка" id="420"/>
+										</InputField>
+										<InputField name="ГрафикПроцент1" id="421">
+											<DataPath>Объект.График.Процент</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.График.TotalПроцент</FooterDataPath>
+											<ContextMenu name="ГрафикПроцент1КонтекстноеМеню" id="422"/>
+											<ExtendedTooltip name="ГрафикПроцент1РасширеннаяПодсказка" id="423"/>
+										</InputField>
+										<InputField name="ГрафикИтогоЕжемесячныйПлатёж1" id="424">
+											<DataPath>Объект.График.ИтогоЕжемесячныйПлатёж</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.График.TotalИтогоЕжемесячныйПлатёж</FooterDataPath>
+											<ContextMenu name="ГрафикИтогоЕжемесячныйПлатёж1КонтекстноеМеню" id="425"/>
+											<ExtendedTooltip name="ГрафикИтогоЕжемесячныйПлатёж1РасширеннаяПодсказка" id="426"/>
+										</InputField>
+										<InputField name="ГрафикПроцентЭС1" id="427">
+											<DataPath>Объект.График.ПроцентЭС</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.График.TotalПроцентЭС</FooterDataPath>
+											<ContextMenu name="ГрафикПроцентЭС1КонтекстноеМеню" id="428"/>
+											<ExtendedTooltip name="ГрафикПроцентЭС1РасширеннаяПодсказка" id="429"/>
+										</InputField>
+										<InputField name="ГрафикАмортизацияДисконта" id="430">
+											<DataPath>Объект.График.АмортизацияДисконта</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.График.TotalАмортизацияДисконта</FooterDataPath>
+											<ContextMenu name="ГрафикАмортизацияДисконтаКонтекстноеМеню" id="431"/>
+											<ExtendedTooltip name="ГрафикАмортизацияДисконтаРасширеннаяПодсказка" id="432"/>
+										</InputField>
+										<InputField name="ГрафикСальдоКонечное" id="433">
+											<DataPath>Объект.График.СальдоКонечное</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ГрафикСальдоКонечноеКонтекстноеМеню" id="434"/>
+											<ExtendedTooltip name="ГрафикСальдоКонечноеРасширеннаяПодсказка" id="435"/>
+										</InputField>
+										<InputField name="ГрафикРасчётнаяВеличина" id="436">
+											<DataPath>Объект.График.РасчётнаяВеличина</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<FooterDataPath>Объект.График.TotalРасчётнаяВеличина</FooterDataPath>
+											<ContextMenu name="ГрафикРасчётнаяВеличинаКонтекстноеМеню" id="437"/>
+											<ExtendedTooltip name="ГрафикРасчётнаяВеличинаРасширеннаяПодсказка" id="438"/>
+										</InputField>
+										<InputField name="ГрафикСV" id="439">
+											<DataPath>Объект.График.СV</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ГрафикСVКонтекстноеМеню" id="440"/>
+											<ExtendedTooltip name="ГрафикСVРасширеннаяПодсказка" id="441"/>
+										</InputField>
+									</ChildItems>
+								</ColumnGroup>
+								<InputField name="ГрафикПустаяКолонка" id="187">
+									<DataPath>Объект.График.ПустаяКолонка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрафикПустаяКолонкаКонтекстноеМеню" id="188"/>
+									<ExtendedTooltip name="ГрафикПустаяКолонкаРасширеннаяПодсказка" id="189"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Ответственный" id="21">
+			<DataPath>Объект.Ответственный</DataPath>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="23"/>
+		</InputField>
+		<InputField name="Комментарий" id="24">
+			<DataPath>Объект.Комментарий</DataPath>
+			<TitleLocation>Left</TitleLocation>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="25"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="26"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПризнаниеФинансовогоИнструмента</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.График">
+					<Column name="ПустаяКолонка" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uz</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>уз</v8:lang>
+								<v8:content> </v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>1</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ВалютаРегл" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Валюта регл</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Valyuta regl</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Валюты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоПСС" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это ПСС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bu PSS</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ЭтоПАС" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Это ПАС</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bu PAS</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Рассчитать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisoblash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisoblash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Рассчитать</Action>
+		</Command>
+		<Command name="ЗаполнитьГрафик" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить график</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jadvalni to'ldirish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить график</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jadvalni to'ldirish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьГрафик</Action>
+		</Command>
+		<Command name="ЗагрузитьДанныеИзExcel" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные из Excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Exceldan ma'lumotlarni yuklash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить данные из excel</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>exceldan ma'lumotlarni yuklash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ФорматExcel</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗагрузитьДанныеИзExcel</Action>
+			<Representation>Picture</Representation>
+		</Command>
+	</Commands>
+</Form>

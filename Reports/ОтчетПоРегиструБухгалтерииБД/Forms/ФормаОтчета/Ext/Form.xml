@@ -1,0 +1,2722 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<CommandBarLocation>Top</CommandBarLocation>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ReportFormType>Main</ReportFormType>
+	<AutoShowState>Auto</AutoShowState>
+	<ReportResultViewMode>Auto</ReportResultViewMode>
+	<ViewModeApplicationOnSetReportResult>Auto</ViewModeApplicationOnSetReportResult>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаСформироватьОтчет" id="70">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СформироватьОтчет</CommandName>
+				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаСформироватьОтчетExtendedTooltip" id="175"/>
+			</Button>
+			<Button name="ФормаСохранитьЗначения" id="156">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.SaveValues</CommandName>
+				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаСохранитьЗначенияExtendedTooltip" id="176"/>
+			</Button>
+			<Button name="ФормаВосстановитьЗначения" id="157">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.RestoreValues</CommandName>
+				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаВосстановитьЗначенияExtendedTooltip" id="177"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="BeforeLoadUserSettingsAtServer">ПередЗагрузкойПользовательскихНастроекНаСервере</Event>
+		<Event name="OnLoadDataFromSettingsAtServer">ПриЗагрузкеДанныхИзНастроекНаСервере</Event>
+		<Event name="OnLoadUserSettingsAtServer">ПриЗагрузкеПользовательскихНастроекНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeLoadDataFromSettingsAtServer">ПередЗагрузкойДанныхИзНастроекНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ОсновнаяПанель" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основная панель</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основная панель</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ОсновнаяПанельExtendedTooltip" id="178"/>
+			<ChildItems>
+				<Page name="ПанельНастройки" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Панель настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Панель настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ПанельНастройкиExtendedTooltip" id="179"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОсновная" id="322">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа основная</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа основная</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОсновнаяРасширеннаяПодсказка" id="323"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЛевая" id="316">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа левая</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа левая</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЛеваяРасширеннаяПодсказка" id="317"/>
+									<ChildItems>
+										<UsualGroup name="ДанныеВИБ" id="3">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Данные ВИБ</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Данные ВИБ</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ДанныеВИБExtendedTooltip" id="185"/>
+											<ChildItems>
+												<RadioButtonField name="ВнешняяИБ" id="313">
+													<DataPath>Отчет.ВнешняяИБ</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>База данных</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>Left</TitleLocation>
+													<RadioButtonType>Auto</RadioButtonType>
+													<ColumnsCount>2</ColumnsCount>
+													<ChoiceList>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Текущая</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xs:decimal">0</Value>
+															</xr:Value>
+														</xr:Item>
+														<xr:Item>
+															<xr:Presentation/>
+															<xr:CheckState>0</xr:CheckState>
+															<xr:Value xsi:type="FormChoiceListDesTimeValue">
+																<Presentation>
+																	<v8:item>
+																		<v8:lang>ru</v8:lang>
+																		<v8:content>Внешняя</v8:content>
+																	</v8:item>
+																</Presentation>
+																<Value xsi:type="xs:decimal">1</Value>
+															</xr:Value>
+														</xr:Item>
+													</ChoiceList>
+													<ContextMenu name="ВнешняяИБКонтекстноеМеню" id="314"/>
+													<ExtendedTooltip name="ВнешняяИБРасширеннаяПодсказка" id="315"/>
+													<Events>
+														<Event name="OnChange">ВнешняяИБПриИзменении</Event>
+													</Events>
+												</RadioButtonField>
+												<InputField name="ИспользуемаяИБ" id="4">
+													<DataPath>Отчет.ИспользуемаяИБ</DataPath>
+													<ContextMenu name="ИспользуемаяИБКонтекстноеМеню" id="5"/>
+													<ExtendedTooltip name="ИспользуемаяИБExtendedTooltip" id="186"/>
+													<Events>
+														<Event name="OnChange">ИспользуемаяИБПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<InputField name="ВидОтчета" id="59">
+											<DataPath>Отчет.ВидОтчета</DataPath>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ContextMenu name="ВидОтчетаКонтекстноеМеню" id="60"/>
+											<ExtendedTooltip name="ВидОтчетаExtendedTooltip" id="181"/>
+											<Events>
+												<Event name="OnChange">ВидОтчетаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="ГруппаСчета" id="320">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа счета</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа счета</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаСчетаРасширеннаяПодсказка" id="321"/>
+											<ChildItems>
+												<InputField name="Счет" id="61">
+													<DataPath>Отчет.Счет</DataPath>
+													<ChoiceParameterLinks>
+														<xr:Link>
+															<xr:Name>Отбор.Владелец</xr:Name>
+															<xr:DataPath xsi:type="xs:string">ПланСчетов</xr:DataPath>
+															<xr:ValueChange>Clear</xr:ValueChange>
+														</xr:Link>
+													</ChoiceParameterLinks>
+													<ContextMenu name="СчетКонтекстноеМеню" id="62"/>
+													<ExtendedTooltip name="СчетExtendedTooltip" id="188"/>
+													<Events>
+														<Event name="OnChange">СчетПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="КоррСчет" id="63">
+													<DataPath>Отчет.КоррСчет</DataPath>
+													<ChoiceParameterLinks>
+														<xr:Link>
+															<xr:Name>Отбор.Владелец</xr:Name>
+															<xr:DataPath xsi:type="xs:string">ПланСчетов</xr:DataPath>
+															<xr:ValueChange>Clear</xr:ValueChange>
+														</xr:Link>
+													</ChoiceParameterLinks>
+													<ContextMenu name="КоррСчетКонтекстноеМеню" id="64"/>
+													<ExtendedTooltip name="КоррСчетExtendedTooltip" id="189"/>
+													<Events>
+														<Event name="OnChange">КоррСчетПриИзменении</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПравая" id="318">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа правая</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа правая</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПраваяРасширеннаяПодсказка" id="319"/>
+									<ChildItems>
+										<InputField name="РегистрБД" id="6">
+											<DataPath>Отчет.РегистрБД</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Регистр бухгалтерии</v8:content>
+												</v8:item>
+											</Title>
+											<ChoiceParameterLinks>
+												<xr:Link>
+													<xr:Name>Отбор.Владелец</xr:Name>
+													<xr:DataPath xsi:type="xs:string">Отчет.ТипБД</xr:DataPath>
+													<xr:ValueChange>Clear</xr:ValueChange>
+												</xr:Link>
+											</ChoiceParameterLinks>
+											<ContextMenu name="РегистрБДКонтекстноеМеню" id="7"/>
+											<ExtendedTooltip name="РегистрБДРасширеннаяПодсказка" id="187"/>
+											<Events>
+												<Event name="OnChange">РегистрВИБПриИзменении</Event>
+												<Event name="StartChoice">РегистрВИБНачалоВыбора</Event>
+											</Events>
+										</InputField>
+										<UsualGroup name="Период" id="10">
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Период</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ПериодExtendedTooltip" id="180"/>
+											<ChildItems>
+												<InputField name="ДатаНач" id="11">
+													<DataPath>Отчет.ДатаНач</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Период с</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДатаНачКонтекстноеМеню" id="12"/>
+													<ExtendedTooltip name="ДатаНачExtendedTooltip" id="182"/>
+												</InputField>
+												<InputField name="ДатаКон" id="13">
+													<DataPath>Отчет.ДатаКон</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>по</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДатаКонКонтекстноеМеню" id="14"/>
+													<ExtendedTooltip name="ДатаКонExtendedTooltip" id="183"/>
+												</InputField>
+												<Button name="Кнопка1" id="15">
+													<Type>UsualButton</Type>
+													<CommandName>Form.Command.УстановитьИнтервал</CommandName>
+													<ExtendedTooltip name="Кнопка1ExtendedTooltip" id="184"/>
+												</Button>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОтборИзмерения" id="324">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отбор измерения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отбор измерения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОтборИзмеренияРасширеннаяПодсказка" id="325"/>
+							<ChildItems>
+								<UsualGroup name="ОтборПоИзмерениям" id="16">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отбор по измерениям</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отбор по измерениям</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>StrongSeparation</Representation>
+									<ExtendedTooltip name="ОтборПоИзмерениямExtendedTooltip" id="191"/>
+									<ChildItems>
+										<Table name="ТабОтборПоИзмерениям" id="17">
+											<Representation>List</Representation>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>ТабОтборПоИзмерениям</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТабОтборПоИзмерениямКонтекстноеМеню" id="18"/>
+											<AutoCommandBar name="ТабОтборПоИзмерениямКоманднаяПанель" id="19">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТабОтборПоИзмерениямExtendedTooltip" id="192"/>
+											<SearchStringAddition name="ТабОтборПоИзмерениямСтрокаПоиска" id="250">
+												<AdditionSource>
+													<Item>ТабОтборПоИзмерениям</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабОтборПоИзмерениямСтрокаПоискаКонтекстноеМеню" id="251"/>
+												<ExtendedTooltip name="ТабОтборПоИзмерениямСтрокаПоискаРасширеннаяПодсказка" id="252"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТабОтборПоИзмерениямСостояниеПросмотра" id="253">
+												<AdditionSource>
+													<Item>ТабОтборПоИзмерениям</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабОтборПоИзмерениямСостояниеПросмотраКонтекстноеМеню" id="254"/>
+												<ExtendedTooltip name="ТабОтборПоИзмерениямСостояниеПросмотраРасширеннаяПодсказка" id="255"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТабОтборПоИзмерениямУправлениеПоиском" id="256">
+												<AdditionSource>
+													<Item>ТабОтборПоИзмерениям</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабОтборПоИзмерениямУправлениеПоискомКонтекстноеМеню" id="257"/>
+												<ExtendedTooltip name="ТабОтборПоИзмерениямУправлениеПоискомРасширеннаяПодсказка" id="258"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="OnChange">ТабОтборПоИзмерениямПриИзменении</Event>
+											</Events>
+											<ChildItems>
+												<CheckBoxField name="ТабОтборПоИзмерениямОтбирать" id="26">
+													<DataPath>ТабОтборПоИзмерениям.Отбирать</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ТабОтборПоИзмерениямОтбиратьКонтекстноеМеню" id="27"/>
+													<ExtendedTooltip name="ТабОтборПоИзмерениямОтбиратьExtendedTooltip" id="193"/>
+												</CheckBoxField>
+												<InputField name="ТабОтборПоИзмерениямПредставлениеПараметра" id="22">
+													<DataPath>ТабОтборПоИзмерениям.ПредставлениеПараметра</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Измерение</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабОтборПоИзмерениямПредставлениеПараметраКонтекстноеМеню" id="23"/>
+													<ExtendedTooltip name="ТабОтборПоИзмерениямПредставлениеПараметраExtendedTooltip" id="194"/>
+												</InputField>
+												<InputField name="ТабОтборПоИзмерениямЗначение" id="24">
+													<DataPath>ТабОтборПоИзмерениям.Значение</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceButton>true</ChoiceButton>
+													<ChooseType>false</ChooseType>
+													<ContextMenu name="ТабОтборПоИзмерениямЗначениеКонтекстноеМеню" id="25"/>
+													<ExtendedTooltip name="ТабОтборПоИзмерениямЗначениеExtendedTooltip" id="195"/>
+													<Events>
+														<Event name="StartChoice">ТабОтборПоИзмерениямЗначениеНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ВыводимыеРесурсы" id="149">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выводимые ресурсы</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выводимые ресурсы</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>StrongSeparation</Representation>
+									<ExtendedTooltip name="ВыводимыеРесурсыExtendedTooltip" id="196"/>
+									<ChildItems>
+										<Table name="ТабВыводимыеРесурсы" id="104">
+											<Representation>List</Representation>
+											<CommandBarLocation>None</CommandBarLocation>
+											<ChangeRowSet>false</ChangeRowSet>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Отчет.ТабВыводимыеРесурсы</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТабВыводимыеРесурсыКонтекстноеМеню" id="105"/>
+											<AutoCommandBar name="ТабВыводимыеРесурсыКоманднаяПанель" id="106"/>
+											<ExtendedTooltip name="ТабВыводимыеРесурсыExtendedTooltip" id="197"/>
+											<SearchStringAddition name="ТабВыводимыеРесурсыСтрокаПоиска" id="259">
+												<AdditionSource>
+													<Item>ТабВыводимыеРесурсы</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабВыводимыеРесурсыСтрокаПоискаКонтекстноеМеню" id="260"/>
+												<ExtendedTooltip name="ТабВыводимыеРесурсыСтрокаПоискаРасширеннаяПодсказка" id="261"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТабВыводимыеРесурсыСостояниеПросмотра" id="262">
+												<AdditionSource>
+													<Item>ТабВыводимыеРесурсы</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабВыводимыеРесурсыСостояниеПросмотраКонтекстноеМеню" id="263"/>
+												<ExtendedTooltip name="ТабВыводимыеРесурсыСостояниеПросмотраРасширеннаяПодсказка" id="264"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТабВыводимыеРесурсыУправлениеПоиском" id="265">
+												<AdditionSource>
+													<Item>ТабВыводимыеРесурсы</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабВыводимыеРесурсыУправлениеПоискомКонтекстноеМеню" id="266"/>
+												<ExtendedTooltip name="ТабВыводимыеРесурсыУправлениеПоискомРасширеннаяПодсказка" id="267"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<CheckBoxField name="ТабВыводимыеРесурсыВыводить" id="150">
+													<DataPath>Отчет.ТабВыводимыеРесурсы.Выводить</DataPath>
+													<TitleLocation>None</TitleLocation>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ТабВыводимыеРесурсыВыводитьКонтекстноеМеню" id="151"/>
+													<ExtendedTooltip name="ТабВыводимыеРесурсыВыводитьExtendedTooltip" id="198"/>
+												</CheckBoxField>
+												<InputField name="ТабВыводимыеРесурсыПредставлениеПоля" id="152">
+													<DataPath>Отчет.ТабВыводимыеРесурсы.ПредставлениеПоля</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Ресурс регистра</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабВыводимыеРесурсыПредставлениеПоляКонтекстноеМеню" id="153"/>
+													<ExtendedTooltip name="ТабВыводимыеРесурсыПредставлениеПоляExtendedTooltip" id="199"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаИзмерения" id="148">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Измерения</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа измерения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаИзмеренияExtendedTooltip" id="190"/>
+						</UsualGroup>
+						<Pages name="ПарамерыВывода" id="73">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Парамеры вывода</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Парамеры вывода</v8:content>
+								</v8:item>
+							</ToolTip>
+							<PagesRepresentation>None</PagesRepresentation>
+							<ExtendedTooltip name="ПарамерыВыводаExtendedTooltip" id="200"/>
+							<ChildItems>
+								<Page name="ПараметрыКарточка" id="75">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры карточка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры карточка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ПараметрыКарточкаExtendedTooltip" id="201"/>
+									<ChildItems>
+										<InputField name="Период1" id="76">
+											<DataPath>Отчет.Период</DataPath>
+											<ChoiceButton>false</ChoiceButton>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>За период</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">ПЕРИОД</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По дням</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">ДЕНЬ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По неделям</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">НЕДЕЛЯ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По месяцам</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">МЕСЯЦ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По кварталам</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">КВАРТАЛ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По годам</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">ГОД</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ChoiceListButton>true</ChoiceListButton>
+											<ContextMenu name="Период1КонтекстноеМеню" id="77"/>
+											<ExtendedTooltip name="Период1ExtendedTooltip" id="202"/>
+										</InputField>
+									</ChildItems>
+								</Page>
+								<Page name="ПараметрыОСВ" id="74">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры ОСВ</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры ОСВ</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ПараметрыОСВExtendedTooltip" id="203"/>
+									<ChildItems>
+										<UsualGroup name="ВыводимыеДанные" id="28">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выводимые данные</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Выводимые данные</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ВыводимыеДанныеExtendedTooltip" id="204"/>
+											<ChildItems>
+												<CheckBoxField name="ПоСубсчетам" id="35">
+													<DataPath>Отчет.ПоСубсчетам</DataPath>
+													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПоСубсчетамКонтекстноеМеню" id="36"/>
+													<ExtendedTooltip name="ПоСубсчетамExtendedTooltip" id="205"/>
+												</CheckBoxField>
+												<CheckBoxField name="РазвернутоеСальдо" id="29">
+													<DataPath>Отчет.РазвернутоеСальдо</DataPath>
+													<TitleLocation>Right</TitleLocation>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="РазвернутоеСальдоКонтекстноеМеню" id="30"/>
+													<ExtendedTooltip name="РазвернутоеСальдоExtendedTooltip" id="206"/>
+												</CheckBoxField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</Page>
+								<Page name="ПараметрыАнализСчета" id="135">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры анализ счета</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры анализ счета</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ПараметрыАнализСчетаExtendedTooltip" id="207"/>
+									<ChildItems>
+										<InputField name="Период2" id="140">
+											<DataPath>Отчет.Период</DataPath>
+											<ChoiceButton>false</ChoiceButton>
+											<ListChoiceMode>true</ListChoiceMode>
+											<ChoiceList>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>За период</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">ПЕРИОД</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По дням</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">ДЕНЬ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По неделям</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">НЕДЕЛЯ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По месяцам</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">МЕСЯЦ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По кварталам</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">КВАРТАЛ</Value>
+													</xr:Value>
+												</xr:Item>
+												<xr:Item>
+													<xr:Presentation/>
+													<xr:CheckState>0</xr:CheckState>
+													<xr:Value xsi:type="FormChoiceListDesTimeValue">
+														<Presentation>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>По годам</v8:content>
+															</v8:item>
+														</Presentation>
+														<Value xsi:type="xs:string">ГОД</Value>
+													</xr:Value>
+												</xr:Item>
+											</ChoiceList>
+											<ChoiceListButton>true</ChoiceListButton>
+											<ContextMenu name="Период2КонтекстноеМеню" id="141"/>
+											<ExtendedTooltip name="Период2ExtendedTooltip" id="208"/>
+										</InputField>
+										<CheckBoxField name="ПоКорСубсчетамИСубконто" id="138">
+											<DataPath>Отчет.ПоКорСубсчетамИСубконто</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>По субсчетам и субконто корр.счетов</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПоКорСубсчетамИСубконтоКонтекстноеМеню" id="139"/>
+											<ExtendedTooltip name="ПоКорСубсчетамИСубконтоExtendedTooltip" id="209"/>
+										</CheckBoxField>
+										<CheckBoxField name="РазвернутоеСальдо1" id="142">
+											<DataPath>Отчет.РазвернутоеСальдо</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РазвернутоеСальдо1КонтекстноеМеню" id="143"/>
+											<ExtendedTooltip name="РазвернутоеСальдо1ExtendedTooltip" id="210"/>
+										</CheckBoxField>
+									</ChildItems>
+								</Page>
+								<Page name="ПараметрыОСВПолная" id="168">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры ОСВПолная</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Параметры ОСВПолная</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ПараметрыОСВПолнаяExtendedTooltip" id="211"/>
+									<ChildItems>
+										<CheckBoxField name="РазвернутоеСальдо2" id="169">
+											<DataPath>Отчет.РазвернутоеСальдо</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РазвернутоеСальдо2КонтекстноеМеню" id="170"/>
+											<ExtendedTooltip name="РазвернутоеСальдо2ExtendedTooltip" id="212"/>
+										</CheckBoxField>
+										<CheckBoxField name="ПоСубсчетамИСубконто1" id="171">
+											<DataPath>Отчет.ПоСубсчетамИСубконто</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПоСубсчетамИСубконто1КонтекстноеМеню" id="172"/>
+											<ExtendedTooltip name="ПоСубсчетамИСубконто1ExtendedTooltip" id="213"/>
+										</CheckBoxField>
+										<CheckBoxField name="ПоЗабалансовымСчетам" id="173">
+											<DataPath>Отчет.ПоЗабалансовымСчетам</DataPath>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПоЗабалансовымСчетамКонтекстноеМеню" id="174"/>
+											<ExtendedTooltip name="ПоЗабалансовымСчетамExtendedTooltip" id="214"/>
+										</CheckBoxField>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+						<Pages name="ГруппаОтборДетализация" id="78">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отбор детализация</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа отбор детализация</v8:content>
+								</v8:item>
+							</ToolTip>
+							<PagesRepresentation>TabsOnTop</PagesRepresentation>
+							<ExtendedTooltip name="ГруппаОтборДетализацияExtendedTooltip" id="215"/>
+							<ChildItems>
+								<Page name="Детализация" id="79">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Детализация</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Детализация</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДетализацияExtendedTooltip" id="216"/>
+									<ChildItems>
+										<Table name="ТабПоляДетализации" id="80">
+											<Representation>List</Representation>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Отчет.ТабПоляДетализации</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТабПоляДетализацииКонтекстноеМеню" id="81"/>
+											<AutoCommandBar name="ТабПоляДетализацииКоманднаяПанель" id="82">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ТабПоляДетализацииДобавить" id="85">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПоляДетализации.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииДобавитьExtendedTooltip" id="217"/>
+													</Button>
+													<Button name="ТабПоляДетализацииУдалить" id="86">
+														<Type>CommandBarButton</Type>
+														<Representation>PictureAndText</Representation>
+														<CommandName>Form.Item.ТабПоляДетализации.StandardCommand.Delete</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииУдалитьExtendedTooltip" id="218"/>
+													</Button>
+													<Button name="ТабПоляДетализацииПереместитьВверх" id="87">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПоляДетализации.StandardCommand.MoveUp</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииПереместитьВверхExtendedTooltip" id="219"/>
+													</Button>
+													<Button name="ТабПоляДетализацииПереместитьВниз" id="88">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПоляДетализации.StandardCommand.MoveDown</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииПереместитьВнизExtendedTooltip" id="220"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТабПоляДетализацииExtendedTooltip" id="221"/>
+											<SearchStringAddition name="ТабПоляДетализацииСтрокаПоиска" id="268">
+												<AdditionSource>
+													<Item>ТабПоляДетализации</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПоляДетализацииСтрокаПоискаКонтекстноеМеню" id="269"/>
+												<ExtendedTooltip name="ТабПоляДетализацииСтрокаПоискаРасширеннаяПодсказка" id="270"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТабПоляДетализацииСостояниеПросмотра" id="271">
+												<AdditionSource>
+													<Item>ТабПоляДетализации</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПоляДетализацииСостояниеПросмотраКонтекстноеМеню" id="272"/>
+												<ExtendedTooltip name="ТабПоляДетализацииСостояниеПросмотраРасширеннаяПодсказка" id="273"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТабПоляДетализацииУправлениеПоиском" id="274">
+												<AdditionSource>
+													<Item>ТабПоляДетализации</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПоляДетализацииУправлениеПоискомКонтекстноеМеню" id="275"/>
+												<ExtendedTooltip name="ТабПоляДетализацииУправлениеПоискомРасширеннаяПодсказка" id="276"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="BeforeAddRow">ТабПоляДетализацииПередНачаломДобавления</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ТабПоляДетализацииИмяПоля" id="83">
+													<DataPath>Отчет.ТабПоляДетализации.ПредставлениеПоля</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Поле</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабПоляДетализацииИмяПоляКонтекстноеМеню" id="84"/>
+													<ExtendedTooltip name="ТабПоляДетализацииИмяПоляExtendedTooltip" id="222"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ДетализацияСчета" id="113">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Детализация счета</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Детализация счета</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДетализацияСчетаExtendedTooltip" id="223"/>
+									<ChildItems>
+										<CheckBoxField name="ПоСубсчетамИСубконто" id="114">
+											<DataPath>Отчет.ПоСубсчетамИСубконто</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>По субсчетам</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="ПоСубсчетамИСубконтоКонтекстноеМеню" id="115"/>
+											<ExtendedTooltip name="ПоСубсчетамИСубконтоExtendedTooltip" id="224"/>
+										</CheckBoxField>
+										<Table name="ТабПоляДетализацииСчета" id="116">
+											<Representation>List</Representation>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Отчет.ТабПоляДетализации</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТабПоляДетализацииСчетаКонтекстноеМеню" id="117"/>
+											<AutoCommandBar name="ТабПоляДетализацииСчетаКоманднаяПанель" id="118">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ТабПоляДетализацииСчетаДобавить" id="144">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПоляДетализацииСчета.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииСчетаДобавитьExtendedTooltip" id="225"/>
+													</Button>
+													<Button name="ТабПоляДетализацииСчетаУдалить" id="145">
+														<Type>CommandBarButton</Type>
+														<Representation>PictureAndText</Representation>
+														<CommandName>Form.Item.ТабПоляДетализацииСчета.StandardCommand.Delete</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииСчетаУдалитьExtendedTooltip" id="226"/>
+													</Button>
+													<Button name="ТабПоляДетализацииСчетаПереместитьВверх" id="146">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПоляДетализацииСчета.StandardCommand.MoveUp</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииСчетаПереместитьВверхExtendedTooltip" id="227"/>
+													</Button>
+													<Button name="ТабПоляДетализацииСчетаПереместитьВниз" id="147">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПоляДетализацииСчета.StandardCommand.MoveDown</CommandName>
+														<ExtendedTooltip name="ТабПоляДетализацииСчетаПереместитьВнизExtendedTooltip" id="228"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТабПоляДетализацииСчетаExtendedTooltip" id="229"/>
+											<SearchStringAddition name="ТабПоляДетализацииСчетаСтрокаПоиска" id="277">
+												<AdditionSource>
+													<Item>ТабПоляДетализацииСчета</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПоляДетализацииСчетаСтрокаПоискаКонтекстноеМеню" id="278"/>
+												<ExtendedTooltip name="ТабПоляДетализацииСчетаСтрокаПоискаРасширеннаяПодсказка" id="279"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТабПоляДетализацииСчетаСостояниеПросмотра" id="280">
+												<AdditionSource>
+													<Item>ТабПоляДетализацииСчета</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПоляДетализацииСчетаСостояниеПросмотраКонтекстноеМеню" id="281"/>
+												<ExtendedTooltip name="ТабПоляДетализацииСчетаСостояниеПросмотраРасширеннаяПодсказка" id="282"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТабПоляДетализацииСчетаУправлениеПоиском" id="283">
+												<AdditionSource>
+													<Item>ТабПоляДетализацииСчета</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПоляДетализацииСчетаУправлениеПоискомКонтекстноеМеню" id="284"/>
+												<ExtendedTooltip name="ТабПоляДетализацииСчетаУправлениеПоискомРасширеннаяПодсказка" id="285"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="BeforeAddRow">ТабПоляДетализацииСчетаПередНачаломДобавления</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ТабПоляДетализации1ИмяПоля" id="119">
+													<DataPath>Отчет.ТабПоляДетализации.ПредставлениеПоля</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Поле</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабПоляДетализации1ИмяПоляКонтекстноеМеню" id="120"/>
+													<ExtendedTooltip name="ТабПоляДетализации1ИмяПоляExtendedTooltip" id="230"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ТабРазвернутоеСальдо" id="158">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Развернутое сальдо</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Таб развернутое сальдо</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ТабРазвернутоеСальдоExtendedTooltip" id="231"/>
+									<ChildItems>
+										<Table name="ПравилаРазвернутогоСальдо" id="159">
+											<Representation>List</Representation>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Отчет.ПравилаРазвернутогоСальдо</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПравилаРазвернутогоСальдоКонтекстноеМеню" id="160"/>
+											<AutoCommandBar name="ПравилаРазвернутогоСальдоКоманднаяПанель" id="161"/>
+											<ExtendedTooltip name="ПравилаРазвернутогоСальдоExtendedTooltip" id="232"/>
+											<SearchStringAddition name="ПравилаРазвернутогоСальдоСтрокаПоиска" id="286">
+												<AdditionSource>
+													<Item>ПравилаРазвернутогоСальдо</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПравилаРазвернутогоСальдоСтрокаПоискаКонтекстноеМеню" id="287"/>
+												<ExtendedTooltip name="ПравилаРазвернутогоСальдоСтрокаПоискаРасширеннаяПодсказка" id="288"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПравилаРазвернутогоСальдоСостояниеПросмотра" id="289">
+												<AdditionSource>
+													<Item>ПравилаРазвернутогоСальдо</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПравилаРазвернутогоСальдоСостояниеПросмотраКонтекстноеМеню" id="290"/>
+												<ExtendedTooltip name="ПравилаРазвернутогоСальдоСостояниеПросмотраРасширеннаяПодсказка" id="291"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПравилаРазвернутогоСальдоУправлениеПоиском" id="292">
+												<AdditionSource>
+													<Item>ПравилаРазвернутогоСальдо</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПравилаРазвернутогоСальдоУправлениеПоискомКонтекстноеМеню" id="293"/>
+												<ExtendedTooltip name="ПравилаРазвернутогоСальдоУправлениеПоискомРасширеннаяПодсказка" id="294"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ПравилаРазвернутогоСальдоСчет" id="162">
+													<DataPath>Отчет.ПравилаРазвернутогоСальдо.Счет</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceParameterLinks>
+														<xr:Link>
+															<xr:Name>Отбор.Владелец</xr:Name>
+															<xr:DataPath xsi:type="xs:string">ПланСчетов</xr:DataPath>
+															<xr:ValueChange>Clear</xr:ValueChange>
+														</xr:Link>
+													</ChoiceParameterLinks>
+													<ContextMenu name="ПравилаРазвернутогоСальдоСчетКонтекстноеМеню" id="163"/>
+													<ExtendedTooltip name="ПравилаРазвернутогоСальдоСчетExtendedTooltip" id="233"/>
+													<Events>
+														<Event name="OnChange">ПравилаРазвернутогоСальдоСчетПриИзменении</Event>
+													</Events>
+												</InputField>
+												<CheckBoxField name="ПравилаРазвернутогоСальдоСубсчета" id="164">
+													<DataPath>Отчет.ПравилаРазвернутогоСальдо.Субсчета</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПравилаРазвернутогоСальдоСубсчетаКонтекстноеМеню" id="165"/>
+													<ExtendedTooltip name="ПравилаРазвернутогоСальдоСубсчетаExtendedTooltip" id="234"/>
+												</CheckBoxField>
+												<InputField name="ПравилаРазвернутогоСальдоСтрокаСубконто" id="166">
+													<DataPath>Отчет.ПравилаРазвернутогоСальдо.СтрокаСубконто</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>По субконто</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceButton>true</ChoiceButton>
+													<ChooseType>false</ChooseType>
+													<TextEdit>false</TextEdit>
+													<ContextMenu name="ПравилаРазвернутогоСальдоСтрокаСубконтоКонтекстноеМеню" id="167"/>
+													<ExtendedTooltip name="ПравилаРазвернутогоСальдоСтрокаСубконтоExtendedTooltip" id="235"/>
+													<Events>
+														<Event name="StartChoice">ПравилаРазвернутогоСальдоСтрокаСубконтоНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ДетализацияКоррСчета" id="125">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Детализация корр. счетов</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Детализация корр счета</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ДетализацияКоррСчетаExtendedTooltip" id="236"/>
+									<ChildItems>
+										<Table name="ПравилаВыводаИтогов" id="126">
+											<Representation>List</Representation>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Отчет.ПравилаВыводаИтогов</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПравилаВыводаИтоговКонтекстноеМеню" id="127"/>
+											<AutoCommandBar name="ПравилаВыводаИтоговКоманднаяПанель" id="128"/>
+											<ExtendedTooltip name="ПравилаВыводаИтоговExtendedTooltip" id="237"/>
+											<SearchStringAddition name="ПравилаВыводаИтоговСтрокаПоиска" id="295">
+												<AdditionSource>
+													<Item>ПравилаВыводаИтогов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПравилаВыводаИтоговСтрокаПоискаКонтекстноеМеню" id="296"/>
+												<ExtendedTooltip name="ПравилаВыводаИтоговСтрокаПоискаРасширеннаяПодсказка" id="297"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПравилаВыводаИтоговСостояниеПросмотра" id="298">
+												<AdditionSource>
+													<Item>ПравилаВыводаИтогов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПравилаВыводаИтоговСостояниеПросмотраКонтекстноеМеню" id="299"/>
+												<ExtendedTooltip name="ПравилаВыводаИтоговСостояниеПросмотраРасширеннаяПодсказка" id="300"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПравилаВыводаИтоговУправлениеПоиском" id="301">
+												<AdditionSource>
+													<Item>ПравилаВыводаИтогов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПравилаВыводаИтоговУправлениеПоискомКонтекстноеМеню" id="302"/>
+												<ExtendedTooltip name="ПравилаВыводаИтоговУправлениеПоискомРасширеннаяПодсказка" id="303"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<InputField name="ПравилаВыводаИтоговСчет" id="129">
+													<DataPath>Отчет.ПравилаВыводаИтогов.Счет</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceParameterLinks>
+														<xr:Link>
+															<xr:Name>Отбор.Владелец</xr:Name>
+															<xr:DataPath xsi:type="xs:string">ПланСчетов</xr:DataPath>
+															<xr:ValueChange>Clear</xr:ValueChange>
+														</xr:Link>
+													</ChoiceParameterLinks>
+													<ContextMenu name="ПравилаВыводаИтоговСчетКонтекстноеМеню" id="130"/>
+													<ExtendedTooltip name="ПравилаВыводаИтоговСчетExtendedTooltip" id="238"/>
+													<Events>
+														<Event name="OnChange">ПравилаВыводаИтоговСчетПриИзменении</Event>
+													</Events>
+												</InputField>
+												<CheckBoxField name="ПравилаВыводаИтоговСубсчета" id="131">
+													<DataPath>Отчет.ПравилаВыводаИтогов.Субсчета</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="ПравилаВыводаИтоговСубсчетаКонтекстноеМеню" id="132"/>
+													<ExtendedTooltip name="ПравилаВыводаИтоговСубсчетаExtendedTooltip" id="239"/>
+												</CheckBoxField>
+												<InputField name="ПравилаВыводаИтоговСубконто" id="133">
+													<DataPath>Отчет.ПравилаВыводаИтогов.СтрокаСубконто</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>По субконто</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceButton>true</ChoiceButton>
+													<OpenButton>false</OpenButton>
+													<TextEdit>false</TextEdit>
+													<ContextMenu name="ПравилаВыводаИтоговСубконтоКонтекстноеМеню" id="134"/>
+													<ExtendedTooltip name="ПравилаВыводаИтоговСубконтоExtendedTooltip" id="240"/>
+													<Events>
+														<Event name="StartChoice">ПравилаВыводаИтоговСубконтоНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="Отбор" id="89">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отбор</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отбор</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ОтборExtendedTooltip" id="241"/>
+									<ChildItems>
+										<Table name="ТабПравилаВычисленияПараметров" id="90">
+											<Representation>List</Representation>
+											<HeightInTableRows>3</HeightInTableRows>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Отчет.ТабПравилаВычисленияПараметров</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ТабПравилаВычисленияПараметровКонтекстноеМеню" id="91"/>
+											<AutoCommandBar name="ТабПравилаВычисленияПараметровКоманднаяПанель" id="92">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="ТабПравилаВычисленияПараметровДобавить" id="101">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Item.ТабПравилаВычисленияПараметров.StandardCommand.Add</CommandName>
+														<ExtendedTooltip name="ТабПравилаВычисленияПараметровДобавитьExtendedTooltip" id="242"/>
+													</Button>
+													<Button name="ТабПравилаВычисленияПараметровУдалить" id="102">
+														<Type>CommandBarButton</Type>
+														<Representation>PictureAndText</Representation>
+														<CommandName>Form.Item.ТабПравилаВычисленияПараметров.StandardCommand.Delete</CommandName>
+														<ExtendedTooltip name="ТабПравилаВычисленияПараметровУдалитьExtendedTooltip" id="243"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТабПравилаВычисленияПараметровExtendedTooltip" id="244"/>
+											<SearchStringAddition name="ТабПравилаВычисленияПараметровСтрокаПоиска" id="304">
+												<AdditionSource>
+													<Item>ТабПравилаВычисленияПараметров</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПравилаВычисленияПараметровСтрокаПоискаКонтекстноеМеню" id="305"/>
+												<ExtendedTooltip name="ТабПравилаВычисленияПараметровСтрокаПоискаРасширеннаяПодсказка" id="306"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТабПравилаВычисленияПараметровСостояниеПросмотра" id="307">
+												<AdditionSource>
+													<Item>ТабПравилаВычисленияПараметров</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПравилаВычисленияПараметровСостояниеПросмотраКонтекстноеМеню" id="308"/>
+												<ExtendedTooltip name="ТабПравилаВычисленияПараметровСостояниеПросмотраРасширеннаяПодсказка" id="309"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТабПравилаВычисленияПараметровУправлениеПоиском" id="310">
+												<AdditionSource>
+													<Item>ТабПравилаВычисленияПараметров</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабПравилаВычисленияПараметровУправлениеПоискомКонтекстноеМеню" id="311"/>
+												<ExtendedTooltip name="ТабПравилаВычисленияПараметровУправлениеПоискомРасширеннаяПодсказка" id="312"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="OnEditEnd">ТабПравилаВычисленияПараметровПриОкончанииРедактирования</Event>
+												<Event name="BeforeAddRow">ТабПравилаВычисленияПараметровПередНачаломДобавления</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ИмяПараметра" id="93">
+													<DataPath>Отчет.ТабПравилаВычисленияПараметров.ИмяПараметра</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ИмяПараметраКонтекстноеМеню" id="94"/>
+													<ExtendedTooltip name="ИмяПараметраExtendedTooltip" id="245"/>
+												</InputField>
+												<InputField name="СпособВычисленияПараметра" id="97">
+													<DataPath>Отчет.ТабПравилаВычисленияПараметров.СпособВычисленияПараметра</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ChooseType>false</ChooseType>
+													<ChoiceListButton>true</ChoiceListButton>
+													<ContextMenu name="СпособВычисленияПараметраКонтекстноеМеню" id="98"/>
+													<ExtendedTooltip name="СпособВычисленияПараметраExtendedTooltip" id="246"/>
+													<Events>
+														<Event name="OnChange">СпособВычисленияПараметраПриИзменении</Event>
+														<Event name="StartChoice">СпособВычисленияПараметраНачалоВыбора</Event>
+														<Event name="StartListChoice">СпособВычисленияПараметраНачалоВыбораИзСписка</Event>
+													</Events>
+												</InputField>
+												<InputField name="УточнениеСпособаОпределения" id="99">
+													<DataPath>Отчет.ТабПравилаВычисленияПараметров.УточнениеСпособаОпределения</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ChoiceButton>true</ChoiceButton>
+													<ChoiceFoldersAndItems>FoldersAndItems</ChoiceFoldersAndItems>
+													<ChooseType>false</ChooseType>
+													<ContextMenu name="УточнениеСпособаОпределенияКонтекстноеМеню" id="100"/>
+													<ExtendedTooltip name="УточнениеСпособаОпределенияExtendedTooltip" id="247"/>
+													<Events>
+														<Event name="StartChoice">УточнениеСпособаОпределенияНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+				<Page name="Отчет" id="67">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отчет</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отчет</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОтчетExtendedTooltip" id="248"/>
+					<ChildItems>
+						<SpreadSheetDocumentField name="ТабРезультат" id="68">
+							<DataPath>ТабРезультат</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<VerticalScrollBar>true</VerticalScrollBar>
+							<HorizontalScrollBar>true</HorizontalScrollBar>
+							<ContextMenu name="ТабРезультатКонтекстноеМеню" id="69"/>
+							<ExtendedTooltip name="ТабРезультатExtendedTooltip" id="249"/>
+							<Events>
+								<Event name="DetailProcessing">ТабРезультатОбработкаРасшифровки</Event>
+							</Events>
+						</SpreadSheetDocumentField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Отчет" id="1">
+			<Type>
+				<v8:Type>cfg:ReportObject.ОтчетПоРегиструБухгалтерииБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Отчет.ВидОтчета</Field>
+				<Field>Отчет.ДатаКон</Field>
+				<Field>Отчет.ДатаНач</Field>
+				<Field>Отчет.ИспользуемаяИБ</Field>
+				<Field>Отчет.КоррСчет</Field>
+				<Field>Отчет.Период</Field>
+				<Field>Отчет.ПоКорСубсчетамИСубконто</Field>
+				<Field>Отчет.ПоСубсчетам</Field>
+				<Field>Отчет.ПоСубсчетамИСубконто</Field>
+				<Field>Отчет.ПравилаВыводаИтогов</Field>
+				<Field>Отчет.ПравилаРазвернутогоСальдо</Field>
+				<Field>Отчет.РазвернутоеСальдо</Field>
+				<Field>Отчет.РегистрБД</Field>
+				<Field>Отчет.Счет</Field>
+				<Field>Отчет.ТабВыводимыеРесурсы</Field>
+				<Field>Отчет.ТабПоляДетализации</Field>
+				<Field>Отчет.ТабПравилаВычисленияПараметров</Field>
+			</Save>
+			<Columns>
+				<AdditionalColumns table="Отчет.ТабПравилаВычисленияПараметров">
+					<Column name="ПолеБД" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Поле БД</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ПредставлениеПараметра" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Параметр</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="СпособВычисленияПараметра" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Способ вычисления параметра</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:EnumRef.СпособыВычисленияПараметровОперандов</v8:Type>
+						</Type>
+					</Column>
+					<Column name="УточнениеСпособаОпределения" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Уточнение способа определения</v8:content>
+							</v8:item>
+						</Title>
+						<Type/>
+					</Column>
+					<Column name="НастройкаСоответствия" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Настройка соответствия</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.СоответствиеВнешнимИБ</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ОбъектМетаданных" id="6">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Объект метаданных</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ИмяПараметра" id="7">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Имя параметра</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ТипЗначения" id="8">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип значения</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>v8:ValueListType</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ТипДанныхПоля" id="9">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип данных поля</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>v8:ValueListType</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ТипМетаДанных" id="10">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип мета данных</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="СправочникБД" id="11">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Справочник БД</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ВидАналитики" id="12">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вид аналитики</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:TypeSet>cfg:ChartOfCharacteristicTypesRef</v8:TypeSet>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Отчет.ТабПоляДетализации">
+					<Column name="ИмяПоля" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Имя поля</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ПсевдонимПоля" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Псевдоним поля</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ТипМетаДанных" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Тип мета данных</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ПредставлениеПоля" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Представление поля</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Отчет.ПравилаВыводаИтогов">
+					<Column name="Счет" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Счет</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.СчетаБД</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Субсчета" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>По субсчетам</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Субконто" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>v8:ValueListType</v8:Type>
+						</Type>
+					</Column>
+					<Column name="СтрокаСубконто" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Строка субконто</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="СчетКод" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Счет код</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>50</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Отчет.ПравилаРазвернутогоСальдо">
+					<Column name="Счет" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Счет</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.СчетаБД</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Субсчета" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>По субсчетам</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Субконто" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Субконто</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>v8:ValueListType</v8:Type>
+						</Type>
+					</Column>
+					<Column name="СтрокаСубконто" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Строка субконто</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="СчетКод" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Счет код</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>50</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+				<AdditionalColumns table="Отчет.ТабВыводимыеРесурсы">
+					<Column name="ИмяПоля" id="1">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Имя поля</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>100</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="ПредставлениеПоля" id="2">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Представление поля</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>150</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+					<Column name="Выводить" id="3">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Выводить</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="Балансовый" id="4">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Балансовый</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+					<Column name="ПризнакУчета" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Признак учета</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:string</v8:Type>
+							<v8:StringQualifiers>
+								<v8:Length>0</v8:Length>
+								<v8:AllowedLength>Variable</v8:AllowedLength>
+							</v8:StringQualifiers>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТабОтборПоИзмерениям" id="2">
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ТабОтборПоИзмерениям</Field>
+			</Save>
+			<Columns>
+				<Column name="ИмяПараметра" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя параметра</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПредставлениеПараметра" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Представление параметра</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Значение" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+						<v8:Type>xs:boolean</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:TypeSet>cfg:AnyRef</v8:TypeSet>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="Отбирать" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отбирать</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПризнакУчета" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признак учета</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НастройкаСоответствия" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка соответствия</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.СоответствиеВнешнимИБ</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СправочникБД" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Справочник ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПолеБД" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ПолеБД</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ПланСчетов" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>План счетов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПланыСчетовБД</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПланСчетов</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="мТаблицаПоказателейБД" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>М таблица показателей ВИБ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Save>
+				<Field>мТаблицаПоказателейБД</Field>
+			</Save>
+			<Columns>
+				<Column name="ПолеБД" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поле ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НаименованиеБД" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипЗначения" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип значения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипМетаДанных" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип мета данных</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипДанныхПоля" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип данных поля</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТолькоОбороты" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Только обороты</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПризнакиУчетаСубконто" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признаки учета субконто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Измерение" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Измерение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Дебетовый" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дебетовый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СправочникБД" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Справочник ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Балансовый" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Балансовый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПризнакУчета" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признак учета</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТипБД" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип ВИБ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ТипыБазДанных</v8:Type>
+			</Type>
+			<Save>
+				<Field>ТипБД</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТабРезультат" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таб результат</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:mxl="http://v8.1c.ru/8.2/data/spreadsheet">mxl:SpreadsheetDocument</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="мТаблицаПроизводныхБД" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>М таблица показателей ВИБ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Save>
+				<Field>мТаблицаПроизводныхБД</Field>
+			</Save>
+			<Columns>
+				<Column name="ПолеБД" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Поле ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="НаименованиеБД" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипЗначения" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип значения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипМетаДанных" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип мета данных</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипДанныхПоля" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип данных поля</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТолькоОбороты" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Только обороты</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПризнакиУчетаСубконто" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признаки учета субконто</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Измерение" id="8">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Измерение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Дебетовый" id="9">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дебетовый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СправочникБД" id="10">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Справочник ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Балансовый" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Балансовый</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПризнакУчета" id="12">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Признак учета</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="РабочийОбъектАдрес" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рабочий объект адрес</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТабличноеПолеИзмеренийБД" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табличное поле измерений ВИБ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НаименованиеБД" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПолеБД" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Аналитика ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СправочникБД" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Справочник ВИБ</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипМетаДанных" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип мета данных</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипЗначения" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип значения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипДанныхПоля" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип значения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>v8:ValueListType</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТабВыводимыеИзмерения" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таб выводимые измерения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ИмяИзмерения" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя измерения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>255</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПредставлениеИзмерения" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Измерение</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Выводить" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выводить</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="УстановитьИнтервал" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить интервал</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить интервал</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Периоды</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+				<xr:TransparentPixel x="13" y="1"/>
+			</Picture>
+			<Action>УстановитьИнтервал</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СформироватьОтчет" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать отчет</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать отчет</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СформироватьОтчет</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ИспользуемаяИБ">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВнешниеИнформационныеБазы</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="РегистрБД">
+			<Type>
+				<v8:Type>cfg:CatalogRef.РегистрыБухгалтерииБД</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ДатаНач">
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ДатаКон">
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ВидОтчета">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Parameter>
+		<Parameter name="ОтборПоИзмерениям">
+			<Type/>
+		</Parameter>
+		<Parameter name="ДанныеРасшифровки">
+			<Type/>
+		</Parameter>
+		<Parameter name="Счет">
+			<Type>
+				<v8:Type>cfg:CatalogRef.СчетаБД</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="КоррСчет">
+			<Type>
+				<v8:Type>cfg:CatalogRef.СчетаБД</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ФормироватьПриОткрытии">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ОтборПоСубконто">
+			<Type/>
+		</Parameter>
+		<Parameter name="МассивДетализация">
+			<Type/>
+		</Parameter>
+		<Parameter name="ПоСубсчетам">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ПоВалютам">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ПоКоличеству">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="МассивДополнительныйОтбор">
+			<Type/>
+		</Parameter>
+		<Parameter name="МассивПроизводные">
+			<Type/>
+		</Parameter>
+		<Parameter name="СписокПоказателей">
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ПолнаяДетализация">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="ПоСубсчетамИСубконто">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

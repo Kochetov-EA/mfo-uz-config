@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаПередатьНаСервер" id="27">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПередатьНаСервер</CommandName>
+				<ExtendedTooltip name="ФормаПередатьНаСерверРасширеннаяПодсказка" id="28"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="УчетнаяЗапись" id="29">
+			<DataPath>УчетнаяЗапись</DataPath>
+			<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="30"/>
+			<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="31"/>
+		</InputField>
+		<InputField name="ПодразделениеРодитель" id="22">
+			<DataPath>Запись.ПодразделениеРодитель</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Родитель</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ota-ona</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Ота-она</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПодразделениеРодительКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ПодразделениеРодительРасширеннаяПодсказка" id="24"/>
+			<Events>
+				<Event name="OnChange">ПодразделениеРодительПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Подразделение" id="1">
+			<DataPath>Запись.Подразделение</DataPath>
+			<ContextMenu name="ПодразделениеКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование_uz" id="4">
+			<DataPath>Запись.Наименование_uz</DataPath>
+			<ContextMenu name="Наименование_uzКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="Наименование_uzРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Наименование_ru" id="7">
+			<DataPath>Запись.Наименование_ru</DataPath>
+			<ContextMenu name="Наименование_ruКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="Наименование_ruРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="25">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<InputField name="ДатаНачала" id="10">
+					<DataPath>Запись.ДатаНачала</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период с</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Davr dan</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>уз</v8:lang>
+							<v8:content>Давр</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="ДатаКонец" id="13">
+					<DataPath>Запись.ДатаКонец</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Gacha</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаКонецКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ДатаКонецРасширеннаяПодсказка" id="15"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ID" id="16">
+			<DataPath>Запись.ID</DataPath>
+			<Enabled>false</Enabled>
+			<ContextMenu name="IDКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="IDРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="parent_id" id="19">
+			<DataPath>Запись.parent_id</DataPath>
+			<Enabled>false</Enabled>
+			<ContextMenu name="parent_idКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="parent_idРасширеннаяПодсказка" id="21"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.mehnat_Подразделения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ПодразделениеРодитель" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подразделение родитель</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Bo'lim ota</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ПодразделенияОрганизаций</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УчетнаяЗапись" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учетная запись</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Hisob</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>уз</v8:lang>
+					<v8:content>Qayd yozuvi</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПередатьНаСервер" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передать на my.mehnat</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>my.mehnat-ga o'tkazish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передать на сервер</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Serverga o'tkazish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПередатьНаСервер</Action>
+		</Command>
+	</Commands>
+</Form>

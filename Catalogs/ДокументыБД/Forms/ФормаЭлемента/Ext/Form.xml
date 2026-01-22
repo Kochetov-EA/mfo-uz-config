@@ -1,0 +1,1594 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОбновитьРеквизиты" id="93">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОбновитьРеквизиты</CommandName>
+				<ExtendedTooltip name="ФормаОбновитьРеквизитыРасширеннаяПодсказка" id="94"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаРазделы" id="97">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа разделы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh bo'limlar</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа разделы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Guruh bo'limlar</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаРазделыРасширеннаяПодсказка" id="98"/>
+			<ChildItems>
+				<Page name="ГруппаОсновнойРаздел" id="99">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основное</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Asosiy</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа основной раздел</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh asosiy bo'lim</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаОсновнойРазделРасширеннаяПодсказка" id="100"/>
+					<ChildItems>
+						<LabelDecoration name="ОтсутствуетВКонфигурацииНадпись" id="237">
+							<TextColor>style:SpecialTextColor</TextColor>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отсутствует в конфигурации</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Konfiguratsiyada yo‘q</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ОтсутствуетВКонфигурацииНадписьКонтекстноеМеню" id="238"/>
+							<ExtendedTooltip name="ОтсутствуетВКонфигурацииНадписьРасширеннаяПодсказка" id="239"/>
+						</LabelDecoration>
+						<LabelField name="Владелец" id="1">
+							<DataPath>Объект.Owner</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Тип базы данных</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ma'lumotlar bazasi tipi</v8:content>
+								</v8:item>
+							</Title>
+							<Hiperlink>true</Hiperlink>
+							<ContextMenu name="ВладелецКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="ВладелецExtendedTooltip" id="30"/>
+						</LabelField>
+						<LabelField name="Наименование" id="3">
+							<DataPath>Объект.Description</DataPath>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="НаименованиеExtendedTooltip" id="31"/>
+						</LabelField>
+						<LabelField name="Синоним" id="5">
+							<DataPath>Объект.Синоним</DataPath>
+							<ContextMenu name="СинонимКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="СинонимExtendedTooltip" id="32"/>
+						</LabelField>
+						<CheckBoxField name="ИспользуетсяВПроцессе" id="28">
+							<DataPath>Объект.ИспользуетсяВПроцессе</DataPath>
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Используется в процессе подготовки отчетности</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hisobot tayyorlash jarayonida foydalaniladi</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Флаг может быть включен только для объектов, у которых есть реквизиты Сценарий, Организация и ПериодОтчета  (Периодических объектов). Означает возможность использования в этапах процесса.</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Bayroq faqat Scenariy, Tashkilot va HisobotDavri (Davriy obyektlar) rekvizitlari boʻlgan obyektlar uchun yoqilishi mumkin. Jarayon bosqichlarida foydalanish imkoniyatini anglatadi.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользуетсяВПроцессеКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ИспользуетсяВПроцессеExtendedTooltip" id="33"/>
+							<Events>
+								<Event name="OnChange">ИспользуетсяВПроцессеПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="Согласуется" id="76">
+							<DataPath>Объект.Согласуется</DataPath>
+							<Enabled>false</Enabled>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Позволяет согласовывать документ. Значение флага определяется составом типа "ОбъектыДляСогласования"</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Hujjatni kelishishga imkon beradi. Flags qiymati "ОбъектыДляСогласования" tipi tarkibi bilan aniqlanadi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СогласуетсяКонтекстноеМеню" id="77"/>
+							<ExtendedTooltip name="СогласуетсяРасширеннаяПодсказка" id="78"/>
+							<Events>
+								<Event name="OnChange">СогласуетсяПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<CheckBoxField name="ИспользуетсяВНастройкахРеглмента" id="112">
+							<DataPath>Объект.ИспользуетсяВНастройкахРеглмента</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Флаг устанавливается, если для объекта планируется использовать настройки по умолчанию из регламентов.</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Agar objekti uchun reglamentlardan standart sozlamalar ishlatilishi rejalashtirilgan bo'lsa, flag o'rnatiladi.</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Button</ToolTipRepresentation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИспользуетсяВНастройкахРеглментаКонтекстноеМеню" id="113"/>
+							<ExtendedTooltip name="ИспользуетсяВНастройкахРеглментаРасширеннаяПодсказка" id="114"/>
+							<Events>
+								<Event name="OnChange">ИспользуетсяВНастройкахРеглментаПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<InputField name="УчастокУчета" id="150">
+							<DataPath>Объект.УчастокУчета</DataPath>
+							<ContextMenu name="УчастокУчетаКонтекстноеМеню" id="151"/>
+							<ExtendedTooltip name="УчастокУчетаРасширеннаяПодсказка" id="152"/>
+						</InputField>
+						<Pages name="ГруппаСтруктура" id="7">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа структура</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh tuzilma</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа структура</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh tuzilma</v8:content>
+								</v8:item>
+							</ToolTip>
+							<PagesRepresentation>TabsOnTop</PagesRepresentation>
+							<ExtendedTooltip name="ГруппаСтруктураExtendedTooltip" id="34"/>
+							<ChildItems>
+								<Page name="ГруппаРеквизиты" id="8">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Реквизиты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Rekvizitlar</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа реквизиты</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh rekvizitlar</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаРеквизитыExtendedTooltip" id="35"/>
+									<ChildItems>
+										<Table name="Реквизиты" id="9">
+											<ChangeRowSet>false</ChangeRowSet>
+											<ChangeRowOrder>false</ChangeRowOrder>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.Реквизиты</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="РеквизитыКонтекстноеМеню" id="10"/>
+											<AutoCommandBar name="РеквизитыКоманднаяПанель" id="11">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="РеквизитыExtendedTooltip" id="36"/>
+											<SearchStringAddition name="РеквизитыСтрокаПоиска" id="53">
+												<AdditionSource>
+													<Item>Реквизиты</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="РеквизитыСтрокаПоискаКонтекстноеМеню" id="54"/>
+												<ExtendedTooltip name="РеквизитыСтрокаПоискаРасширеннаяПодсказка" id="55"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="РеквизитыСостояниеПросмотра" id="56">
+												<AdditionSource>
+													<Item>Реквизиты</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="РеквизитыСостояниеПросмотраКонтекстноеМеню" id="57"/>
+												<ExtendedTooltip name="РеквизитыСостояниеПросмотраРасширеннаяПодсказка" id="58"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="РеквизитыУправлениеПоиском" id="59">
+												<AdditionSource>
+													<Item>Реквизиты</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="РеквизитыУправлениеПоискомКонтекстноеМеню" id="60"/>
+												<ExtendedTooltip name="РеквизитыУправлениеПоискомРасширеннаяПодсказка" id="61"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">РеквизитыВыбор</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="РеквизитыИмя" id="12">
+													<DataPath>Объект.Реквизиты.Имя</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>15</Width>
+													<ContextMenu name="РеквизитыИмяКонтекстноеМеню" id="13"/>
+													<ExtendedTooltip name="РеквизитыИмяExtendedTooltip" id="37"/>
+												</InputField>
+												<InputField name="РеквизитыСиноним" id="14">
+													<DataPath>Объект.Реквизиты.Синоним</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<Width>15</Width>
+													<ContextMenu name="РеквизитыСинонимКонтекстноеМеню" id="15"/>
+													<ExtendedTooltip name="РеквизитыСинонимExtendedTooltip" id="38"/>
+												</InputField>
+												<InputField name="РеквизитыТипДанных" id="16">
+													<DataPath>Объект.Реквизиты.ТипДанных</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РеквизитыТипДанныхКонтекстноеМеню" id="17"/>
+													<ExtendedTooltip name="РеквизитыТипДанныхExtendedTooltip" id="39"/>
+												</InputField>
+												<CheckBoxField name="РеквизитыОтображать" id="144">
+													<DataPath>Объект.Реквизиты.Отображать</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="РеквизитыОтображатьКонтекстноеМеню" id="145"/>
+													<ExtendedTooltip name="РеквизитыОтображатьРасширеннаяПодсказка" id="146"/>
+												</CheckBoxField>
+												<CheckBoxField name="РеквизитыИспользоватьДляСогласования" id="71">
+													<DataPath>Объект.Реквизиты.ИспользоватьДляСогласования</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<CheckBoxType>Auto</CheckBoxType>
+													<ContextMenu name="РеквизитыИспользоватьДляСогласованияКонтекстноеМеню" id="72"/>
+													<ExtendedTooltip name="РеквизитыИспользоватьДляСогласованияРасширеннаяПодсказка" id="73"/>
+												</CheckBoxField>
+												<InputField name="РеквизитыОписаниеПримитивногоТипа" id="231">
+													<DataPath>Объект.Реквизиты.ОписаниеПримитивногоТипа</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="РеквизитыОписаниеПримитивногоТипаКонтекстноеМеню" id="232"/>
+													<ExtendedTooltip name="РеквизитыОписаниеПримитивногоТипаРасширеннаяПодсказка" id="233"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаТабличныеЧасти" id="18">
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Табличные части</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Jadval qismlari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа табличные части</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh jadval qismlari</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаТабличныеЧастиExtendedTooltip" id="40"/>
+									<ChildItems>
+										<Table name="ТабличныеЧасти" id="19">
+											<Representation>Tree</Representation>
+											<ReadOnly>true</ReadOnly>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>ТабличныеЧасти</DataPath>
+											<SearchStringLocation>None</SearchStringLocation>
+											<ViewStatusLocation>None</ViewStatusLocation>
+											<SearchControlLocation>None</SearchControlLocation>
+											<ContextMenu name="ТабличныеЧастиКонтекстноеМеню" id="20"/>
+											<AutoCommandBar name="ТабличныеЧастиКоманднаяПанель" id="21">
+												<Autofill>false</Autofill>
+											</AutoCommandBar>
+											<ExtendedTooltip name="ТабличныеЧастиExtendedTooltip" id="41"/>
+											<SearchStringAddition name="ТабличныеЧастиСтрокаПоиска" id="62">
+												<AdditionSource>
+													<Item>ТабличныеЧасти</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабличныеЧастиСтрокаПоискаКонтекстноеМеню" id="63"/>
+												<ExtendedTooltip name="ТабличныеЧастиСтрокаПоискаРасширеннаяПодсказка" id="64"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ТабличныеЧастиСостояниеПросмотра" id="65">
+												<AdditionSource>
+													<Item>ТабличныеЧасти</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабличныеЧастиСостояниеПросмотраКонтекстноеМеню" id="66"/>
+												<ExtendedTooltip name="ТабличныеЧастиСостояниеПросмотраРасширеннаяПодсказка" id="67"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ТабличныеЧастиУправлениеПоиском" id="68">
+												<AdditionSource>
+													<Item>ТабличныеЧасти</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ТабличныеЧастиУправлениеПоискомКонтекстноеМеню" id="69"/>
+												<ExtendedTooltip name="ТабличныеЧастиУправлениеПоискомРасширеннаяПодсказка" id="70"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="Selection">ТабличныеЧастиВыбор</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ТабличныеЧастиИмя" id="22">
+													<DataPath>ТабличныеЧасти.Имя</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабличныеЧастиИмяКонтекстноеМеню" id="23"/>
+													<ExtendedTooltip name="ТабличныеЧастиИмяExtendedTooltip" id="42"/>
+												</InputField>
+												<InputField name="ТабличныеЧастиСиноним" id="24">
+													<DataPath>ТабличныеЧасти.Синоним</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабличныеЧастиСинонимКонтекстноеМеню" id="25"/>
+													<ExtendedTooltip name="ТабличныеЧастиСинонимExtendedTooltip" id="43"/>
+												</InputField>
+												<InputField name="ТабличныеЧастиТипДанных" id="26">
+													<DataPath>ТабличныеЧасти.ТипДанных</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ТабличныеЧастиТипДанныхКонтекстноеМеню" id="27"/>
+													<ExtendedTooltip name="ТабличныеЧастиТипДанныхExtendedTooltip" id="44"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</Page>
+								<Page name="ГруппаНастройкаУправленияПроцессом" id="95">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройки управления процессом</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Jarayonni boshqaruv sozlamalari</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа настройка управления процессом</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh jarayonni boshqaruv sozlamasi</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаНастройкаУправленияПроцессомРасширеннаяПодсказка" id="96"/>
+								</Page>
+								<Page name="ГруппаСопоставлениеРеквизитов" id="218">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сопоставление реквизитов</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Rekvizitlarni moslashtirish</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа сопоставление реквизитов</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh rekvizitlarni taqqoslash</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ExtendedTooltip name="ГруппаСопоставлениеРеквизитовРасширеннаяПодсказка" id="219"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаКлючевыеРевизитыДляРолей" id="210">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ключевые ревизиты для ролей</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Rollar uchun kalit rekvizitlar</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа ключевые ревизиты для ролей</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh rollar uchun kalit rekvizitlar</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ExtendedTooltip name="ГруппаКлючевыеРевизитыДляРолейРасширеннаяПодсказка" id="211"/>
+											<ChildItems>
+												<InputField name="РеквизитРазделенияПоОрганизациям" id="212">
+													<DataPath>Объект.РеквизитРазделенияПоОрганизациям</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Реквизит - организация</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Rekvizit - tashkilot</v8:content>
+														</v8:item>
+													</Title>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ChooseType>false</ChooseType>
+													<ContextMenu name="РеквизитРазделенияПоОрганизациямКонтекстноеМеню" id="213"/>
+													<ExtendedTooltip name="РеквизитРазделенияПоОрганизациямРасширеннаяПодсказка" id="214"/>
+												</InputField>
+												<InputField name="РеквизитРазделенияПоПроектам" id="215">
+													<DataPath>Объект.РеквизитРазделенияПоПроектам</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Реквизит - проект</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>Rekvizit - loyixa</v8:content>
+														</v8:item>
+													</Title>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ContextMenu name="РеквизитРазделенияПоПроектамКонтекстноеМеню" id="216"/>
+													<ExtendedTooltip name="РеквизитРазделенияПоПроектамРасширеннаяПодсказка" id="217"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаРеквизитыСопоставленияНачисленияОперацийМСФО" id="220">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ключевые реквизиты начисления операций МСФО</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>MHXS amaliyotlari hisoblashning asosiy rekvizitlari</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа реквизиты сопоставления начисления операций МСФО</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Guruh MHXS amaliyotlari hisoblash moslashtirish rekvizitlari</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Representation>None</Representation>
+											<ExtendedTooltip name="ГруппаРеквизитыСопоставленияНачисленияОперацийМСФОРасширеннаяПодсказка" id="221"/>
+											<ChildItems>
+												<InputField name="РеквизитКонтрагент" id="222">
+													<DataPath>Объект.РеквизитКонтрагент</DataPath>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ContextMenu name="РеквизитКонтрагентКонтекстноеМеню" id="223"/>
+													<ExtendedTooltip name="РеквизитКонтрагентРасширеннаяПодсказка" id="224"/>
+												</InputField>
+												<InputField name="РеквизитДоговорКонтрагента" id="225">
+													<DataPath>Объект.РеквизитДоговорКонтрагента</DataPath>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ContextMenu name="РеквизитДоговорКонтрагентаКонтекстноеМеню" id="226"/>
+													<ExtendedTooltip name="РеквизитДоговорКонтрагентаРасширеннаяПодсказка" id="227"/>
+												</InputField>
+												<InputField name="РеквизитСуммыДокумента" id="228">
+													<DataPath>Объект.РеквизитСуммыДокумента</DataPath>
+													<ListChoiceMode>true</ListChoiceMode>
+													<ContextMenu name="РеквизитСуммыДокументаКонтекстноеМеню" id="229"/>
+													<ExtendedTooltip name="РеквизитСуммыДокументаРасширеннаяПодсказка" id="230"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</Page>
+							</ChildItems>
+						</Pages>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаУправлениеПроцессом" id="101">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Управление процессом</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Jarayonni boshqarish</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизиты, которые будут выведены в матрицу управления рабочим процессом дополнительно к виду объекта и организации</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Obyekt turi va tashkilotga qoʻshimcha ravishda ish jarayonini boshqaruv matrikasiga chiqariladigan rekvizitlar</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+					<ExtendedTooltip name="ГруппаУправлениеПроцессомРасширеннаяПодсказка" id="102"/>
+					<ChildItems>
+						<InputField name="РеквизитДляАналитики1УП" id="103">
+							<DataPath>Объект.РеквизитДляАналитики1УП</DataPath>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ContextMenu name="РеквизитДляАналитики1УПКонтекстноеМеню" id="104"/>
+							<ExtendedTooltip name="РеквизитДляАналитики1УПРасширеннаяПодсказка" id="105"/>
+						</InputField>
+						<InputField name="РеквизитДляАналитики2УП" id="106">
+							<DataPath>Объект.РеквизитДляАналитики2УП</DataPath>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ContextMenu name="РеквизитДляАналитики2УПКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="РеквизитДляАналитики2УПРасширеннаяПодсказка" id="108"/>
+						</InputField>
+						<InputField name="РеквизитДляАналитики3УП" id="109">
+							<DataPath>Объект.РеквизитДляАналитики3УП</DataPath>
+							<ListChoiceMode>true</ListChoiceMode>
+							<ContextMenu name="РеквизитДляАналитики3УПКонтекстноеМеню" id="110"/>
+							<ExtendedTooltip name="РеквизитДляАналитики3УПРасширеннаяПодсказка" id="111"/>
+						</InputField>
+						<UsualGroup name="ГруппаШаблоны" id="121">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шаблоны</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh shablonlar</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>В этапах рабочего процесса,матрицах  полномочий и настроек заполнения по умолчанию шаблон может использоваться как дополнительный признак в разрезе которого объекты формируются. Пример - для документа Настраиваемый отчет шаблоном является вид отчета</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Ish jarayoni bosqichlarida, vakolatlar matritsalarida va standart bo‘yicha to‘ldirish sozlamalarida shablon obyektlar shakllanishi kesimida qo‘shimcha belgi sifatida ishlatilishi mumkin. Misol - Sozlanadigan hisobot hujjati uchun shablon hisobot turi hisoblanadi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаШаблоныРасширеннаяПодсказка" id="122"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользоватьШаблоны" id="115">
+									<DataPath>Объект.ИспользоватьШаблоны</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>CheckBox</CheckBoxType>
+									<EditFormat>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>БЛ=Нет; БИ=Да</v8:content>
+										</v8:item>
+									</EditFormat>
+									<ContextMenu name="ИспользоватьШаблоныКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="ИспользоватьШаблоныРасширеннаяПодсказка" id="117"/>
+									<Events>
+										<Event name="OnChange">ИспользоватьШаблоныПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="РеквизитШаблонаДокумета" id="118">
+									<DataPath>Объект.РеквизитШаблонаДокумета</DataPath>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ContextMenu name="РеквизитШаблонаДокуметаКонтекстноеМеню" id="119"/>
+									<ExtendedTooltip name="РеквизитШаблонаДокуметаРасширеннаяПодсказка" id="120"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСогласование" id="74">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Kelishuv</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа согласование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh muvofiqlashtirish</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСогласованиеРасширеннаяПодсказка" id="75"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРеквизитыСогласования" id="79">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа реквизиты согласования</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh muvofiqlashtirish rekvizitlari</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа реквизиты согласования</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh muvofiqlashtirish rekvizitlari</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРеквизитыСогласованияРасширеннаяПодсказка" id="80"/>
+							<ChildItems>
+								<InputField name="РеквизитСостояния" id="81">
+									<DataPath>Объект.РеквизитСостояния</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Тип реквизита состояния</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Holati rekviziti tipi</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>None</ToolTipRepresentation>
+									<Width>30</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ChoiceButton>true</ChoiceButton>
+									<ChoiceParameters>
+										<app:item name="Отбор.Владелец">
+											<app:value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation/>
+												<Value xsi:type="xr:DesignTimeRef">Catalog.ТипыБазДанных.ТекущаяИБ</Value>
+											</app:value>
+										</app:item>
+									</ChoiceParameters>
+									<ContextMenu name="РеквизитСостоянияКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="РеквизитСостоянияРасширеннаяПодсказка" id="83"/>
+									<Events>
+										<Event name="OnChange">РеквизитСостоянияПриИзменении</Event>
+									</Events>
+								</InputField>
+								<UsualGroup name="ГруппаЧерновик" id="159">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа черновик</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh qoralama</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа черновик</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh qoralama</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЧерновикРасширеннаяПодсказка" id="160"/>
+									<ChildItems>
+										<PictureDecoration name="Декорация6" id="187">
+											<Width>3</Width>
+											<Height>1</Height>
+											<Picture>
+												<xr:Ref>CommonPicture.ПометкаНовостиФлагКонтур</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Декорация6КонтекстноеМеню" id="188"/>
+											<ExtendedTooltip name="Декорация6РасширеннаяПодсказка" id="189"/>
+										</PictureDecoration>
+										<LabelDecoration name="Декорация1" id="156">
+											<Width>44</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Значение реквизита, соответствующее статусу "Черновик"</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>"Qoralama" statusiga mos rekvizit qiymati</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Декорация1КонтекстноеМеню" id="157"/>
+											<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="158"/>
+										</LabelDecoration>
+										<UsualGroup name="Группа5" id="176">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="177"/>
+											<ChildItems>
+												<InputField name="ЗначениеРеквизитаСостоянияЧерновик" id="153">
+													<DataPath>Объект.ЗначениеРеквизитаСостоянияЧерновик</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Значение реквизита, соответствующее статусу  "Черновик"</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>"Qoralama" statusiga mos rekvizit qiymati</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>None</TitleLocation>
+													<ContextMenu name="ЗначениеРеквизитаСостоянияЧерновикКонтекстноеМеню" id="154"/>
+													<ExtendedTooltip name="ЗначениеРеквизитаСостоянияЧерновикРасширеннаяПодсказка" id="155"/>
+													<Events>
+														<Event name="StartChoice">ЗначениеРеквизитаСостоянияНаУтвержденииНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаНаУтверждении" id="161">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа на утверждении</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tasdiqlashda</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа на утверждении</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tasdiqlashda</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаНаУтвержденииРасширеннаяПодсказка" id="162"/>
+									<ChildItems>
+										<PictureDecoration name="Декорация5" id="184">
+											<Width>3</Width>
+											<Height>1</Height>
+											<Picture>
+												<xr:Ref>CommonPicture.ПометкаНовостиФлагСиний</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Декорация5КонтекстноеМеню" id="185"/>
+											<ExtendedTooltip name="Декорация5РасширеннаяПодсказка" id="186"/>
+										</PictureDecoration>
+										<LabelDecoration name="Декорация2" id="163">
+											<Width>44</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Значение реквизита, соответствующее статусу "На утверждении"</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>"Tasdiqlashda" statusiga mos keluvchi rekvizit qiymati</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Декорация2КонтекстноеМеню" id="164"/>
+											<ExtendedTooltip name="Декорация2РасширеннаяПодсказка" id="165"/>
+										</LabelDecoration>
+										<UsualGroup name="Группа1" id="178">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="179"/>
+											<ChildItems>
+												<InputField name="ЗначениеРеквизитаСостоянияНаУтверждении" id="84">
+													<DataPath>Объект.ЗначениеРеквизитаСостоянияНаУтверждении</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Значение реквизита, соответствующее статусу  "На утверждении"</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>"Ma'qullashda" statusiga mos keladigan rekvizit qiymati</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>None</TitleLocation>
+													<Width>30</Width>
+													<ContextMenu name="ЗначениеРеквизитаСостоянияНаУтвержденииКонтекстноеМеню" id="85"/>
+													<ExtendedTooltip name="ЗначениеРеквизитаСостоянияНаУтвержденииРасширеннаяПодсказка" id="86"/>
+													<Events>
+														<Event name="StartChoice">ЗначениеРеквизитаСостоянияНаУтвержденииНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаУтвержден" id="166">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа утвержден</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tasdiqlangan</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа утвержден</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tasdiqlangan</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаУтвержденРасширеннаяПодсказка" id="167"/>
+									<ChildItems>
+										<PictureDecoration name="Декорация7" id="190">
+											<Width>3</Width>
+											<Height>1</Height>
+											<Picture>
+												<xr:Ref>CommonPicture.ПометкаНовостиФлагЗеленый</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Декорация7КонтекстноеМеню" id="191"/>
+											<ExtendedTooltip name="Декорация7РасширеннаяПодсказка" id="192"/>
+										</PictureDecoration>
+										<LabelDecoration name="Декорация3" id="168">
+											<Width>44</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Значение реквизита, соответствующее статусу "Утвержден"</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>"Tasdiqlangan" statusiga mos keluvchi rekvizit qiymati</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Декорация3КонтекстноеМеню" id="169"/>
+											<ExtendedTooltip name="Декорация3РасширеннаяПодсказка" id="170"/>
+										</LabelDecoration>
+										<UsualGroup name="Группа2" id="180">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="181"/>
+											<ChildItems>
+												<InputField name="ЗначениеРеквизитаСостоянияУтвержден" id="87">
+													<DataPath>Объект.ЗначениеРеквизитаСостоянияУтвержден</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Значение реквизита, соответствующее статусу "Утвержден"</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>"Tasdiqlangan" statusiga mos keluvchi rekvizit qiymati</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>None</TitleLocation>
+													<Width>30</Width>
+													<ContextMenu name="ЗначениеРеквизитаСостоянияУтвержденКонтекстноеМеню" id="88"/>
+													<ExtendedTooltip name="ЗначениеРеквизитаСостоянияУтвержденРасширеннаяПодсказка" id="89"/>
+													<Events>
+														<Event name="StartChoice">ЗначениеРеквизитаСостоянияУтвержденНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаОтклонен" id="171">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отклонен</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh rad etilgan</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа отклонен</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh rad etilgan</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОтклоненРасширеннаяПодсказка" id="172"/>
+									<ChildItems>
+										<PictureDecoration name="Декорация8" id="193">
+											<Width>3</Width>
+											<Height>1</Height>
+											<Picture>
+												<xr:Ref>CommonPicture.ПометкаНовостиФлагКрасный</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<FileDragMode>AsFile</FileDragMode>
+											<ContextMenu name="Декорация8КонтекстноеМеню" id="194"/>
+											<ExtendedTooltip name="Декорация8РасширеннаяПодсказка" id="195"/>
+										</PictureDecoration>
+										<LabelDecoration name="Декорация4" id="173">
+											<Width>44</Width>
+											<HorizontalStretch>false</HorizontalStretch>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Значение реквизита, соответствующее статусу "Отклонен"</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>"Rad etilgan" statusiga mos keluvchi rekvizit qiymati</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Декорация4КонтекстноеМеню" id="174"/>
+											<ExtendedTooltip name="Декорация4РасширеннаяПодсказка" id="175"/>
+										</LabelDecoration>
+										<UsualGroup name="Группа3" id="182">
+											<Group>Vertical</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="183"/>
+											<ChildItems>
+												<InputField name="ЗначениеРеквизитаСостоянияОтклонен" id="90">
+													<DataPath>Объект.ЗначениеРеквизитаСостоянияОтклонен</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Значение реквизита, соответствующее статусу "Отклонен"</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uz</v8:lang>
+															<v8:content>"Rad etilgan" statusiga mos keluvchi rekvizit qiymati</v8:content>
+														</v8:item>
+													</Title>
+													<TitleLocation>None</TitleLocation>
+													<Width>30</Width>
+													<ContextMenu name="ЗначениеРеквизитаСостоянияОтклоненКонтекстноеМеню" id="91"/>
+													<ExtendedTooltip name="ЗначениеРеквизитаСостоянияОтклоненРасширеннаяПодсказка" id="92"/>
+													<Events>
+														<Event name="StartChoice">ЗначениеРеквизитаСостоянияОтклоненНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<CheckBoxField name="НеБлокироватьРеквизитыПриУтверждении" id="234">
+							<DataPath>Объект.НеБлокироватьРеквизитыПриУтверждении</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="НеБлокироватьРеквизитыПриУтвержденииКонтекстноеМеню" id="235"/>
+							<ExtendedTooltip name="НеБлокироватьРеквизитыПриУтвержденииРасширеннаяПодсказка" id="236"/>
+						</CheckBoxField>
+						<UsualGroup name="ГруппаПолномочия" id="196">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройка полномочий</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Vakolatlarni sozlash</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>В матрице полномочий задаются исполнители и согласующие для справочников и документов</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Vakolatlar matritsasida ma'lumotnomalar va hujjatlar uchun bajaruvchilar va kelishuvchilar belgilanadi</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Group>Vertical</Group>
+							<ExtendedTooltip name="ГруппаПолномочияРасширеннаяПодсказка" id="197"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаРазделениеПоОрганизациям" id="198">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа разделение по организациям</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh tashkilotlar bo'yicha taqsimlash</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>NormalSeparation</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаРазделениеПоОрганизациямРасширеннаяПодсказка" id="199"/>
+									<ChildItems>
+										<CheckBoxField name="РазделятьПоОрганизациям" id="200">
+											<DataPath>Объект.РазделятьПоОрганизациям</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Разделять ответственных по организациям</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Tashkilotlar boʻyicha mas'ullarni ajratish</v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Признак означает, что настройка полномочий устанавливается в разрезе организаций</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Belgi vakolatlar sozlamasi tashkilotlar kesimida oʻrnatilishini anglatadi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РазделятьПоОрганизациямКонтекстноеМеню" id="201"/>
+											<ExtendedTooltip name="РазделятьПоОрганизациямРасширеннаяПодсказка" id="202"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаРазделениеПоПроектам" id="203">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа разделение по проектам</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Guruh loyihalar boʻyicha taqsimlash</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+									<Group>Horizontal</Group>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаРазделениеПоПроектамРасширеннаяПодсказка" id="204"/>
+									<ChildItems>
+										<CheckBoxField name="РазделятьПоПроектам" id="205">
+											<DataPath>Объект.РазделятьПоПроектам</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Разделять ответственных по проектам    </v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>Right</TitleLocation>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Признак означает, что настройка полномочий устанавливается в разрезе проектов</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>Belgi vakolatlar sozlamasi loyihalar kesimida o‘rnatilishini anglatadi</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="РазделятьПоПроектамКонтекстноеМеню" id="206"/>
+											<ExtendedTooltip name="РазделятьПоПроектамРасширеннаяПодсказка" id="207"/>
+										</CheckBoxField>
+									</ChildItems>
+								</UsualGroup>
+								<Button name="ОткрытьМатрицуПолномочий" id="208">
+									<Type>UsualButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.Command.ОткрытьМатрицуПолномочий</CommandName>
+									<Font ref="sys:DefaultGUIFont" height="10" kind="WindowsFont"/>
+									<ShapeRepresentation>WhenActive</ShapeRepresentation>
+									<ExtendedTooltip name="ОткрытьМатрицуПолномочийРасширеннаяПодсказка" id="209"/>
+								</Button>
+								<Button name="ОткрытьДоступныеФормыСхемРеквизитов" id="240">
+									<Type>Hyperlink</Type>
+									<CommandName>Form.Command.ОткрытьДоступныеФормыСхемРеквизитов</CommandName>
+									<ToolTipRepresentation>Button</ToolTipRepresentation>
+									<ExtendedTooltip name="ОткрытьДоступныеФормыСхемРеквизитовРасширеннаяПодсказка" id="241"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНастройкиЗначенийПоУмолчанию" id="123">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значения настроек</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sozlamalar qiymatlari</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки значений по умолчанию</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Guruh standart qiymatlar sozlamalari</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаНастройкиЗначенийПоУмолчаниюРасширеннаяПодсказка" id="124"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаРеквизитыНастроекРегламента" id="125">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа реквизиты настроек регламента</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uz</v8:lang>
+									<v8:content>Guruh reglament sozlamalari rekvizitlari</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаРеквизитыНастроекРегламентаРасширеннаяПодсказка" id="126">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Флаги влияют на доступность соответствующих настроек в регламенте (матрица настроек по умолчанию)</v8:content>
+									</v8:item>
+									<v8:item>
+										<v8:lang>uz</v8:lang>
+										<v8:content>Bayroqlar reglamentdagi tegishli sozlamalarning mavjudligiga ta'sir qiladi (sozlamalar matrisi sukut boʻyicha)</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+							<ChildItems>
+								<CheckBoxField name="ЕстьПравилоРасчета" id="127">
+									<DataPath>Объект.ЕстьПравилоРасчета</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Правило обработки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Qayta ishlash qoidasi</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЕстьПравилоРасчетаКонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ЕстьПравилоРасчетаРасширеннаяПодсказка" id="129"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЕстьПравилоПроверки" id="130">
+									<DataPath>Объект.ЕстьПравилоПроверки</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Правило проверки</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Tekshirish qoidasi</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЕстьПравилоПроверкиКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="ЕстьПравилоПроверкиРасширеннаяПодсказка" id="132"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЕстьБланк" id="133">
+									<DataPath>Объект.ЕстьБланк</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Бланк</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Blank</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЕстьБланкКонтекстноеМеню" id="134"/>
+									<ExtendedTooltip name="ЕстьБланкРасширеннаяПодсказка" id="135"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЕстьСпособФормирования" id="136">
+									<DataPath>Объект.ЕстьСпособФормирования</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Способ формирования</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Shakllantirish usuli</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЕстьСпособФормированияКонтекстноеМеню" id="137"/>
+									<ExtendedTooltip name="ЕстьСпособФормированияРасширеннаяПодсказка" id="138"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЕстьУниверсальныйИмпорт" id="139">
+									<DataPath>Объект.ЕстьУниверсальныйИмпорт</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Универсальный импорт</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Universal import</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЕстьУниверсальныйИмпортКонтекстноеМеню" id="140"/>
+									<ExtendedTooltip name="ЕстьУниверсальныйИмпортРасширеннаяПодсказка" id="141"/>
+								</CheckBoxField>
+								<CheckBoxField name="ЕстьШаблонТрансляции" id="147">
+									<DataPath>Объект.ЕстьШаблонТрансляции</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Шаблон трансляции</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uz</v8:lang>
+											<v8:content>Translasiya shabloni</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ЕстьШаблонТрансляцииКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="ЕстьШаблонТрансляцииРасширеннаяПодсказка" id="149"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ДокументыБД</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ТабличныеЧасти" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Табличные части</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Jadval qismlari</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Имя" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ism</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Синоним" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Синоним</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Sinonim</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипДанных" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тип данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ma'lumot tipi</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ссылка" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ссылка</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Havola</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ТабличныеЧастиБД</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТабличныеЧасти</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">ТабличныеЧасти.Ссылка</dcsset:left>
+						<dcsset:comparisonType>Filled</dcsset:comparisonType>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ОбновитьРеквизиты" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить реквизиты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rekvizitlarni yangilash</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить реквизиты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Rekvizitlarni yangilash</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Refresh</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОбновитьРеквизиты</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьМатрицуПолномочий" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть матрицу полномочий</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Vakolatlar matritsasini ochish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть матрицу полномочий</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Vakolatlar matritsasini ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.ЗначокКадры32</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОткрытьМатрицуПолномочий</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьДоступныеФормыСхемРеквизитов" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть доступные формы схем реквизитов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Mavjud rekvizitlar sxemalari formalarini ochish</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть доступные формы схем реквизитов</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Mavjud rekvizitlar sxemalari formalarini ochish</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьДоступныеФормыСхемРеквизитов</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<CommandBar>
+			<Item>
+				<Command>Catalog.ДокументыБД.Command.ОбновитьКлючевыеРеквизитыНачисленияОперацийМСФО</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormCommandBarImportant</CommandGroup>
+			</Item>
+		</CommandBar>
+	</CommandInterface>
+</Form>
